@@ -1,1721 +1,1721 @@
 {
   "schema": 1,
   "reviewedHash": "400edb4e6323989c0c80b081544d08781316fb5392e12a108583d1c64997ef63",
-  "startedAt": "2026-11-28T00:34:42.792779Z",
-  "generatedAt": "2026-11-28T00:35:43.775648Z",
+  "startedAt": "2026-11-28T14:17:57.318100Z",
+  "generatedAt": "2026-11-28T14:19:40.284930Z",
   "requestTimeoutSeconds": 20,
   "epaChecks": {
     "100-1093": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:43.424708Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:07.860486Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "100-1098": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:43.419176Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:07.878062Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "100-1262": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:43.373636Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:08.860874Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "100-1312": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:43.273135Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:07.860753Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "100-1471": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:43.617858Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:18.149153Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "100-1475": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:43.695688Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162382Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "100-1476": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:43.837536Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.179670Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "100-1480": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:43.917199Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.168066Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "100-1601": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:44.122814Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:29.429723Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "100-1602": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:44.155373Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162475Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "100-1605": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:44.219179Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162488Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "100-1613": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:44.416260Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162494Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "100-1716": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:44.904058Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162500Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "100-1770": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:44.895803Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162505Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "100-617": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:44.748252Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162511Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "101458-5": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:45.205896Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162517Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "10163-324": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:45.066002Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162521Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "10163-332": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:45.234005Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162527Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "10163-397": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:45.310883Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162532Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "10163-405": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:45.417154Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162536Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "101986-4": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:45.540396Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162541Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "103591-138": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:45.651349Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162545Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "103591-5": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:45.864679Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162550Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "104810-3": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:45.843699Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162555Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "105211-92": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:46.083350Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162559Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "1381-244": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:46.036850Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162563Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "1381-267": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:46.298460Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162568Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "19713-715": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:46.369314Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162571Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "228-720": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:46.545171Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162576Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "228-721": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:46.743931Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162580Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-1078": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:46.713558Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162583Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-1084": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:46.683122Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162587Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-1151": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:46.904975Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162591Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-1152": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:47.083564Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162595Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-1153": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:47.064020Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162599Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-1160": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:47.166908Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162616Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-825": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:47.397619Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162620Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "2686-22": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:47.482952Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162624Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "2749-649": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:47.464773Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162628Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "2749-652": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:47.488333Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162632Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "2749-655": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:47.969539Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162636Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "279-3592": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:47.970419Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162640Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "2935-560": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:48.137526Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162644Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "33270-32": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:48.333511Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162648Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "34704-1068": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:48.698442Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162652Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "34704-1141": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:48.302141Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162660Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "34704-1163": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:48.711953Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162665Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "34704-924": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:49.422992Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162668Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "352-834": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:48.728796Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162677Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "352-836": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:49.236825Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162681Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "352-840": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:49.081487Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162684Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "352-942": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:49.249881Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162688Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "42750-261": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:49.883913Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162691Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "42750-289": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:50.021266Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162695Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "44956-6": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:50.307041Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162699Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "45002-24": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:50.072376Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162702Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "45002-56": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:50.783737Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162706Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "51517-11": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:50.575852Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162711Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "52287-25": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:50.772481Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162715Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "58866-12": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:50.780003Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162718Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "59639-147": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:51.819046Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162722Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "59639-198": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:51.689940Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162728Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "59639-227": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:51.521781Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162732Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-12": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:52.009761Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162736Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-59": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:52.095705Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162740Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-80": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:52.258817Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162743Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-81": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:52.390467Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162747Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-83": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:52.595617Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162750Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-86": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:52.556361Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162754Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-93": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:52.629013Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162758Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "61842-16": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:53.290233Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162762Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "61842-18": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:53.363907Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162766Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "62719-754": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:53.050759Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162769Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "62719-788": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:53.022235Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162773Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "64137-13": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:53.734572Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162777Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "66222-145": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:53.570789Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162780Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "66222-307": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:53.739490Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162784Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "67690-109": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:53.943228Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162788Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "67702-2": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:54.026812Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162791Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "67702-22": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:54.325327Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162795Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "68573-2": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:54.434479Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162799Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70051-107": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:54.392403Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162804Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70051-2": {
-      "status": "changed",
-      "date": "2026-11-28T00:34:54.701399Z",
-      "result": "Latest EPA document changed"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162808Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70299-28": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:54.807495Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162811Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-243": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:54.856222Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162815Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-351": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:55.244785Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162819Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-438": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:55.037771Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162824Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-440": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:55.192657Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162827Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-442": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:55.163117Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162831Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-443": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:55.459368Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162836Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-444": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:55.723772Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162840Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-508": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:55.587676Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162843Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-608": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:55.844375Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162847Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "71512-22": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:55.825893Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162850Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "71532-35": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:56.052663Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162854Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "71771-14": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:56.121426Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162858Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "71840-18": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:56.419344Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162863Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "71962-1": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:56.507365Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162870Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "71962-2": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:56.379570Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162874Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72431-1": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:56.640924Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162878Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72662-10": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:56.710107Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162884Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72662-11": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:56.886802Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162887Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72662-12": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:56.875288Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162891Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72662-15": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:57.141554Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162894Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72662-17": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:57.148725Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162898Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72662-19": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:57.387650Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162901Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73049-522": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:57.533071Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162905Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73049-557": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:57.652731Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162908Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73049-558": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:57.616006Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162912Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73049-559": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:57.793120Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162915Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73049-560": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:57.854916Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162919Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73314-20": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:58.070178Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162923Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73771-11": {
-      "status": "changed",
-      "date": "2026-11-28T00:34:58.601891Z",
-      "result": "Federal status changed"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162927Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73771-5": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:58.905251Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162931Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73806-1": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:58.625959Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162935Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73806-2": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:58.477759Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162938Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73806-3": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:59.046412Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162942Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73806-5": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:59.145518Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162947Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "75747-3": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:59.133699Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162950Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "75747-5": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:59.344474Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162954Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-186": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:59.424292Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162958Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-197": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:59.626969Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162962Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-289": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:59.577458Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162966Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-309": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:59.685450Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162970Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-310": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:59.793462Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162973Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-311": {
-      "status": "matched",
-      "date": "2026-11-28T00:34:59.998767Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162977Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-406": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:00.052383Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162980Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-408": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:00.177413Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162984Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-409": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:00.257985Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162987Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-411": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:00.571541Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.162991Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-486": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:00.736241Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163006Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-508": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:00.798584Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163012Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "8033-122": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:00.901704Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163016Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "8033-124": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:00.979333Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163019Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "8033-125": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:01.073641Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163023Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "8033-126": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:01.207174Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163027Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "81606-1": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:01.425512Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163030Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "82940-1": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:02.009570Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163036Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83070-14": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:02.116768Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163039Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83100-82": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:01.651168Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163043Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83529-124": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:01.969066Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163046Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83529-161": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:02.208489Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163049Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83529-284": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:02.299418Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163053Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83529-368": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:02.332476Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163057Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83529-64": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:02.615066Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163060Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83772-12": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:02.790964Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163063Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84059-22": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:02.701366Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163067Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84059-28": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:02.766646Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163070Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84059-3": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:03.002969Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163074Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84059-34": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:03.407807Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163078Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84059-6": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:03.368010Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163081Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84229-3": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:04.697563Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163085Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84229-47": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:05.076416Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163089Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "85678-69": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:04.714142Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163093Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "86431-37": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:04.284598Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163098Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "87373-10": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:05.416032Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163101Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "87373-6": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:05.079767Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163105Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "87749-1": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:05.808726Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163108Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "88760-10": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:05.943805Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163112Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "88760-11": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:06.320281Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163115Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89083-1": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:06.758151Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163119Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89118-11": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:06.249843Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163122Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89118-14": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:07.413979Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163126Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89118-17": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:06.831788Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163131Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89118-18": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:07.185715Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163135Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89152-4": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:07.414921Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163139Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89167-39": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:07.594860Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163142Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89167-83": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:08.276359Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163146Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89168-114": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:08.082452Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163149Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89168-41": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:07.925547Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163152Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89615-2": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:08.273476Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163156Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89615-3": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:08.439923Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163159Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-158": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:08.813268Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163163Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-210": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:09.087462Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163167Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-248": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:09.188004Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163171Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-268": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:08.800519Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163174Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-345": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:09.268147Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163178Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-412": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:09.174759Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163181Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-74": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:09.720740Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163185Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91473-1": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:10.151953Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163190Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91865-2": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:09.719247Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163193Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "92032-1": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:09.958622Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163197Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "92144-2": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:10.401518Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163200Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "92144-3": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:10.246836Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163204Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "92144-4": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:10.448390Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163208Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "92647-2": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:10.648404Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163212Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "93051-4": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:10.900330Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163216Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "93505-1": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:10.981905Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163219Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "93809-9": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:11.205252Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163224Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "93930-4": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:11.170224Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163227Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "93930-78": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:11.231685Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163232Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "94614-9": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:11.298716Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163236Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "94730-6": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:11.855595Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163240Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "95653-1": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:11.829485Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163244Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "95783-2": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:11.969649Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163247Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "99270-1": {
-      "status": "matched",
-      "date": "2026-11-28T00:35:11.969132Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-11-28T14:18:20.163251Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     }
   },
   "checks": {
     "epa_86431_37": {
       "status": "matched",
-      "date": "2026-11-28T00:35:13.839976Z",
+      "date": "2026-11-28T14:18:30.581509Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7d9269c056f930757669675ff329b40bd1374c5d2ebbbedfd4d6d94ab8ea1c08"
     },
     "epa_83529_64": {
       "status": "matched",
-      "date": "2026-11-28T00:35:14.069033Z",
+      "date": "2026-11-28T14:18:30.632468Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "61b1a1b94b9797a4d1d5dfb594f34b6d18f55693acded2000deeb0894dac31cd"
     },
     "epa_100_1716": {
       "status": "matched",
-      "date": "2026-11-28T00:35:13.911672Z",
+      "date": "2026-11-28T14:18:30.787133Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d13e247415183dd51218322d66936bff033652690014970ef0e0a389f7a3522a"
     },
     "epa_91234_248": {
       "status": "matched",
-      "date": "2026-11-28T00:35:13.835825Z",
+      "date": "2026-11-28T14:18:30.883128Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3048c107ed018fce55b3a7c94d4c1398fb5ec50f98102cd57a7b811132f9edcd"
     },
     "affiance_gb3": {
       "status": "matched",
-      "date": "2026-11-28T00:35:14.063990Z",
+      "date": "2026-11-28T14:18:31.073254Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eef66975b74695c95f166f4c0a636c730b7863837a6320da5f7747fdc1da2ef1"
     },
     "aframe_live": {
       "status": "matched",
-      "date": "2026-11-28T00:35:15.555370Z",
+      "date": "2026-11-28T14:18:33.378608Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "2dfb640a7eebd76ef80c36f75bdd6cf908f156f3370e3ef34c9e066ae768e9e9"
+      "sha256": "f52c81e8e0a083116aedd64b3f4eda621bce28c5c43b364805f9d70b2078254c"
     },
     "epa_83070_14": {
       "status": "matched",
-      "date": "2026-11-28T00:35:15.261164Z",
+      "date": "2026-11-28T14:18:31.951843Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7ad8e55058f5bfaaca9fc0dee75e14873a14f61872630b193836722bc12b117e"
     },
     "andiamo": {
       "status": "matched",
-      "date": "2026-11-28T00:35:14.646291Z",
+      "date": "2026-11-28T14:18:31.093675Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1162b7c1b795341a87e183ff904c3b0db97fefa5a46c8cf3899dd8bed28851f4"
     },
     "aproach": {
       "status": "matched",
-      "date": "2026-11-28T00:35:14.696143Z",
+      "date": "2026-11-28T14:18:31.255994Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e86aee8819eba1f87218db456f752a38dddd34b0eace316634edef858f5ec2cb"
     },
     "epa_75747_3": {
       "status": "matched",
-      "date": "2026-11-28T00:35:15.222939Z",
+      "date": "2026-11-28T14:18:31.999584Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1b3820d1c010029e57ef7c3c67ae1ef1d48d225499d0209310ce48b7ad59ad0f"
     },
     "epa_75747_5": {
       "status": "matched",
-      "date": "2026-11-28T00:35:21.227652Z",
+      "date": "2026-11-28T14:18:46.581530Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1c7a34d9bfaa70e998ceb95a9e89740b513c1e7fa6128e356fe9b079c0a101e4"
     },
     "epa_91234_74": {
       "status": "matched",
-      "date": "2026-11-28T00:35:15.735878Z",
+      "date": "2026-11-28T14:18:34.747700Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7f761ecb32eb97486b07db37ac9e27a84029d3ec8a92297e0e62f5b0de65b0e3"
     },
     "aurelia": {
       "status": "matched",
-      "date": "2026-11-28T00:35:16.375663Z",
+      "date": "2026-11-28T14:18:32.853636Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "853aa7ebcb7e3691ffe59cb692bdf457f43174756f5a5348b62f17ba2204dc7b"
     },
     "epa_93930_4": {
       "status": "matched",
-      "date": "2026-11-28T00:35:16.000760Z",
+      "date": "2026-11-28T14:18:35.248300Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "fbecdfeb8009ec692865482589c66573faa7492ebe7727440d4ceb4e011657c4"
     },
     "aviv": {
       "status": "changed",
-      "date": "2026-11-28T00:35:16.020561Z",
+      "date": "2026-11-28T14:18:33.973971Z",
       "result": "PDF changed; directions withheld pending review",
       "sha256": "41d99ad7547d487500208d4bddb1c095e7bc51ce8b05a41ae5bcbe555d9ec232"
     },
     "epa_89167_39": {
       "status": "matched",
-      "date": "2026-11-28T00:35:17.027532Z",
+      "date": "2026-11-28T14:18:37.396338Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1a55492f9886334ada0bbba92c9f345803f3e1d5caf4d16c3411ad835058006f"
     },
     "epa_93809_9": {
       "status": "matched",
-      "date": "2026-11-28T00:35:16.465557Z",
+      "date": "2026-11-28T14:18:37.372220Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a39eaa100ad8354d797133fee54e81014ad2cbdaf07a6404e1db2d4754e8b914"
     },
     "epa_2749_655": {
       "status": "matched",
-      "date": "2026-11-28T00:35:17.065149Z",
+      "date": "2026-11-28T14:18:37.712486Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ef1d070359588fde2cf990b997cc1639dae570c75820743723ecfbc892b6f1a9"
     },
     "azoxystar": {
       "status": "matched",
-      "date": "2026-11-28T00:35:16.559499Z",
+      "date": "2026-11-28T14:18:37.562116Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "99541bbef531eabb0345696eb3f015dee762aa69a8b02de4b0c3cc9b2de734e3"
     },
     "epa_71532_35": {
       "status": "matched",
-      "date": "2026-11-28T00:35:16.896888Z",
+      "date": "2026-11-28T14:18:38.271197Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "66e637cbc23252aba7db165d9186f3126e569f5b5b033b353d95849cf6ad3018"
     },
     "epa_103591_138": {
       "status": "matched",
-      "date": "2026-11-28T00:35:17.272635Z",
+      "date": "2026-11-28T14:18:38.486796Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "2a9f17753575aeaa49c988702b313ef434c9d229934b01bfbe8ce5578cd7b664"
     },
     "epa_85678_69": {
       "status": "matched",
-      "date": "2026-11-28T00:35:17.734157Z",
+      "date": "2026-11-28T14:18:39.756956Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0cf1503800332755790512baa715231a338edb701cdd7fd7e7cc1fff0d6b1416"
     },
     "azoxy_sc": {
       "status": "matched",
-      "date": "2026-11-28T00:35:17.929705Z",
+      "date": "2026-11-28T14:18:40.357808Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7d95d62ce2c82ea84f9f3b2d84368e2b117f0e8d1d5e881c6ff6c6c96021956f"
     },
     "azterknot_gb0": {
       "status": "matched",
-      "date": "2026-11-28T00:35:17.488540Z",
+      "date": "2026-11-28T14:18:39.292709Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "584b53b4c48612fa056c4d0f593769ec8fa874114c16051ff50186356116e97b"
     },
     "azteroid33": {
       "status": "matched",
-      "date": "2026-11-28T00:35:18.325378Z",
+      "date": "2026-11-28T14:18:40.092938Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1006f0bb41a3d5636a8e77dad3344036ad56bb70057694d832986a332e72b03b"
     },
     "epa_89118_18": {
       "status": "matched",
-      "date": "2026-11-28T00:35:18.203142Z",
+      "date": "2026-11-28T14:18:41.132124Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ec877e4a20ebc74ee8d66c449430733e7339d2160ec5f8fee92592081d57dab2"
     },
     "epa_228_720": {
       "status": "matched",
-      "date": "2026-11-28T00:35:18.721273Z",
+      "date": "2026-11-28T14:18:41.736857Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c693668d8f95c033941e488971f70e6ee880c567a0529b6240a379a8dde744a3"
     },
     "epa_93505_1": {
       "status": "matched",
-      "date": "2026-11-28T00:35:18.545534Z",
+      "date": "2026-11-28T14:18:42.432949Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c7bff7b69da19ec18cc598906214f6c43fbe0961ee869b8b7f9d750c474c9fd4"
     },
     "ballad_plus": {
       "status": "matched",
-      "date": "2026-11-28T00:35:18.554997Z",
+      "date": "2026-11-28T14:18:41.950106Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "50fed582e40faf162d80e0bce82834b6c78309c536f3c81a9e97cb956779fa84"
     },
     "epa_60063_80": {
       "status": "matched",
-      "date": "2026-11-28T00:35:19.066815Z",
+      "date": "2026-11-28T14:18:42.796600Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "256d62ddbae32c877d7abae85015fb7e422c5fd0564f0ea8d08798168a5da6b8"
     },
     "bonafide": {
       "status": "matched",
-      "date": "2026-11-28T00:35:18.923799Z",
+      "date": "2026-11-28T14:18:42.831631Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0048579deb0255025deb9259bf492cec140da6f3916a2a5c299981e3a1429cf7"
     },
     "brixen": {
       "status": "matched",
-      "date": "2026-11-28T00:35:19.100676Z",
+      "date": "2026-11-28T14:18:43.082727Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c789becb3ff2b6b6926cef633be57be8324e72d7e78e87e3c0625d47e324c6d8"
     },
     "cortina_epa": {
       "status": "matched",
-      "date": "2026-11-28T00:35:19.446542Z",
+      "date": "2026-11-28T14:18:44.284342Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d89c769fb68627e989728a3598bc6b74e9ddb996a6999a333467dafbceae93ae"
     },
     "cover_live": {
       "status": "matched",
-      "date": "2026-11-28T00:35:19.085562Z",
+      "date": "2026-11-28T14:18:42.934511Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7e3dff3a4e3a07f99adbcba798e3c11cb187192bb76129cc340a699a4a31fece"
     },
     "epa_101458_5": {
       "status": "matched",
-      "date": "2026-11-28T00:35:20.433406Z",
+      "date": "2026-11-28T14:18:46.175165Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5ac34a6016692e53d3c5a323cb42a2373ecc73f134d459a2af9572d675444b86"
     },
     "epa_73049_558": {
       "status": "matched",
-      "date": "2026-11-28T00:35:19.733442Z",
+      "date": "2026-11-28T14:18:43.900075Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f8332013c930303517cfd275e25403857b9ff4fd9f42118952e5adbbdcc07280"
     },
     "epa_73049_559": {
       "status": "matched",
-      "date": "2026-11-28T00:35:19.940860Z",
+      "date": "2026-11-28T14:18:44.532801Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ee2422173460c8ad18125446af544d35409a53f19bb760f8e21df42327f4bb7a"
     },
     "epa_73049_557": {
       "status": "matched",
-      "date": "2026-11-28T00:35:20.045307Z",
+      "date": "2026-11-28T14:18:46.354511Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "6df079ca655a429552d9943e662b6a9191a39737e219aa0a637460b443a71975"
     },
     "epa_73049_560": {
       "status": "matched",
-      "date": "2026-11-28T00:35:20.629999Z",
+      "date": "2026-11-28T14:18:46.161984Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "90b08020f3ad762dd54ef8fc7edc4c8482f614806e05984673a075917ea6419f"
     },
     "epa_70506_351": {
       "status": "matched",
-      "date": "2026-11-28T00:35:20.517405Z",
+      "date": "2026-11-28T14:18:49.707292Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "21fcf8f139cf9ebef65a6134d1b1ef18926b4ec55a6117cdcca819ee5ccfdcf5"
     },
     "domark": {
       "status": "matched",
-      "date": "2026-11-28T00:35:20.625576Z",
+      "date": "2026-11-28T14:18:46.315471Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d45cd7f9a180e995503ee327dcd72b424d973249da3f24e23590445d92c004dc"
     },
     "endura": {
       "status": "matched",
-      "date": "2026-11-28T00:35:20.854027Z",
+      "date": "2026-11-28T14:18:46.566848Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e186240c9f74027939c1c5327679bca8e1c46f8afa14b92b4dd15dfb0a2155c8"
     },
     "endura_pro": {
       "status": "matched",
-      "date": "2026-11-28T00:35:21.098812Z",
+      "date": "2026-11-28T14:18:46.522620Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "8f3a0ace55a877e6e7ff74674ff26bb50abaabd1c7ca39840de4686e35fe81d5"
     },
     "entador": {
       "status": "matched",
-      "date": "2026-11-28T00:35:20.827711Z",
+      "date": "2026-11-28T14:18:46.762128Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eeaca6a227b6fcaf35b7a9578ff679b307b808882337894d481fc85b70af9ef0"
     },
     "epa_279_3592": {
       "status": "matched",
-      "date": "2026-11-28T00:35:21.578287Z",
+      "date": "2026-11-28T14:18:47.267176Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3722d1e280c7b31e5d767a2dbc821d2a30920e5c218dc4d3e6f9f1d82e837294"
     },
     "epa_91234_268": {
       "status": "matched",
-      "date": "2026-11-28T00:35:21.448756Z",
+      "date": "2026-11-28T14:18:47.897993Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3f7baeb26a55da816d58776256455233215e045de25ff3f3f43b27af85e2d220"
     },
     "everlon": {
       "status": "matched",
-      "date": "2026-11-28T00:35:21.302661Z",
+      "date": "2026-11-28T14:18:47.290776Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "fef4e2b6e8a844f395a264b92c832ed4dbc2448a8e444f3411500dc25f905778"
     },
     "fontelis_current": {
       "status": "matched",
-      "date": "2026-11-28T00:35:21.696592Z",
+      "date": "2026-11-28T14:18:47.436083Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eb8be714e504a0754b486becbbf19c1cd11138026e574ce81f7b249c1dd6828c"
     },
     "epa_92144_2": {
       "status": "matched",
-      "date": "2026-11-28T00:35:21.654708Z",
+      "date": "2026-11-28T14:18:49.447532Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9e66a6f7674728367dd2fa2f62555a22c4baa755aa071d8974cab6d3552f2a82"
     },
     "epa_92144_3": {
       "status": "matched",
-      "date": "2026-11-28T00:35:22.157724Z",
+      "date": "2026-11-28T14:18:48.807740Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "741bd28eaf79de631222b9f83236bd170fa6a3800b8b727da82be05fcb7d16e2"
     },
     "epa_70506_442": {
       "status": "matched",
-      "date": "2026-11-28T00:35:22.396470Z",
+      "date": "2026-11-28T14:18:49.760111Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cff52be426bc2864782dfad97ff916d6e8cc9eb9d195c1055565b74bfcc9f5af"
     },
     "gcs_azoxy": {
       "status": "matched",
-      "date": "2026-11-28T00:35:21.825582Z",
+      "date": "2026-11-28T14:18:49.260660Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5dc08f75268c9558cdc72c8714a364ba1ceaf37e2584395458b27915f85e34f5"
     },
     "epa_62719_754": {
       "status": "matched",
-      "date": "2026-11-28T00:35:22.141608Z",
+      "date": "2026-11-28T14:18:50.715964Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "2ddbc57cd17cde935f552fb5b7ed3ed2f23fe37898e81ce7b5a1ad053e70757e"
     },
     "epa_2686_22": {
       "status": "matched",
-      "date": "2026-11-28T00:35:22.653327Z",
+      "date": "2026-11-28T14:18:50.944484Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5a6d3df3bb9509b6b875003cf4e420b24103722bf0603ad39496f0152a693709"
     },
     "epa_59639_198": {
       "status": "matched",
-      "date": "2026-11-28T00:35:22.785193Z",
+      "date": "2026-11-28T14:18:51.384989Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d6d7b7e2a6d698507f408558bb161fec787d4cde6b2cddb9d2b6cf240bba8848"
     },
     "kenja": {
       "status": "matched",
-      "date": "2026-11-28T00:35:22.440603Z",
+      "date": "2026-11-28T14:18:50.253189Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1c1c286c84480a6a2e1a5eec608ae229b4360631db8e3c917673e000bd8fe065"
     },
     "epa_99270_1": {
       "status": "matched",
-      "date": "2026-11-28T00:35:22.636270Z",
+      "date": "2026-11-28T14:18:51.595141Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "928cb88abb88adda0879e2a3ee655bc271192b7d1e26ba8b62671050778ce9f8"
     },
     "epa_89168_41": {
       "status": "matched",
-      "date": "2026-11-28T00:35:23.252936Z",
+      "date": "2026-11-28T14:18:56.413678Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "83f07d5dae46e582c63ca6d6a036be6ae541a2783ecb621e492723407f2b8989"
     },
     "epa_34704_1163": {
       "status": "matched",
-      "date": "2026-11-28T00:35:23.493430Z",
+      "date": "2026-11-28T14:18:53.029090Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "41fd81dd317fce6ffe0c51718df505af5c8e4b4a25cd11f6e416b1e3b467004d"
     },
     "epa_264_1078": {
       "status": "matched",
-      "date": "2026-11-28T00:35:23.669783Z",
+      "date": "2026-11-28T14:18:54.607909Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "35d1f67aa2ff110b807279c7a50b3bad68079970a347de59ed044f99ba36cbfb"
     },
     "maxentis": {
       "status": "matched",
-      "date": "2026-11-28T00:35:23.225859Z",
+      "date": "2026-11-28T14:18:51.737394Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7823dfa2fd81b23d160097dd1b5597206a202ac56a91e48c1a9b05325a0672a4"
     },
     "epa_7969_310": {
       "status": "matched",
-      "date": "2026-11-28T00:35:24.447054Z",
+      "date": "2026-11-28T14:18:53.267936Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "4aefc94011709a82174af00a2265c35210ce2c46378254c605b097f56c087b7b"
     },
     "microp_supp3": {
       "status": "matched",
-      "date": "2026-11-28T00:35:23.426679Z",
+      "date": "2026-11-28T14:18:53.351185Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "6a548ac8c48ed165daf35232045608f972d3720bb01a55ed8774d84ea9c961f7"
     },
     "epa_72662_10": {
       "status": "matched",
-      "date": "2026-11-28T00:35:23.676748Z",
+      "date": "2026-11-28T14:18:54.675511Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "70104af7c143031ebba08eac8a95a062af482c7dba70e02df295474d1047d3e4"
     },
     "epa_89615_2": {
       "status": "matched",
-      "date": "2026-11-28T00:35:23.788729Z",
+      "date": "2026-11-28T14:18:54.971164Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3d7256f754f45458dbe3f91da61d0bd5df2e2f1d0227ab5a74c480ff37b03702"
     },
     "epa_89615_3": {
       "status": "matched",
-      "date": "2026-11-28T00:35:24.227542Z",
+      "date": "2026-11-28T14:18:58.164345Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "353d47db58a9c3e31f142629c8c38858759253b17984c34361afc605ac8c96aa"
     },
     "epa_60063_12": {
       "status": "matched",
-      "date": "2026-11-28T00:35:24.512846Z",
+      "date": "2026-11-28T14:18:56.671314Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5cdecb3e2ed5b4494b5e451ede6d788afa00c81671052f36ffcaea3e5eab6225"
     },
     "epa_100_1601": {
       "status": "matched",
-      "date": "2026-11-28T00:35:24.491644Z",
+      "date": "2026-11-28T14:18:56.901804Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "8e3912d7a677af7592e38d1bc19de53f55219ac35905d796c7de0ccbe33c6566"
     },
     "miravis_neo": {
       "status": "matched",
-      "date": "2026-11-28T00:35:27.919290Z",
+      "date": "2026-11-28T14:18:59.256724Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "406365d3746636f78a835a29a1d569cb0f729fb193f4305d0ef5f9efd4eca4f7"
+      "sha256": "f6f57ba11294e22363d6eda455a06517bb65fa7c0c8ec47d3fab5564ad4ef6e5"
     },
     "epa_100_1602": {
       "status": "matched",
-      "date": "2026-11-28T00:35:24.697411Z",
+      "date": "2026-11-28T14:18:58.544272Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c4e5f17d12f615d061474eb5832f22024a6878332dceca7a244091ab5084f1ca"
     },
     "epa_228_721": {
       "status": "matched",
-      "date": "2026-11-28T00:35:24.817480Z",
+      "date": "2026-11-28T14:18:59.182067Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "95ea887ae444170b8ba1a73cdb619bbdcbc8683ed17faa84aa3e7fb3375a37d1"
     },
     "oxidate": {
       "status": "matched",
-      "date": "2026-11-28T00:35:24.698247Z",
+      "date": "2026-11-28T14:18:58.642871Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a64eee3c267682552a716e0fa61c4edcb29aa1247b2ed0dea87c0164d803f804"
     },
     "epa_73806_3": {
       "status": "matched",
-      "date": "2026-11-28T00:35:25.039778Z",
+      "date": "2026-11-28T14:18:59.630755Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9717c8b46e2b0dde37d0a04ed567ce384ffa639aff932daa76e1fd3c7b871b95"
     },
     "epa_73806_1": {
       "status": "matched",
-      "date": "2026-11-28T00:35:26.019861Z",
+      "date": "2026-11-28T14:19:02.345260Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0e236cef23cdf9f67ae32afe46e415d01b2ab473a4b20ddbaee5dc62605fc995"
     },
     "epa_73806_5": {
       "status": "matched",
-      "date": "2026-11-28T00:35:25.672024Z",
+      "date": "2026-11-28T14:19:01.850346Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d3e9006847509609d7f51d1946b7f051018aceecc264b1db6fdd05ef8d34b563"
     },
     "epa_71771_14": {
       "status": "matched",
-      "date": "2026-11-28T00:35:25.741529Z",
+      "date": "2026-11-28T14:19:01.209017Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b771a0f9a79c33b29ae71e96a8cc8a2762abc036386e8b99b33c24f54f1cd064"
     },
     "phobos": {
       "status": "matched",
-      "date": "2026-11-28T00:35:25.925049Z",
+      "date": "2026-11-28T14:19:00.399076Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "bba2560a91a27f36eed8a89d497099b4924015fcd0c3fe4afae0cf3a5f99236d"
     },
     "polyversum": {
       "status": "matched",
-      "date": "2026-11-28T00:35:26.227433Z",
+      "date": "2026-11-28T14:19:03.777225Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ccbe5a4bd56b009ba6f40f500f2695bd6399b27ffbd94015966731204831cb0f"
     },
     "prabha": {
       "status": "matched",
-      "date": "2026-11-28T00:35:26.216814Z",
+      "date": "2026-11-28T14:19:01.795481Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "697e32789790b51a3ad450957c7bf4c593e68c32e4ce51fdcb267fc432d0901a"
     },
     "epa_64137_13": {
       "status": "matched",
-      "date": "2026-11-28T00:35:26.481130Z",
+      "date": "2026-11-28T14:19:04.750133Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "310eaadb8fd26d91145f5fb5e33e24ac43c8ea83e7346f162abf4412f315ac82"
     },
     "priaxor": {
       "status": "matched",
-      "date": "2026-11-28T00:35:26.572632Z",
+      "date": "2026-11-28T14:19:02.306341Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d97571413b86fc0097327925e85d9bbdb71e6838cf0f5cf124cecdc2a55b51ce"
     },
     "proline": {
       "status": "matched",
-      "date": "2026-11-28T00:35:26.507839Z",
+      "date": "2026-11-28T14:19:03.979167Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "15ab1bfd06f03564c0b6b6035a657a44cfe1ab41eb15de9ee7a2c8f37a17d63a"
     },
     "propulse_epa": {
       "status": "matched",
-      "date": "2026-11-28T00:35:26.737274Z",
+      "date": "2026-11-28T14:19:03.976822Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "00d092195573a8baa8ebbd9064294f7ecb953a9f1c02ceefbb2fd8428a13a76f"
     },
     "epa_95783_2": {
       "status": "matched",
-      "date": "2026-11-28T00:35:26.942212Z",
+      "date": "2026-11-28T14:19:06.869230Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b937cb339bdca07bff3d787a8a97f93409b95ad254304d930d5706797307fc37"
     },
     "epa_2749_652": {
       "status": "matched",
-      "date": "2026-11-28T00:35:27.068577Z",
+      "date": "2026-11-28T14:19:07.665585Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b59f2298e6c7f1e7df6ffac48503f57337a5ae22d91903e70aa4b82b28dff86e"
     },
     "epa_91234_345": {
       "status": "matched",
-      "date": "2026-11-28T00:35:27.703495Z",
+      "date": "2026-11-28T14:19:06.641957Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "93065f2bef8c000335d5e58399eb789b7b4dda539a141638d1e01def50964641"
     },
     "prozio_sc": {
       "status": "matched",
-      "date": "2026-11-28T00:35:27.334533Z",
+      "date": "2026-11-28T14:19:04.947952Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "bb4b67a1c97b28750988dde38a47ab6249ac1fa8b75cfc1420af84d9af0fa88c"
     },
     "quadris": {
       "status": "matched",
-      "date": "2026-11-28T00:35:28.652181Z",
+      "date": "2026-11-28T14:19:08.397397Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "e53ff9f34ea9494f8647cb7813c676184b9569a4551392a74529d752af5982f4"
+      "sha256": "d918ab23bed8c7cb59448abab94b1c418bf238a56ce856b9ae98182446952528"
     },
     "epa_59639_227": {
       "status": "matched",
-      "date": "2026-11-28T00:35:27.643121Z",
+      "date": "2026-11-28T14:19:07.417317Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a25c6c4c002550855602ba889e3aebcd6d2890bafe1489c5e12fd38536776247"
     },
     "quash": {
       "status": "matched",
-      "date": "2026-11-28T00:35:28.299930Z",
+      "date": "2026-11-28T14:19:07.182743Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "071adb2416de9ebcb0dce78e585802b79fbd464d3bd3e51b9e0f25e21420713f"
     },
     "epa_84059_22": {
       "status": "matched",
-      "date": "2026-11-28T00:35:40.948197Z",
+      "date": "2026-11-28T14:19:31.695872Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c74dc72288cbb5e7bcde4c649d961d1a912cba9de28f91559bae66ec2bc9bf85"
     },
     "regalia": {
       "status": "matched",
-      "date": "2026-11-28T00:35:28.440409Z",
+      "date": "2026-11-28T14:19:07.605191Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cd1040c30213948f5a3d6b448294981ab3044bd1a9fd5fc76b8e8ef0977f9ea1"
     },
     "regalia_rx": {
       "status": "matched",
-      "date": "2026-11-28T00:35:28.481451Z",
+      "date": "2026-11-28T14:19:08.242345Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "983bea74c3ddd7d7db5b98f422f463f39d67452690517180efec1a2ac4d2e0f3"
     },
     "republic": {
       "status": "matched",
-      "date": "2026-11-28T00:35:28.565399Z",
+      "date": "2026-11-28T14:19:07.777387Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cd59959fa9dd71b432e14e3b673760de9a8f4c8cace97166074f5f9b6e386da4"
     },
     "revytek_gb0": {
       "status": "matched",
-      "date": "2026-11-28T00:35:28.674476Z",
+      "date": "2026-11-28T14:19:08.298676Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9c09d57ee85884b46d1ab9d5b5be361b1d40f4c4cb4bb9e4e5301707033f1cbb"
     },
     "epa_93051_4": {
       "status": "matched",
-      "date": "2026-11-28T00:35:28.925052Z",
+      "date": "2026-11-28T14:19:11.483982Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "50f6582f67c9846cc789b968d5f56008fc5f1a0f9bc330d264b97879753dbca9"
     },
     "epa_103591_5": {
       "status": "matched",
-      "date": "2026-11-28T00:35:29.100448Z",
+      "date": "2026-11-28T14:19:11.051128Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0db3b895596846b56fa7bc19152d81fb42472e8c8714d3b7b9cfdc3d3899d9b1"
     },
     "satori": {
       "status": "matched",
-      "date": "2026-11-28T00:35:29.061323Z",
+      "date": "2026-11-28T14:19:08.955023Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "de65b169069da9025e7d5712a2347fd4dfe45b577df2566ee57c50fed9b2072e"
     },
     "epa_7969_309": {
       "status": "matched",
-      "date": "2026-11-28T00:35:29.216201Z",
+      "date": "2026-11-28T14:19:10.478627Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "75089d429a2e3bfd42e6d6b837a6bcf248f4846401adb7b892dd139ee467afa7"
     },
     "serenade_aso": {
       "status": "matched",
-      "date": "2026-11-28T00:35:30.287310Z",
+      "date": "2026-11-28T14:19:13.596351Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "37638ba15a3a2203c9ef75dbc48c94e2cad04b7a59e11250fb845f3c02578ddb"
     },
     "epa_264_1151": {
       "status": "matched",
-      "date": "2026-11-28T00:35:32.239038Z",
+      "date": "2026-11-28T14:19:17.552936Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f7c47e4627ffd70f8cf182988a0fd67fbd1551db292f2d51ae55fd17f6b00cc7"
     },
     "serenade_opti": {
       "status": "matched",
-      "date": "2026-11-28T00:35:29.695294Z",
+      "date": "2026-11-28T14:19:12.055207Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b501669187a24d3170fbc4c9652cdc90912f70a3d45bbe8e069f09c242013c1f"
     },
     "epa_71840_18": {
       "status": "matched",
-      "date": "2026-11-28T00:35:30.833490Z",
+      "date": "2026-11-28T14:19:13.431449Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "91cf4b149219309323676ef82104cd3e3eb9a3317986f01ecbedabcc2825c839"
     },
     "epa_72662_11": {
       "status": "matched",
-      "date": "2026-11-28T00:35:30.753930Z",
+      "date": "2026-11-28T14:19:16.582670Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e57cea1d94912ecdc5a57cd896d8cb596cc21f4c3b6f00aa8302bfb8945a5e46"
     },
     "sonata_current": {
       "status": "matched",
-      "date": "2026-11-28T00:35:30.911395Z",
+      "date": "2026-11-28T14:19:14.181009Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a36486e19f016e3d349dea5e519fed05b9a9cbed86d8d3d98ccf562e09099a19"
     },
     "stargus": {
       "status": "matched",
-      "date": "2026-11-28T00:35:30.923643Z",
+      "date": "2026-11-28T14:19:14.290686Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "defd24cf998f86be9291cdfd76f9bf9717a6eaf2a478133382b923a0c4f5a23e"
     },
     "epa_100_1770": {
       "status": "matched",
-      "date": "2026-11-28T00:35:31.557422Z",
+      "date": "2026-11-28T14:19:15.030095Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0d1dab2bb0512dd3addcb95b261697af81bd0c558ebbda5ce0410448d2d14694"
     },
     "epa_70506_440": {
       "status": "matched",
-      "date": "2026-11-28T00:35:31.824209Z",
+      "date": "2026-11-28T14:19:16.799270Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f682d9bc7025610ea4c8b3b77ea75c0474a6fd44dd0297618f089edcdf8e6365"
     },
     "epa_70506_508": {
       "status": "matched",
-      "date": "2026-11-28T00:35:32.197674Z",
+      "date": "2026-11-28T14:19:18.223073Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f8ab959cdd656be50e238f0c4f00da6838517f16d29ede4ad824e4464d3e03d5"
     },
     "tetraban": {
       "status": "matched",
-      "date": "2026-11-28T00:35:32.250370Z",
+      "date": "2026-11-28T14:19:17.674417Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5cf5205cf6f53ceabe9a355ec4625cb80416a2ceea8aa34fdf84f438d2b96c82"
     },
     "epa_33270_32": {
       "status": "matched",
-      "date": "2026-11-28T00:35:32.891616Z",
+      "date": "2026-11-28T14:19:19.419522Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "11186dc9225211a5e2a725367d4c13f4276c4660bfbc8a0fd57ad4e8f307189c"
     },
     "epa_84229_47": {
       "status": "matched",
-      "date": "2026-11-28T00:35:32.978231Z",
+      "date": "2026-11-28T14:19:19.628165Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "821c972bfb7f26e06344151e8ca957b8a68d81e4ed1cfb0c88337218e50540e5"
     },
     "epa_92647_2": {
       "status": "matched",
-      "date": "2026-11-28T00:35:34.180285Z",
+      "date": "2026-11-28T14:19:24.402442Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b9c39c63036dc6143b5b32956aeeb2c6fcbcbc0196d1bd06b7bb5549fb67572f"
     },
     "epa_60063_86": {
       "status": "matched",
-      "date": "2026-11-28T00:35:33.120800Z",
+      "date": "2026-11-28T14:19:20.025459Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1fd34feacaa9ea9a6e85dd4d4771eebde7dbed077ec6cc9dc98bee582748b980"
     },
     "vacciplant": {
       "status": "matched",
-      "date": "2026-11-28T00:35:33.971649Z",
+      "date": "2026-11-28T14:19:20.803513Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9eff80253bc4b80fd8b214087ef9c654c0576ad64418e705ce005d3ce28e65d2"
     },
     "epa_62719_788": {
       "status": "matched",
-      "date": "2026-11-28T00:35:33.382590Z",
+      "date": "2026-11-28T14:19:20.657212Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d8eb4688cbf0eb0fb97a5eae938be6abe12264752012f308fc2eef2a4880b89d"
     },
     "vertisan": {
       "status": "matched",
-      "date": "2026-11-28T00:35:39.987337Z",
+      "date": "2026-11-28T14:19:38.490642Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "067c548d29a2e01f5a26e26a55ee4105d35c84b2f37a15c48cc3be3e58788221"
     },
     "viatude": {
       "status": "matched",
-      "date": "2026-11-28T00:35:34.625220Z",
+      "date": "2026-11-28T14:19:21.166854Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "67ccf40ac5102cab98171532a00e202d6d3fcac2f5bef14bc6f925ebb70e6d25"
     },
     "epa_10163_405": {
       "status": "matched",
-      "date": "2026-11-28T00:35:34.634728Z",
+      "date": "2026-11-28T14:19:22.111136Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "db4f8e37bda74365a3006bdc77a3c6752b408782246db698b990ee408d5b109a"
     },
     "zolera_fx": {
       "status": "matched",
-      "date": "2026-11-28T00:35:34.861846Z",
+      "date": "2026-11-28T14:19:23.340817Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e5605d2720c37bc9be93ddee9c47ffd1a8455c1b87b3971ad8147dafda4f50fc"
     },
     "epa_70506_443": {
       "status": "matched",
-      "date": "2026-11-28T00:35:35.249026Z",
+      "date": "2026-11-28T14:19:25.014637Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7bfb7d43fefd6bf28aa061d6dfdba713524a21ddf9d157ac9dca8bc54efeae2c"
     },
     "zorina": {
       "status": "matched",
-      "date": "2026-11-28T00:35:35.291246Z",
+      "date": "2026-11-28T14:19:24.572176Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ce8a647c3988510c62f50b0d5dcffee2789fb35667b25ce3d2b11f174675281d"
     }
@@ -1723,7 +1723,7 @@
   "feedChecks": {
     "uk": {
       "status": "matched",
-      "date": "2026-11-28T00:35:42.229272Z",
+      "date": "2026-11-28T14:19:39.772595Z",
       "url": "https://kentuckypestnews.wordpress.com/2026/03/24/consider-a-foliar-fungicide-application-on-canola-for-management-of-white-mold-2/",
       "modified": "2026-03-24T14:17:31-04:00",
       "title": "Consider a Foliar Fungicide Application on Canola for Management of White Mold",
@@ -1731,7 +1731,7 @@
     },
     "ut": {
       "status": "matched",
-      "date": "2026-11-28T00:35:43.775434Z",
+      "date": "2026-11-28T14:19:40.284781Z",
       "url": "https://news.utcrops.com/2026/02/white-mold-sclerotinia-stem-rot-in-tennessee-winter-canola/",
       "modified": "2026-06-22T09:33:06",
       "title": "White Mold (Sclerotinia Stem Rot) in Tennessee Winter Canola",
@@ -13841,8 +13841,7 @@
   "scope": "Tracked EPA records, reviewed primary PDFs and two Extension feeds. No automatic approval of changed use directions.",
   "summary": {
     "epaChecks": {
-      "matched": 194,
-      "changed": 2
+      "unavailable": 196
     },
     "checks": {
       "matched": 121,
