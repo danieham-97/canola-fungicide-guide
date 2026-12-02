@@ -1,1721 +1,1721 @@
 {
   "schema": 1,
   "reviewedHash": "400edb4e6323989c0c80b081544d08781316fb5392e12a108583d1c64997ef63",
-  "startedAt": "2026-12-01T07:46:08.687259Z",
-  "generatedAt": "2026-12-01T07:47:28.178646Z",
+  "startedAt": "2026-12-02T14:28:29.916996Z",
+  "generatedAt": "2026-12-02T14:43:40.701148Z",
   "requestTimeoutSeconds": 20,
   "epaChecks": {
     "100-1093": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:18.941182Z",
-      "result": "Not verified: Remote end closed connection without response"
+      "status": "matched",
+      "date": "2026-12-02T14:28:49.387752Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "100-1098": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:18.940234Z",
-      "result": "Not verified: Remote end closed connection without response"
+      "status": "matched",
+      "date": "2026-12-02T14:28:49.759687Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "100-1262": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:18.939586Z",
-      "result": "Not verified: Remote end closed connection without response"
+      "date": "2026-12-02T14:29:09.090718Z",
+      "result": "Not verified: HTTP Error 502: Proxy Error"
     },
     "100-1312": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:18.940997Z",
-      "result": "Not verified: Remote end closed connection without response"
+      "date": "2026-12-02T14:29:09.398719Z",
+      "result": "Not verified: HTTP Error 502: Proxy Error"
     },
     "100-1471": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.131250Z",
-      "result": "Not verified: Remote end closed connection without response"
+      "date": "2026-12-02T14:29:29.274038Z",
+      "result": "Not verified: HTTP Error 502: Proxy Error"
     },
     "100-1475": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.130012Z",
-      "result": "Not verified: Remote end closed connection without response"
+      "date": "2026-12-02T14:29:29.873533Z",
+      "result": "Not verified: HTTP Error 502: Proxy Error"
     },
     "100-1476": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128569Z",
-      "result": "Not verified: Remote end closed connection without response"
+      "status": "matched",
+      "date": "2026-12-02T14:29:28.063354Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "100-1480": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128855Z",
-      "result": "Not verified: Remote end closed connection without response"
+      "date": "2026-12-02T14:29:49.960501Z",
+      "result": "Not verified: The read operation timed out"
     },
     "100-1601": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:39.314942Z",
-      "result": "Not verified: Remote end closed connection without response"
+      "date": "2026-12-02T14:30:05.573925Z",
+      "result": "Not verified: HTTP Error 502: Proxy Error"
     },
     "100-1602": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128883Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:30:09.000872Z",
+      "result": "Not verified: HTTP Error 502: Proxy Error"
     },
     "100-1605": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128892Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:30:10.810476Z",
+      "result": "Not verified: The read operation timed out"
     },
     "100-1613": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128898Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:30:27.811854Z",
+      "result": "Not verified: HTTP Error 502: Proxy Error"
     },
     "100-1716": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128904Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:30:45.679809Z",
+      "result": "Not verified: The read operation timed out"
     },
     "100-1770": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128909Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:30:45.928495Z",
+      "result": "Not verified: HTTP Error 502: Proxy Error"
     },
     "100-617": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128914Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:30:31.047427Z",
+      "result": "Not verified: The read operation timed out"
     },
     "101458-5": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128919Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:30:48.047726Z",
+      "result": "Not verified: The read operation timed out"
     },
     "10163-324": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128924Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:10.198520Z",
+      "result": "Not verified: The read operation timed out"
     },
     "10163-332": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128929Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:30:55.968707Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "10163-397": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128934Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:30:56.216837Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "10163-405": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128939Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:08.284870Z",
+      "result": "Not verified: The read operation timed out"
     },
     "101986-4": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128943Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:06.255699Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "103591-138": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128948Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:37.624655Z",
+      "result": "Not verified: HTTP Error 502: Proxy Error"
     },
     "103591-5": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128953Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:16.544278Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "104810-3": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128957Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:49.397068Z",
+      "result": "Not verified: HTTP Error 502: Proxy Error"
     },
     "105211-92": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128962Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:30.435597Z",
+      "result": "Not verified: The read operation timed out"
     },
     "1381-244": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128967Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:26.830937Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "1381-267": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128971Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:37.119376Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "19713-715": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128976Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:50.671966Z",
+      "result": "Not verified: The read operation timed out"
     },
     "228-720": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128981Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:47.406513Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "228-721": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128986Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:57.863390Z",
+      "result": "Not verified: The read operation timed out"
     },
     "264-1078": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128990Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:31:57.695514Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "264-1084": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.128994Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:32:30.807406Z",
+      "result": "Not verified: The read operation timed out"
     },
     "264-1151": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129013Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:32:10.553842Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "264-1152": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129017Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:32:17.931930Z",
+      "result": "Not verified: The read operation timed out"
     },
     "264-1153": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129021Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:32:08.361341Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "264-1160": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129026Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:32:28.307393Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "264-825": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129031Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:32:51.301394Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "2686-22": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129035Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:32:28.218853Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "2749-649": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129039Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:08.361456Z",
+      "result": "Not verified: The read operation timed out"
     },
     "2749-652": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129044Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:32:47.502522Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "2749-655": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129048Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:32:51.191601Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "279-3592": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129053Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:07.739730Z",
+      "result": "Not verified: The read operation timed out"
     },
     "2935-560": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129057Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:01.479129Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "33270-32": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129062Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:01.587481Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "34704-1068": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129066Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:11.765727Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "34704-1141": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129071Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:11.875666Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "34704-1163": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129100Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:18.028167Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "34704-924": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129105Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:18.650588Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "352-834": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129112Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:22.054961Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "352-836": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129121Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:22.164023Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "352-840": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129128Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:28.314199Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "352-942": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129134Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:28.937290Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "42750-261": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129141Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:34:02.953509Z",
+      "result": "Not verified: HTTP Error 502: Proxy Error"
     },
     "42750-289": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129147Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:32.451710Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "44956-6": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129154Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:38.600448Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "45002-24": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129160Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:39.225553Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "45002-56": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129167Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:34:03.849075Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "51517-11": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129174Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:48.889065Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "52287-25": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129182Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:49.512492Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "58866-12": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129190Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:33:59.176368Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "59639-147": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129197Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:34:09.743604Z",
+      "result": "Not verified: The read operation timed out"
     },
     "59639-198": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129204Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:34:09.465137Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "59639-227": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129211Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:34:22.853929Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "60063-12": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129216Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:34:23.497337Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "60063-59": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129221Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:34:29.698527Z",
+      "result": "Not verified: The read operation timed out"
     },
     "60063-80": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129226Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:34:29.975637Z",
+      "result": "Not verified: The read operation timed out"
     },
     "60063-81": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129230Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:34:42.293084Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "60063-83": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129234Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:34:42.947693Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "60063-86": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129239Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:34:38.471896Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "60063-93": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129243Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:35:09.956452Z",
+      "result": "Not verified: The read operation timed out"
     },
     "61842-16": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129248Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:34:58.748411Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "61842-18": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129252Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:34:52.668221Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "62719-754": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129257Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:35:01.966999Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "62719-788": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129261Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:35:08.247938Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "64137-13": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129266Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:35:29.456932Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "66222-145": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129269Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:35:20.047083Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "66222-307": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129273Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:35:27.948481Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "67690-109": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129277Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:35:39.013470Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "67702-2": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129281Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:35:39.279867Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "67702-22": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129285Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:35:57.936234Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "68573-2": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129290Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:35:39.365016Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "70051-107": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129294Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:35:59.250433Z",
+      "result": "Not verified: The read operation timed out"
     },
     "70051-2": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129300Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:35:49.568591Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "70299-28": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129305Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:35:49.652644Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "70506-243": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129309Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:35:59.856349Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "70506-351": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129313Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:35:59.940136Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "70506-438": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129317Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:30.460160Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "70506-440": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129321Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:36:09.503440Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "70506-442": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129325Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:33.976714Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "70506-443": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129328Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:36:10.030093Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "70506-444": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129333Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:13.791490Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "70506-508": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129337Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:14.317722Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "70506-608": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129340Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:24.080433Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "71512-22": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129344Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:18.605558Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "71532-35": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129348Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:28.893001Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "71771-14": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129354Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:28.368647Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "71840-18": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129359Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:48.389774Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "71962-1": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129365Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:36.423767Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "71962-2": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129370Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:47.073851Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "72431-1": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129376Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:53.997831Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "72662-10": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129385Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:55.074429Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "72662-11": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129390Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:36:54.603586Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "72662-12": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129395Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:01.946228Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "72662-15": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129401Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:14.018454Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "72662-17": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129407Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:06.251679Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "72662-19": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129413Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:10.730803Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "73049-522": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129420Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:13.233603Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "73049-557": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129425Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:26.258452Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "73049-558": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129429Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:30.751203Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "73049-559": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129434Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:33.247203Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "73049-560": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129438Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:22.584849Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "73314-20": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129442Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:40.144655Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "73771-11": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129448Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:30.547193Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "73771-5": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129454Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:50.549452Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "73806-1": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129460Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:50.762749Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "73806-2": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129466Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:37:51.906407Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "73806-3": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129473Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:00.165816Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "73806-5": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129479Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:10.570543Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "75747-3": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129486Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:10.778133Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "75747-5": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129491Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:11.911407Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-186": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129495Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:20.186948Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-197": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129499Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:30.591677Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-289": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129505Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:17.290883Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "7969-309": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129509Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:31.926788Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-310": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129514Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:37.311978Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-311": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129518Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:40.208114Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-406": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129522Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:50.686979Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-408": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129527Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:39.435663Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "7969-409": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129530Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:53.922608Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "7969-411": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129534Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:38:59.456795Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-486": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129538Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:00.229177Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-508": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129542Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:10.707436Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "8033-122": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129545Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:13.943686Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "8033-124": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129549Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:22.145890Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "8033-125": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129555Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:05.569874Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "8033-126": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129558Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:09.858237Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "81606-1": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129562Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:29.879383Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "82940-1": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129565Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:32.346109Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "83070-14": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129569Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:33.964787Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "83100-82": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129573Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:53.060153Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "83529-124": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129576Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:59.739162Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "83529-161": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129580Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:50.011237Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "83529-284": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129583Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:51.611364Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "83529-368": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129587Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:04.554527Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "83529-64": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129591Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:39:55.898807Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "83772-12": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129594Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:03.347874Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "84059-22": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129598Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:06.186512Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "84059-28": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129601Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:10.029289Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "84059-3": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129606Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:13.637048Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "84059-34": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129610Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:14.842602Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "84059-6": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129614Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:16.485983Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "84229-3": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129618Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:20.316849Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "84229-47": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129622Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:23.925096Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "85678-69": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129627Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:25.130330Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "86431-37": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129631Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:26.774432Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "87373-10": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129636Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:30.606947Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "87373-6": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129640Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:34.213733Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "87749-1": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129643Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:35.419840Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "88760-10": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129647Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:37.060968Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "88760-11": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129650Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:40.895022Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "89083-1": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129656Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:44.500381Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "89118-11": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129659Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:45.707218Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "89118-14": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129663Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:47.350405Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "89118-17": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129667Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:40:49.497629Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "89118-18": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129670Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:54.788699Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "89152-4": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129676Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:40:53.818205Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "89167-39": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129679Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:40:56.510110Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "89167-83": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129683Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:40:59.784810Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "89168-114": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129687Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:41:03.985158Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "89168-41": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129691Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:41:05.075800Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "89615-2": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129698Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:41:10.479753Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "89615-3": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129704Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:41:10.072674Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "91234-158": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129712Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:41:20.466107Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "91234-210": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129715Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:41:18.564640Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "91234-248": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129719Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:41:20.359447Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "91234-268": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129723Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:41:20.767717Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "91234-345": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129727Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:41:35.164842Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "91234-412": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129731Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:41:30.648153Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "91234-74": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129734Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:41:36.714801Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "91473-1": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129738Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:41:37.105144Z",
+      "result": "Not verified: HTTP Error 500: Proxy Error"
     },
     "91865-2": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129742Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:41:40.715877Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "92032-1": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129746Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:41:41.200973Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "92144-2": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129750Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:41:49.295195Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "92144-3": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129754Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:41:57.330405Z",
+      "result": "Not verified: The read operation timed out"
     },
     "92144-4": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129757Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:41:51.004697Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "92647-2": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129764Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:41:46.406471Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "93051-4": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129767Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:42:06.158805Z",
+      "result": "Not verified: HTTP Error 500: Proxy Error"
     },
     "93505-1": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129771Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:42:04.503910Z",
+      "result": "Not verified: HTTP Error 500: Proxy Error"
     },
     "93809-9": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129775Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:41:56.477637Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "93930-4": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129779Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:42:06.532941Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "93930-78": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129783Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:42:07.617477Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "94614-9": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129788Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:42:14.791936Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "94730-6": {
       "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129791Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "date": "2026-12-02T14:42:16.445754Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "95653-1": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129795Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:42:13.938647Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "95783-2": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129814Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:42:21.760416Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "99270-1": {
-      "status": "unavailable",
-      "date": "2026-12-01T07:46:29.129820Z",
-      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
+      "status": "matched",
+      "date": "2026-12-02T14:42:18.590199Z",
+      "result": "Federal record matches reviewed baseline"
     }
   },
   "checks": {
     "epa_86431_37": {
       "status": "matched",
-      "date": "2026-12-01T07:46:39.894772Z",
+      "date": "2026-12-02T14:42:22.686933Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7d9269c056f930757669675ff329b40bd1374c5d2ebbbedfd4d6d94ab8ea1c08"
     },
     "epa_83529_64": {
       "status": "matched",
-      "date": "2026-12-01T07:46:41.626131Z",
+      "date": "2026-12-02T14:42:24.172144Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "61b1a1b94b9797a4d1d5dfb594f34b6d18f55693acded2000deeb0894dac31cd"
     },
     "epa_100_1716": {
       "status": "matched",
-      "date": "2026-12-01T07:46:39.964688Z",
+      "date": "2026-12-02T14:42:22.689737Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d13e247415183dd51218322d66936bff033652690014970ef0e0a389f7a3522a"
     },
     "epa_91234_248": {
       "status": "matched",
-      "date": "2026-12-01T07:46:40.004287Z",
+      "date": "2026-12-02T14:42:22.758436Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3048c107ed018fce55b3a7c94d4c1398fb5ec50f98102cd57a7b811132f9edcd"
     },
     "affiance_gb3": {
       "status": "matched",
-      "date": "2026-12-01T07:46:40.623279Z",
+      "date": "2026-12-02T14:42:23.503368Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eef66975b74695c95f166f4c0a636c730b7863837a6320da5f7747fdc1da2ef1"
     },
     "aframe_live": {
       "status": "matched",
-      "date": "2026-12-01T07:46:41.989310Z",
+      "date": "2026-12-02T14:42:28.049638Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "776e73a8fb803a13cad090fa086f29192f8d13d070bd44727e82dbcf46e44267"
+      "sha256": "3ca1c00a883a7497cbbdd0f565b13509038425029cead24ad9eccdf86ecd0639"
     },
     "epa_83070_14": {
       "status": "matched",
-      "date": "2026-12-01T07:46:40.350674Z",
+      "date": "2026-12-02T14:42:24.133292Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7ad8e55058f5bfaaca9fc0dee75e14873a14f61872630b193836722bc12b117e"
     },
     "andiamo": {
       "status": "matched",
-      "date": "2026-12-01T07:46:41.009335Z",
+      "date": "2026-12-02T14:42:23.799125Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1162b7c1b795341a87e183ff904c3b0db97fefa5a46c8cf3899dd8bed28851f4"
     },
     "aproach": {
       "status": "matched",
-      "date": "2026-12-01T07:46:41.199435Z",
+      "date": "2026-12-02T14:42:24.111616Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e86aee8819eba1f87218db456f752a38dddd34b0eace316634edef858f5ec2cb"
     },
     "epa_75747_3": {
       "status": "matched",
-      "date": "2026-12-01T07:46:41.264089Z",
+      "date": "2026-12-02T14:42:24.815461Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1b3820d1c010029e57ef7c3c67ae1ef1d48d225499d0209310ce48b7ad59ad0f"
     },
     "epa_75747_5": {
       "status": "matched",
-      "date": "2026-12-01T07:46:52.890523Z",
+      "date": "2026-12-02T14:42:46.348485Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1c7a34d9bfaa70e998ceb95a9e89740b513c1e7fa6128e356fe9b079c0a101e4"
     },
     "epa_91234_74": {
       "status": "matched",
-      "date": "2026-12-01T07:46:41.907681Z",
+      "date": "2026-12-02T14:42:27.018307Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7f761ecb32eb97486b07db37ac9e27a84029d3ec8a92297e0e62f5b0de65b0e3"
     },
     "aurelia": {
       "status": "matched",
-      "date": "2026-12-01T07:46:42.291080Z",
+      "date": "2026-12-02T14:42:25.548745Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "853aa7ebcb7e3691ffe59cb692bdf457f43174756f5a5348b62f17ba2204dc7b"
     },
     "epa_93930_4": {
       "status": "matched",
-      "date": "2026-12-01T07:46:43.192786Z",
+      "date": "2026-12-02T14:42:26.353069Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "fbecdfeb8009ec692865482589c66573faa7492ebe7727440d4ceb4e011657c4"
     },
     "aviv": {
       "status": "changed",
-      "date": "2026-12-01T07:46:42.520987Z",
+      "date": "2026-12-02T14:42:27.060671Z",
       "result": "PDF changed; directions withheld pending review",
       "sha256": "41d99ad7547d487500208d4bddb1c095e7bc51ce8b05a41ae5bcbe555d9ec232"
     },
     "epa_89167_39": {
       "status": "matched",
-      "date": "2026-12-01T07:46:44.462021Z",
+      "date": "2026-12-02T14:42:30.108941Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1a55492f9886334ada0bbba92c9f345803f3e1d5caf4d16c3411ad835058006f"
     },
     "epa_93809_9": {
       "status": "matched",
-      "date": "2026-12-01T07:46:43.057567Z",
+      "date": "2026-12-02T14:42:27.887422Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a39eaa100ad8354d797133fee54e81014ad2cbdaf07a6404e1db2d4754e8b914"
     },
     "epa_2749_655": {
       "status": "matched",
-      "date": "2026-12-01T07:46:43.538400Z",
+      "date": "2026-12-02T14:42:28.636266Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ef1d070359588fde2cf990b997cc1639dae570c75820743723ecfbc892b6f1a9"
     },
     "azoxystar": {
       "status": "matched",
-      "date": "2026-12-01T07:46:43.373454Z",
+      "date": "2026-12-02T14:42:28.228175Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "99541bbef531eabb0345696eb3f015dee762aa69a8b02de4b0c3cc9b2de734e3"
     },
     "epa_71532_35": {
       "status": "matched",
-      "date": "2026-12-01T07:46:44.702237Z",
+      "date": "2026-12-02T14:42:30.029502Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "66e637cbc23252aba7db165d9186f3126e569f5b5b033b353d95849cf6ad3018"
     },
     "epa_103591_138": {
       "status": "matched",
-      "date": "2026-12-01T07:46:44.022616Z",
+      "date": "2026-12-02T14:42:30.826111Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "2a9f17753575aeaa49c988702b313ef434c9d229934b01bfbe8ce5578cd7b664"
     },
     "epa_85678_69": {
       "status": "matched",
-      "date": "2026-12-01T07:46:45.274562Z",
+      "date": "2026-12-02T14:42:31.845074Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0cf1503800332755790512baa715231a338edb701cdd7fd7e7cc1fff0d6b1416"
     },
     "azoxy_sc": {
       "status": "matched",
-      "date": "2026-12-01T07:46:45.720596Z",
+      "date": "2026-12-02T14:42:30.994474Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7d95d62ce2c82ea84f9f3b2d84368e2b117f0e8d1d5e881c6ff6c6c96021956f"
     },
     "azterknot_gb0": {
       "status": "matched",
-      "date": "2026-12-01T07:46:45.285084Z",
+      "date": "2026-12-02T14:42:31.601169Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "584b53b4c48612fa056c4d0f593769ec8fa874114c16051ff50186356116e97b"
     },
     "azteroid33": {
       "status": "matched",
-      "date": "2026-12-01T07:46:45.799696Z",
+      "date": "2026-12-02T14:42:33.055826Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1006f0bb41a3d5636a8e77dad3344036ad56bb70057694d832986a332e72b03b"
     },
     "epa_89118_18": {
       "status": "matched",
-      "date": "2026-12-01T07:46:47.500749Z",
+      "date": "2026-12-02T14:42:32.765534Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ec877e4a20ebc74ee8d66c449430733e7339d2160ec5f8fee92592081d57dab2"
     },
     "epa_228_720": {
       "status": "matched",
-      "date": "2026-12-01T07:46:46.849941Z",
+      "date": "2026-12-02T14:42:33.859478Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c693668d8f95c033941e488971f70e6ee880c567a0529b6240a379a8dde744a3"
     },
     "epa_93505_1": {
       "status": "matched",
-      "date": "2026-12-01T07:46:47.252784Z",
+      "date": "2026-12-02T14:42:33.511063Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c7bff7b69da19ec18cc598906214f6c43fbe0961ee869b8b7f9d750c474c9fd4"
     },
     "ballad_plus": {
       "status": "matched",
-      "date": "2026-12-01T07:46:47.442037Z",
+      "date": "2026-12-02T14:42:34.051842Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "50fed582e40faf162d80e0bce82834b6c78309c536f3c81a9e97cb956779fa84"
     },
     "epa_60063_80": {
       "status": "matched",
-      "date": "2026-12-01T07:46:48.201359Z",
+      "date": "2026-12-02T14:42:34.038674Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "256d62ddbae32c877d7abae85015fb7e422c5fd0564f0ea8d08798168a5da6b8"
     },
     "bonafide": {
       "status": "matched",
-      "date": "2026-12-01T07:46:48.334587Z",
+      "date": "2026-12-02T14:42:34.702748Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0048579deb0255025deb9259bf492cec140da6f3916a2a5c299981e3a1429cf7"
     },
     "brixen": {
       "status": "matched",
-      "date": "2026-12-01T07:46:48.178511Z",
+      "date": "2026-12-02T14:42:34.927156Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c789becb3ff2b6b6926cef633be57be8324e72d7e78e87e3c0625d47e324c6d8"
     },
     "cortina_epa": {
       "status": "matched",
-      "date": "2026-12-01T07:46:49.465965Z",
+      "date": "2026-12-02T14:42:35.598651Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d89c769fb68627e989728a3598bc6b74e9ddb996a6999a333467dafbceae93ae"
     },
     "cover_live": {
       "status": "matched",
-      "date": "2026-12-01T07:46:48.283244Z",
+      "date": "2026-12-02T14:42:34.757355Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7e3dff3a4e3a07f99adbcba798e3c11cb187192bb76129cc340a699a4a31fece"
     },
     "epa_101458_5": {
       "status": "matched",
-      "date": "2026-12-01T07:46:50.833131Z",
+      "date": "2026-12-02T14:42:38.209655Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5ac34a6016692e53d3c5a323cb42a2373ecc73f134d459a2af9572d675444b86"
     },
     "epa_73049_558": {
       "status": "matched",
-      "date": "2026-12-01T07:46:49.940541Z",
+      "date": "2026-12-02T14:42:35.531688Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f8332013c930303517cfd275e25403857b9ff4fd9f42118952e5adbbdcc07280"
     },
     "epa_73049_559": {
       "status": "matched",
-      "date": "2026-12-01T07:46:50.008252Z",
+      "date": "2026-12-02T14:42:36.536715Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ee2422173460c8ad18125446af544d35409a53f19bb760f8e21df42327f4bb7a"
     },
     "epa_73049_557": {
       "status": "matched",
-      "date": "2026-12-01T07:46:51.605964Z",
+      "date": "2026-12-02T14:42:37.675299Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "6df079ca655a429552d9943e662b6a9191a39737e219aa0a637460b443a71975"
     },
     "epa_73049_560": {
       "status": "matched",
-      "date": "2026-12-01T07:46:51.533822Z",
+      "date": "2026-12-02T14:42:38.128752Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "90b08020f3ad762dd54ef8fc7edc4c8482f614806e05984673a075917ea6419f"
     },
     "epa_70506_351": {
       "status": "matched",
-      "date": "2026-12-01T07:46:51.634573Z",
+      "date": "2026-12-02T14:42:40.483209Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "21fcf8f139cf9ebef65a6134d1b1ef18926b4ec55a6117cdcca819ee5ccfdcf5"
     },
     "domark": {
       "status": "matched",
-      "date": "2026-12-01T07:46:51.790613Z",
+      "date": "2026-12-02T14:42:38.333989Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d45cd7f9a180e995503ee327dcd72b424d973249da3f24e23590445d92c004dc"
     },
     "endura": {
       "status": "matched",
-      "date": "2026-12-01T07:46:52.070011Z",
+      "date": "2026-12-02T14:42:38.624870Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e186240c9f74027939c1c5327679bca8e1c46f8afa14b92b4dd15dfb0a2155c8"
     },
     "endura_pro": {
       "status": "matched",
-      "date": "2026-12-01T07:46:52.244922Z",
+      "date": "2026-12-02T14:42:38.581443Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "8f3a0ace55a877e6e7ff74674ff26bb50abaabd1c7ca39840de4686e35fe81d5"
     },
     "entador": {
       "status": "matched",
-      "date": "2026-12-01T07:46:51.998344Z",
+      "date": "2026-12-02T14:42:38.949994Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eeaca6a227b6fcaf35b7a9578ff679b307b808882337894d481fc85b70af9ef0"
     },
     "epa_279_3592": {
       "status": "matched",
-      "date": "2026-12-01T07:46:53.327308Z",
+      "date": "2026-12-02T14:42:40.676873Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3722d1e280c7b31e5d767a2dbc821d2a30920e5c218dc4d3e6f9f1d82e837294"
     },
     "epa_91234_268": {
       "status": "matched",
-      "date": "2026-12-01T07:46:53.152661Z",
+      "date": "2026-12-02T14:42:40.794514Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3f7baeb26a55da816d58776256455233215e045de25ff3f3f43b27af85e2d220"
     },
     "everlon": {
       "status": "matched",
-      "date": "2026-12-01T07:46:52.587091Z",
+      "date": "2026-12-02T14:42:41.186656Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "fef4e2b6e8a844f395a264b92c832ed4dbc2448a8e444f3411500dc25f905778"
     },
     "fontelis_current": {
       "status": "matched",
-      "date": "2026-12-01T07:46:53.240121Z",
+      "date": "2026-12-02T14:42:40.884798Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eb8be714e504a0754b486becbbf19c1cd11138026e574ce81f7b249c1dd6828c"
     },
     "epa_92144_2": {
       "status": "matched",
-      "date": "2026-12-01T07:46:54.650349Z",
+      "date": "2026-12-02T14:42:43.550121Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9e66a6f7674728367dd2fa2f62555a22c4baa755aa071d8974cab6d3552f2a82"
     },
     "epa_92144_3": {
       "status": "matched",
-      "date": "2026-12-01T07:46:53.549623Z",
+      "date": "2026-12-02T14:42:42.808533Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "741bd28eaf79de631222b9f83236bd170fa6a3800b8b727da82be05fcb7d16e2"
     },
     "epa_70506_442": {
       "status": "matched",
-      "date": "2026-12-01T07:46:53.750123Z",
+      "date": "2026-12-02T14:42:43.391620Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cff52be426bc2864782dfad97ff916d6e8cc9eb9d195c1055565b74bfcc9f5af"
     },
     "gcs_azoxy": {
       "status": "matched",
-      "date": "2026-12-01T07:46:53.659051Z",
+      "date": "2026-12-02T14:42:43.322258Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5dc08f75268c9558cdc72c8714a364ba1ceaf37e2584395458b27915f85e34f5"
     },
     "epa_62719_754": {
       "status": "matched",
-      "date": "2026-12-01T07:46:53.898620Z",
+      "date": "2026-12-02T14:42:44.900324Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "2ddbc57cd17cde935f552fb5b7ed3ed2f23fe37898e81ce7b5a1ad053e70757e"
     },
     "epa_2686_22": {
       "status": "matched",
-      "date": "2026-12-01T07:46:55.974462Z",
+      "date": "2026-12-02T14:42:46.843756Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5a6d3df3bb9509b6b875003cf4e420b24103722bf0603ad39496f0152a693709"
     },
     "epa_59639_198": {
       "status": "matched",
-      "date": "2026-12-01T07:46:54.991197Z",
+      "date": "2026-12-02T14:42:45.337953Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d6d7b7e2a6d698507f408558bb161fec787d4cde6b2cddb9d2b6cf240bba8848"
     },
     "kenja": {
       "status": "matched",
-      "date": "2026-12-01T07:46:54.272915Z",
+      "date": "2026-12-02T14:42:45.483306Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1c1c286c84480a6a2e1a5eec608ae229b4360631db8e3c917673e000bd8fe065"
     },
     "epa_99270_1": {
       "status": "matched",
-      "date": "2026-12-01T07:46:55.100962Z",
+      "date": "2026-12-02T14:42:45.976980Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "928cb88abb88adda0879e2a3ee655bc271192b7d1e26ba8b62671050778ce9f8"
     },
     "epa_89168_41": {
       "status": "matched",
-      "date": "2026-12-01T07:46:57.599901Z",
+      "date": "2026-12-02T14:42:49.869754Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "83f07d5dae46e582c63ca6d6a036be6ae541a2783ecb621e492723407f2b8989"
     },
     "epa_34704_1163": {
       "status": "matched",
-      "date": "2026-12-01T07:46:55.560234Z",
+      "date": "2026-12-02T14:42:48.443792Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "41fd81dd317fce6ffe0c51718df505af5c8e4b4a25cd11f6e416b1e3b467004d"
     },
     "epa_264_1078": {
       "status": "matched",
-      "date": "2026-12-01T07:46:57.100315Z",
+      "date": "2026-12-02T14:42:49.495106Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "35d1f67aa2ff110b807279c7a50b3bad68079970a347de59ed044f99ba36cbfb"
     },
     "maxentis": {
       "status": "matched",
-      "date": "2026-12-01T07:46:56.068725Z",
+      "date": "2026-12-02T14:42:47.052988Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7823dfa2fd81b23d160097dd1b5597206a202ac56a91e48c1a9b05325a0672a4"
     },
     "epa_7969_310": {
       "status": "matched",
-      "date": "2026-12-01T07:46:58.555326Z",
+      "date": "2026-12-02T14:42:50.285896Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "4aefc94011709a82174af00a2265c35210ce2c46378254c605b097f56c087b7b"
     },
     "microp_supp3": {
       "status": "matched",
-      "date": "2026-12-01T07:46:56.619002Z",
+      "date": "2026-12-02T14:42:49.113488Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "6a548ac8c48ed165daf35232045608f972d3720bb01a55ed8774d84ea9c961f7"
     },
     "epa_72662_10": {
       "status": "matched",
-      "date": "2026-12-01T07:46:57.640550Z",
+      "date": "2026-12-02T14:42:49.746183Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "70104af7c143031ebba08eac8a95a062af482c7dba70e02df295474d1047d3e4"
     },
     "epa_89615_2": {
       "status": "matched",
-      "date": "2026-12-01T07:46:58.695792Z",
+      "date": "2026-12-02T14:42:51.713810Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3d7256f754f45458dbe3f91da61d0bd5df2e2f1d0227ab5a74c480ff37b03702"
     },
     "epa_89615_3": {
       "status": "matched",
-      "date": "2026-12-01T07:46:58.445986Z",
+      "date": "2026-12-02T14:42:53.368591Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "353d47db58a9c3e31f142629c8c38858759253b17984c34361afc605ac8c96aa"
     },
     "epa_60063_12": {
       "status": "matched",
-      "date": "2026-12-01T07:46:58.851822Z",
+      "date": "2026-12-02T14:42:50.604371Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5cdecb3e2ed5b4494b5e451ede6d788afa00c81671052f36ffcaea3e5eab6225"
     },
     "epa_100_1601": {
       "status": "matched",
-      "date": "2026-12-01T07:46:59.805674Z",
+      "date": "2026-12-02T14:42:51.038176Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "8e3912d7a677af7592e38d1bc19de53f55219ac35905d796c7de0ccbe33c6566"
     },
     "miravis_neo": {
       "status": "matched",
-      "date": "2026-12-01T07:47:01.547893Z",
+      "date": "2026-12-02T14:42:54.278221Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "95aefca23ec5f8b5224b16240d93c130c7691066770ab35858d6779b5ea9e340"
+      "sha256": "3a82e92d74c48d4f5aa629a502cde15bafd8bc63d2e0b7c90ad8c7c29f737a32"
     },
     "epa_100_1602": {
       "status": "matched",
-      "date": "2026-12-01T07:46:59.673320Z",
+      "date": "2026-12-02T14:42:52.739658Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c4e5f17d12f615d061474eb5832f22024a6878332dceca7a244091ab5084f1ca"
     },
     "epa_228_721": {
       "status": "matched",
-      "date": "2026-12-01T07:47:00.446415Z",
+      "date": "2026-12-02T14:42:54.137916Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "95ea887ae444170b8ba1a73cdb619bbdcbc8683ed17faa84aa3e7fb3375a37d1"
     },
     "oxidate": {
       "status": "matched",
-      "date": "2026-12-01T07:46:59.931902Z",
+      "date": "2026-12-02T14:42:53.238069Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a64eee3c267682552a716e0fa61c4edcb29aa1247b2ed0dea87c0164d803f804"
     },
     "epa_73806_3": {
       "status": "matched",
-      "date": "2026-12-01T07:47:01.303149Z",
+      "date": "2026-12-02T14:42:55.369193Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9717c8b46e2b0dde37d0a04ed567ce384ffa639aff932daa76e1fd3c7b871b95"
     },
     "epa_73806_1": {
       "status": "matched",
-      "date": "2026-12-01T07:47:02.550547Z",
+      "date": "2026-12-02T14:42:57.008900Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0e236cef23cdf9f67ae32afe46e415d01b2ab473a4b20ddbaee5dc62605fc995"
     },
     "epa_73806_5": {
       "status": "matched",
-      "date": "2026-12-01T07:47:02.276825Z",
+      "date": "2026-12-02T14:42:55.096849Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d3e9006847509609d7f51d1946b7f051018aceecc264b1db6fdd05ef8d34b563"
     },
     "epa_71771_14": {
       "status": "matched",
-      "date": "2026-12-01T07:47:02.616766Z",
+      "date": "2026-12-02T14:42:56.291776Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b771a0f9a79c33b29ae71e96a8cc8a2762abc036386e8b99b33c24f54f1cd064"
     },
     "phobos": {
       "status": "matched",
-      "date": "2026-12-01T07:47:02.230865Z",
+      "date": "2026-12-02T14:42:55.904615Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "bba2560a91a27f36eed8a89d497099b4924015fcd0c3fe4afae0cf3a5f99236d"
     },
     "polyversum": {
       "status": "matched",
-      "date": "2026-12-01T07:47:03.076392Z",
+      "date": "2026-12-02T14:42:56.526323Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ccbe5a4bd56b009ba6f40f500f2695bd6399b27ffbd94015966731204831cb0f"
     },
     "prabha": {
       "status": "matched",
-      "date": "2026-12-01T07:47:02.705948Z",
+      "date": "2026-12-02T14:42:56.624703Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "697e32789790b51a3ad450957c7bf4c593e68c32e4ce51fdcb267fc432d0901a"
     },
     "epa_64137_13": {
       "status": "matched",
-      "date": "2026-12-01T07:47:03.270541Z",
+      "date": "2026-12-02T14:42:59.291061Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "310eaadb8fd26d91145f5fb5e33e24ac43c8ea83e7346f162abf4412f315ac82"
     },
     "priaxor": {
       "status": "matched",
-      "date": "2026-12-01T07:47:03.278957Z",
+      "date": "2026-12-02T14:42:56.951468Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d97571413b86fc0097327925e85d9bbdb71e6838cf0f5cf124cecdc2a55b51ce"
     },
     "proline": {
       "status": "matched",
-      "date": "2026-12-01T07:47:04.002935Z",
+      "date": "2026-12-02T14:42:58.324482Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "15ab1bfd06f03564c0b6b6035a657a44cfe1ab41eb15de9ee7a2c8f37a17d63a"
     },
     "propulse_epa": {
       "status": "matched",
-      "date": "2026-12-01T07:47:04.244577Z",
+      "date": "2026-12-02T14:42:58.617059Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "00d092195573a8baa8ebbd9064294f7ecb953a9f1c02ceefbb2fd8428a13a76f"
     },
     "epa_95783_2": {
       "status": "matched",
-      "date": "2026-12-01T07:47:05.061330Z",
+      "date": "2026-12-02T14:42:59.986636Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b937cb339bdca07bff3d787a8a97f93409b95ad254304d930d5706797307fc37"
     },
     "epa_2749_652": {
       "status": "matched",
-      "date": "2026-12-01T07:47:05.706676Z",
+      "date": "2026-12-02T14:43:01.281706Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b59f2298e6c7f1e7df6ffac48503f57337a5ae22d91903e70aa4b82b28dff86e"
     },
     "epa_91234_345": {
       "status": "matched",
-      "date": "2026-12-01T07:47:05.516366Z",
+      "date": "2026-12-02T14:43:00.947508Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "93065f2bef8c000335d5e58399eb789b7b4dda539a141638d1e01def50964641"
     },
     "prozio_sc": {
       "status": "matched",
-      "date": "2026-12-01T07:47:04.522140Z",
+      "date": "2026-12-02T14:42:59.536750Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "bb4b67a1c97b28750988dde38a47ab6249ac1fa8b75cfc1420af84d9af0fa88c"
     },
     "quadris": {
       "status": "matched",
-      "date": "2026-12-01T07:47:06.429948Z",
+      "date": "2026-12-02T14:43:03.596086Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "c1c20e5ed5fec143c0d9fc031e2eb06c130e018c99369a4648f6672b2fa3fe47"
+      "sha256": "a8b540cf60cb9f6cc65593b28483cdeb8d1fc86aad0a51180dd6924e75ae34b8"
     },
     "epa_59639_227": {
       "status": "matched",
-      "date": "2026-12-01T07:47:05.982544Z",
+      "date": "2026-12-02T14:43:01.597369Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a25c6c4c002550855602ba889e3aebcd6d2890bafe1489c5e12fd38536776247"
     },
     "quash": {
       "status": "matched",
-      "date": "2026-12-01T07:47:05.982256Z",
+      "date": "2026-12-02T14:43:01.414035Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "071adb2416de9ebcb0dce78e585802b79fbd464d3bd3e51b9e0f25e21420713f"
     },
     "epa_84059_22": {
       "status": "matched",
-      "date": "2026-12-01T07:47:23.499056Z",
+      "date": "2026-12-02T14:43:34.815263Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c74dc72288cbb5e7bcde4c649d961d1a912cba9de28f91559bae66ec2bc9bf85"
     },
     "regalia": {
       "status": "matched",
-      "date": "2026-12-01T07:47:06.629755Z",
+      "date": "2026-12-02T14:43:01.660491Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cd1040c30213948f5a3d6b448294981ab3044bd1a9fd5fc76b8e8ef0977f9ea1"
     },
     "regalia_rx": {
       "status": "matched",
-      "date": "2026-12-01T07:47:06.701369Z",
+      "date": "2026-12-02T14:43:02.485495Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "983bea74c3ddd7d7db5b98f422f463f39d67452690517180efec1a2ac4d2e0f3"
     },
     "republic": {
       "status": "matched",
-      "date": "2026-12-01T07:47:06.596252Z",
+      "date": "2026-12-02T14:43:01.891114Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cd59959fa9dd71b432e14e3b673760de9a8f4c8cace97166074f5f9b6e386da4"
     },
     "revytek_gb0": {
       "status": "matched",
-      "date": "2026-12-01T07:47:06.970854Z",
+      "date": "2026-12-02T14:43:02.626308Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9c09d57ee85884b46d1ab9d5b5be361b1d40f4c4cb4bb9e4e5301707033f1cbb"
     },
     "epa_93051_4": {
       "status": "matched",
-      "date": "2026-12-01T07:47:08.356420Z",
+      "date": "2026-12-02T14:43:04.887115Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "50f6582f67c9846cc789b968d5f56008fc5f1a0f9bc330d264b97879753dbca9"
     },
     "epa_103591_5": {
       "status": "matched",
-      "date": "2026-12-01T07:47:07.403143Z",
+      "date": "2026-12-02T14:43:05.406080Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0db3b895596846b56fa7bc19152d81fb42472e8c8714d3b7b9cfdc3d3899d9b1"
     },
     "satori": {
       "status": "matched",
-      "date": "2026-12-01T07:47:07.543425Z",
+      "date": "2026-12-02T14:43:04.340979Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "de65b169069da9025e7d5712a2347fd4dfe45b577df2566ee57c50fed9b2072e"
     },
     "epa_7969_309": {
       "status": "matched",
-      "date": "2026-12-01T07:47:08.611831Z",
+      "date": "2026-12-02T14:43:06.287517Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "75089d429a2e3bfd42e6d6b837a6bcf248f4846401adb7b892dd139ee467afa7"
     },
     "serenade_aso": {
       "status": "matched",
-      "date": "2026-12-01T07:47:09.279611Z",
+      "date": "2026-12-02T14:43:05.767485Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "37638ba15a3a2203c9ef75dbc48c94e2cad04b7a59e11250fb845f3c02578ddb"
     },
     "epa_264_1151": {
       "status": "matched",
-      "date": "2026-12-01T07:47:12.396440Z",
+      "date": "2026-12-02T14:43:14.854169Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f7c47e4627ffd70f8cf182988a0fd67fbd1551db292f2d51ae55fd17f6b00cc7"
     },
     "serenade_opti": {
       "status": "matched",
-      "date": "2026-12-01T07:47:08.985174Z",
+      "date": "2026-12-02T14:43:06.729885Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b501669187a24d3170fbc4c9652cdc90912f70a3d45bbe8e069f09c242013c1f"
     },
     "epa_71840_18": {
       "status": "matched",
-      "date": "2026-12-01T07:47:11.124832Z",
+      "date": "2026-12-02T14:43:09.710634Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "91cf4b149219309323676ef82104cd3e3eb9a3317986f01ecbedabcc2825c839"
     },
     "epa_72662_11": {
       "status": "matched",
-      "date": "2026-12-01T07:47:11.249094Z",
+      "date": "2026-12-02T14:43:09.217785Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e57cea1d94912ecdc5a57cd896d8cb596cc21f4c3b6f00aa8302bfb8945a5e46"
     },
     "sonata_current": {
       "status": "matched",
-      "date": "2026-12-01T07:47:11.405026Z",
+      "date": "2026-12-02T14:43:09.928098Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a36486e19f016e3d349dea5e519fed05b9a9cbed86d8d3d98ccf562e09099a19"
     },
     "stargus": {
       "status": "matched",
-      "date": "2026-12-01T07:47:11.422315Z",
+      "date": "2026-12-02T14:43:09.859373Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "defd24cf998f86be9291cdfd76f9bf9717a6eaf2a478133382b923a0c4f5a23e"
     },
     "epa_100_1770": {
       "status": "matched",
-      "date": "2026-12-01T07:47:11.839246Z",
+      "date": "2026-12-02T14:43:11.655223Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0d1dab2bb0512dd3addcb95b261697af81bd0c558ebbda5ce0410448d2d14694"
     },
     "epa_70506_440": {
       "status": "matched",
-      "date": "2026-12-01T07:47:12.737114Z",
+      "date": "2026-12-02T14:43:12.036403Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f682d9bc7025610ea4c8b3b77ea75c0474a6fd44dd0297618f089edcdf8e6365"
     },
     "epa_70506_508": {
       "status": "matched",
-      "date": "2026-12-01T07:47:12.236171Z",
+      "date": "2026-12-02T14:43:12.328996Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f8ab959cdd656be50e238f0c4f00da6838517f16d29ede4ad824e4464d3e03d5"
     },
     "tetraban": {
       "status": "matched",
-      "date": "2026-12-01T07:47:12.928739Z",
+      "date": "2026-12-02T14:43:12.837891Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5cf5205cf6f53ceabe9a355ec4625cb80416a2ceea8aa34fdf84f438d2b96c82"
     },
     "epa_33270_32": {
       "status": "matched",
-      "date": "2026-12-01T07:47:13.904586Z",
+      "date": "2026-12-02T14:43:13.142173Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "11186dc9225211a5e2a725367d4c13f4276c4660bfbc8a0fd57ad4e8f307189c"
     },
     "epa_84229_47": {
       "status": "matched",
-      "date": "2026-12-01T07:47:14.238245Z",
+      "date": "2026-12-02T14:43:14.908850Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "821c972bfb7f26e06344151e8ca957b8a68d81e4ed1cfb0c88337218e50540e5"
     },
     "epa_92647_2": {
       "status": "matched",
-      "date": "2026-12-01T07:47:16.352274Z",
+      "date": "2026-12-02T14:43:19.579376Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b9c39c63036dc6143b5b32956aeeb2c6fcbcbc0196d1bd06b7bb5549fb67572f"
     },
     "epa_60063_86": {
       "status": "matched",
-      "date": "2026-12-01T07:47:14.258072Z",
+      "date": "2026-12-02T14:43:16.143381Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1fd34feacaa9ea9a6e85dd4d4771eebde7dbed077ec6cc9dc98bee582748b980"
     },
     "vacciplant": {
       "status": "matched",
-      "date": "2026-12-01T07:47:15.842714Z",
+      "date": "2026-12-02T14:43:17.730716Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9eff80253bc4b80fd8b214087ef9c654c0576ad64418e705ce005d3ce28e65d2"
     },
     "epa_62719_788": {
       "status": "matched",
-      "date": "2026-12-01T07:47:15.271140Z",
+      "date": "2026-12-02T14:43:17.804107Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d8eb4688cbf0eb0fb97a5eae938be6abe12264752012f308fc2eef2a4880b89d"
     },
     "vertisan": {
       "status": "matched",
-      "date": "2026-12-01T07:47:26.136640Z",
+      "date": "2026-12-02T14:43:38.991644Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "067c548d29a2e01f5a26e26a55ee4105d35c84b2f37a15c48cc3be3e58788221"
     },
     "viatude": {
       "status": "matched",
-      "date": "2026-12-01T07:47:16.389216Z",
+      "date": "2026-12-02T14:43:18.261477Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "67ccf40ac5102cab98171532a00e202d6d3fcac2f5bef14bc6f925ebb70e6d25"
     },
     "epa_10163_405": {
       "status": "matched",
-      "date": "2026-12-01T07:47:17.173152Z",
+      "date": "2026-12-02T14:43:19.273399Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "db4f8e37bda74365a3006bdc77a3c6752b408782246db698b990ee408d5b109a"
     },
     "zolera_fx": {
       "status": "matched",
-      "date": "2026-12-01T07:47:16.786887Z",
+      "date": "2026-12-02T14:43:21.005278Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e5605d2720c37bc9be93ddee9c47ffd1a8455c1b87b3971ad8147dafda4f50fc"
     },
     "epa_70506_443": {
       "status": "matched",
-      "date": "2026-12-01T07:47:17.182844Z",
+      "date": "2026-12-02T14:43:21.820393Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7bfb7d43fefd6bf28aa061d6dfdba713524a21ddf9d157ac9dca8bc54efeae2c"
     },
     "zorina": {
       "status": "matched",
-      "date": "2026-12-01T07:47:17.695837Z",
+      "date": "2026-12-02T14:43:21.277642Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ce8a647c3988510c62f50b0d5dcffee2789fb35667b25ce3d2b11f174675281d"
     }
@@ -1723,7 +1723,7 @@
   "feedChecks": {
     "uk": {
       "status": "matched",
-      "date": "2026-12-01T07:47:27.446624Z",
+      "date": "2026-12-02T14:43:40.170695Z",
       "url": "https://kentuckypestnews.wordpress.com/2026/03/24/consider-a-foliar-fungicide-application-on-canola-for-management-of-white-mold-2/",
       "modified": "2026-03-24T14:17:31-04:00",
       "title": "Consider a Foliar Fungicide Application on Canola for Management of White Mold",
@@ -1731,7 +1731,7 @@
     },
     "ut": {
       "status": "matched",
-      "date": "2026-12-01T07:47:28.178463Z",
+      "date": "2026-12-02T14:43:40.700939Z",
       "url": "https://news.utcrops.com/2026/02/white-mold-sclerotinia-stem-rot-in-tennessee-winter-canola/",
       "modified": "2026-06-22T09:33:06",
       "title": "White Mold (Sclerotinia Stem Rot) in Tennessee Winter Canola",
@@ -1851,7 +1851,7 @@
           "pdffile_accepted_date": "February 7, 1997"
         }
       ],
-      "checked": "2026-11-30T17:02:37.366302Z"
+      "checked": "2026-12-02T14:28:49.387698Z"
     },
     "100-1098": {
       "reg": "100-1098",
@@ -1869,11 +1869,11 @@
         }
       ],
       "aliases": [
-        "DIPLOMA FUNGICIDE",
+        "QUADRIS FLOWABLE FUNGICIDE",
         "AZOXY FLOWABLE FUNGICIDE",
-        "AFRAME",
+        "DIPLOMA FUNGICIDE",
         "DIPLOMA",
-        "QUADRIS FLOWABLE FUNGICIDE"
+        "AFRAME"
       ],
       "transfers": [
         {
@@ -2086,7 +2086,7 @@
           "pdffile_accepted_date": "June 3, 1997"
         }
       ],
-      "checked": "2026-11-30T17:02:36.975376Z"
+      "checked": "2026-12-02T14:28:49.759637Z"
     },
     "100-1262": {
       "reg": "100-1262",
@@ -2469,7 +2469,7 @@
           "pdffile_accepted_date": "August 28, 2015"
         }
       ],
-      "checked": "2026-11-30T17:02:37.867973Z"
+      "checked": "2026-12-02T14:29:28.063319Z"
     },
     "100-1480": {
       "reg": "100-1480",
@@ -4281,7 +4281,7 @@
           "pdffile_accepted_date": "September 9, 2004"
         }
       ],
-      "checked": "2026-11-30T17:02:43.806546Z"
+      "checked": "2026-12-02T14:32:10.553800Z"
     },
     "264-1152": {
       "reg": "264-1152",
@@ -4509,7 +4509,7 @@
           "pdffile_accepted_date": "October 14, 2004"
         }
       ],
-      "checked": "2026-11-30T17:02:43.881317Z"
+      "checked": "2026-12-02T14:32:08.361292Z"
     },
     "264-1160": {
       "reg": "264-1160",
@@ -4527,10 +4527,10 @@
         }
       ],
       "aliases": [
-        "SERENADE OPTI",
         "SERENADE OPTIMUM",
         "SERENADE OPTIVA",
-        "OPTIVA"
+        "OPTIVA",
+        "SERENADE OPTI"
       ],
       "transfers": [
         {
@@ -4568,7 +4568,7 @@
           "pdffile_accepted_date": "October 15, 2009"
         }
       ],
-      "checked": "2026-11-30T17:02:44.389139Z"
+      "checked": "2026-12-02T14:32:28.307351Z"
     },
     "264-825": {
       "reg": "264-825",
@@ -4586,9 +4586,9 @@
         }
       ],
       "aliases": [
+        "Acceleron D-342 Fungicide Seed Treatment",
         "REDIGO 480",
-        "PTZ 480 ST",
-        "Acceleron D-342 Fungicide Seed Treatment"
+        "PTZ 480 ST"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00825-20260430.pdf",
@@ -4695,7 +4695,7 @@
           "pdffile_accepted_date": "March 27, 2007"
         }
       ],
-      "checked": "2026-11-30T17:02:45.124582Z"
+      "checked": "2026-12-02T14:32:51.301362Z"
     },
     "2686-22": {
       "reg": "2686-22",
@@ -4798,7 +4798,7 @@
           "pdffile_accepted_date": "September 19, 2025"
         }
       ],
-      "checked": "2026-11-30T17:02:47.201102Z"
+      "checked": "2026-12-02T14:32:47.502483Z"
     },
     "2749-655": {
       "reg": "2749-655",
@@ -4829,7 +4829,7 @@
           "pdffile_accepted_date": "March 31, 2026"
         }
       ],
-      "checked": "2026-11-30T17:02:46.956821Z"
+      "checked": "2026-12-02T14:32:51.191542Z"
     },
     "279-3592": {
       "reg": "279-3592",
@@ -5946,7 +5946,7 @@
           "pdffile_accepted_date": "March 7, 2018"
         }
       ],
-      "checked": "2026-11-30T17:02:59.320533Z"
+      "checked": "2026-12-02T14:34:22.853900Z"
     },
     "60063-12": {
       "reg": "60063-12",
@@ -6039,7 +6039,7 @@
           "pdffile_accepted_date": "April 14, 2005"
         }
       ],
-      "checked": "2026-11-30T17:02:59.326958Z"
+      "checked": "2026-12-02T14:34:23.497309Z"
     },
     "60063-59": {
       "reg": "60063-59",
@@ -6203,7 +6203,7 @@
           "pdffile_accepted_date": "September 27, 2016"
         }
       ],
-      "checked": "2026-11-30T17:03:01.257222Z"
+      "checked": "2026-12-02T14:34:42.293056Z"
     },
     "60063-83": {
       "reg": "60063-83",
@@ -6227,8 +6227,8 @@
         }
       ],
       "aliases": [
-        "BRIXFEN FUNGICIDE",
-        "BRIXEN "
+        "BRIXEN ",
+        "BRIXFEN FUNGICIDE"
       ],
       "transfers": [
         {
@@ -6271,7 +6271,7 @@
           "pdffile_accepted_date": "December 22, 2016"
         }
       ],
-      "checked": "2026-11-30T17:03:01.787593Z"
+      "checked": "2026-12-02T14:34:42.947667Z"
     },
     "60063-86": {
       "reg": "60063-86",
@@ -6307,7 +6307,7 @@
           "pdffile_accepted_date": "April 30, 2020"
         }
       ],
-      "checked": "2026-11-30T17:03:01.934186Z"
+      "checked": "2026-12-02T14:34:38.471856Z"
     },
     "60063-93": {
       "reg": "60063-93",
@@ -6414,7 +6414,7 @@
           "pdffile_accepted_date": "May 13, 1999"
         }
       ],
-      "checked": "2026-11-30T17:03:03.152418Z"
+      "checked": "2026-12-02T14:34:58.748371Z"
     },
     "61842-18": {
       "reg": "61842-18",
@@ -6493,7 +6493,7 @@
           "pdffile_accepted_date": "October 7, 1999"
         }
       ],
-      "checked": "2026-11-30T17:03:03.579473Z"
+      "checked": "2026-12-02T14:34:52.668188Z"
     },
     "62719-754": {
       "reg": "62719-754",
@@ -6526,7 +6526,7 @@
           "pdffile_accepted_date": "May 29, 2025"
         }
       ],
-      "checked": "2026-11-30T17:03:03.388986Z"
+      "checked": "2026-12-02T14:35:01.966973Z"
     },
     "62719-788": {
       "reg": "62719-788",
@@ -6559,7 +6559,7 @@
           "pdffile_accepted_date": "April 24, 2026"
         }
       ],
-      "checked": "2026-11-30T17:03:02.618669Z"
+      "checked": "2026-12-02T14:35:08.247912Z"
     },
     "64137-13": {
       "reg": "64137-13",
@@ -6627,9 +6627,9 @@
         }
       ],
       "aliases": [
+        "QUALI-PRO TM 85 WDG",
         "INCOGNITO 85 WDG",
-        "THIOPHANATE METHYL 85 WDG",
-        "QUALI-PRO TM 85 WDG"
+        "THIOPHANATE METHYL 85 WDG"
       ],
       "transfers": [
         {
@@ -6702,7 +6702,7 @@
           "pdffile_accepted_date": "November 14, 2001"
         }
       ],
-      "checked": "2026-11-30T17:03:05.208722Z"
+      "checked": "2026-12-02T14:35:20.047043Z"
     },
     "66222-307": {
       "reg": "66222-307",
@@ -6738,7 +6738,7 @@
           "pdffile_accepted_date": "August 7, 2024"
         }
       ],
-      "checked": "2026-11-30T17:03:04.931875Z"
+      "checked": "2026-12-02T14:35:27.948448Z"
     },
     "67690-109": {
       "reg": "67690-109",
@@ -6766,7 +6766,7 @@
           "pdffile_accepted_date": "March 27, 2025"
         }
       ],
-      "checked": "2026-11-30T17:03:07.250454Z"
+      "checked": "2026-12-02T14:35:39.013426Z"
     },
     "67702-2": {
       "reg": "67702-2",
@@ -6784,9 +6784,9 @@
         }
       ],
       "aliases": [
-        "NEUDORFF CUEVA FUNGICIDE CONCENTRATE",
+        "PLANT FUNGICIDE CONCENTRATE",
         "CUEVA FUNGICIDE CONCENTRATE ",
-        "PLANT FUNGICIDE CONCENTRATE"
+        "NEUDORFF CUEVA FUNGICIDE CONCENTRATE"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/067702-00002-20210708.pdf",
@@ -6883,7 +6883,7 @@
           "pdffile_accepted_date": "June 29, 1997"
         }
       ],
-      "checked": "2026-11-30T17:03:06.469228Z"
+      "checked": "2026-12-02T14:35:39.279817Z"
     },
     "67702-22": {
       "reg": "67702-22",
@@ -6961,7 +6961,7 @@
           "pdffile_accepted_date": "May 6, 2005"
         }
       ],
-      "checked": "2026-11-30T17:03:05.780440Z"
+      "checked": "2026-12-02T14:35:57.936206Z"
     },
     "68573-2": {
       "reg": "68573-2",
@@ -6979,10 +6979,10 @@
         }
       ],
       "aliases": [
-        "POTATO GUARD",
         "POTATOGUARD",
         "POTATOGARD",
-        "POTATO GARD"
+        "POTATO GARD",
+        "POTATO GUARD"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/068573-00002-20240730.pdf",
@@ -7084,7 +7084,7 @@
           "pdffile_accepted_date": "October 27, 2000"
         }
       ],
-      "checked": "2026-11-30T17:03:06.632215Z"
+      "checked": "2026-12-02T14:35:39.364935Z"
     },
     "70051-107": {
       "reg": "70051-107",
@@ -7653,7 +7653,7 @@
           "pdffile_accepted_date": "January 31, 2017"
         }
       ],
-      "checked": "2026-11-30T17:03:07.854540Z"
+      "checked": "2026-12-02T14:36:09.503407Z"
     },
     "70506-442": {
       "reg": "70506-442",
@@ -7745,7 +7745,7 @@
           "pdffile_accepted_date": "January 21, 2020"
         }
       ],
-      "checked": "2026-11-30T17:03:08.366763Z"
+      "checked": "2026-12-02T14:36:10.030065Z"
     },
     "70506-444": {
       "reg": "70506-444",
@@ -12518,7 +12518,7 @@
           "pdffile_accepted_date": "December 21, 2023"
         }
       ],
-      "checked": "2026-11-30T17:03:21.481859Z"
+      "checked": "2026-12-02T14:40:49.497600Z"
     },
     "89118-18": {
       "reg": "89118-18",
@@ -12627,7 +12627,7 @@
           "pdffile_accepted_date": "July 14, 2017"
         }
       ],
-      "checked": "2026-11-30T17:03:22.195018Z"
+      "checked": "2026-12-02T14:40:53.818148Z"
     },
     "89167-39": {
       "reg": "89167-39",
@@ -12665,7 +12665,7 @@
           "pdffile_accepted_date": "April 2, 2014"
         }
       ],
-      "checked": "2026-11-30T17:03:22.111189Z"
+      "checked": "2026-12-02T14:40:56.510053Z"
     },
     "89167-83": {
       "reg": "89167-83",
@@ -12736,7 +12736,7 @@
           "pdffile_accepted_date": "September 24, 2021"
         }
       ],
-      "checked": "2026-11-30T17:03:22.507199Z"
+      "checked": "2026-12-02T14:41:03.985130Z"
     },
     "89168-41": {
       "reg": "89168-41",
@@ -12802,7 +12802,7 @@
           "pdffile_accepted_date": "February 5, 2015"
         }
       ],
-      "checked": "2026-11-30T17:03:22.665616Z"
+      "checked": "2026-12-02T14:41:10.479704Z"
     },
     "89615-3": {
       "reg": "89615-3",
@@ -12879,7 +12879,7 @@
           "pdffile_accepted_date": "January 30, 2015"
         }
       ],
-      "checked": "2026-11-30T17:03:23.011281Z"
+      "checked": "2026-12-02T14:41:20.466079Z"
     },
     "91234-210": {
       "reg": "91234-210",
@@ -12915,7 +12915,7 @@
           "pdffile_accepted_date": "December 15, 2020"
         }
       ],
-      "checked": "2026-11-30T17:03:23.498184Z"
+      "checked": "2026-12-02T14:41:18.564614Z"
     },
     "91234-248": {
       "reg": "91234-248",
@@ -13011,7 +13011,7 @@
           "pdffile_accepted_date": "June 16, 2025"
         }
       ],
-      "checked": "2026-11-30T17:03:23.725145Z"
+      "checked": "2026-12-02T14:41:35.164793Z"
     },
     "91234-412": {
       "reg": "91234-412",
@@ -13079,7 +13079,7 @@
           "pdffile_accepted_date": "June 9, 2018"
         }
       ],
-      "checked": "2026-11-30T17:03:24.200075Z"
+      "checked": "2026-12-02T14:41:36.714739Z"
     },
     "91473-1": {
       "reg": "91473-1",
@@ -13211,7 +13211,7 @@
           "pdffile_accepted_date": "April 8, 2016"
         }
       ],
-      "checked": "2026-11-30T17:03:24.282311Z"
+      "checked": "2026-12-02T14:41:40.715843Z"
     },
     "92032-1": {
       "reg": "92032-1",
@@ -13235,11 +13235,8 @@
         }
       ],
       "aliases": [
-        "CHITOPRO-I",
-        "OMNICOAT",
-        "OMNIKOTE",
-        "TRIKOAT",
-        "TRIKOTE",
+        "CHITOPRO-F",
+        "AVANT",
         "DOMO",
         "CHITPRO",
         "ASSURE",
@@ -13257,8 +13254,11 @@
         "QUILLOL",
         "QUILLA-CIDE",
         "VERDANT",
-        "AVANT",
-        "CHITOPRO-F"
+        "CHITOPRO-I",
+        "OMNICOAT",
+        "OMNIKOTE",
+        "TRIKOAT",
+        "TRIKOTE"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/092032-00001-20240610.pdf",
@@ -13295,7 +13295,7 @@
           "pdffile_accepted_date": "December 2, 2016"
         }
       ],
-      "checked": "2026-11-30T17:03:24.811623Z"
+      "checked": "2026-12-02T14:41:41.200916Z"
     },
     "92144-2": {
       "reg": "92144-2",
@@ -13341,7 +13341,7 @@
           "pdffile_accepted_date": "June 18, 2020"
         }
       ],
-      "checked": "2026-11-30T17:03:24.937117Z"
+      "checked": "2026-12-02T14:41:49.295146Z"
     },
     "92144-3": {
       "reg": "92144-3",
@@ -13453,7 +13453,7 @@
           "pdffile_accepted_date": "March 17, 2017"
         }
       ],
-      "checked": "2026-11-30T17:03:25.556054Z"
+      "checked": "2026-12-02T14:41:46.406412Z"
     },
     "93051-4": {
       "reg": "93051-4",
@@ -13579,7 +13579,7 @@
           "pdffile_accepted_date": "June 8, 2022"
         }
       ],
-      "checked": "2026-11-30T17:03:26.042137Z"
+      "checked": "2026-12-02T14:41:56.477556Z"
     },
     "93930-4": {
       "reg": "93930-4",
@@ -13609,7 +13609,7 @@
           "pdffile_accepted_date": "March 5, 2019"
         }
       ],
-      "checked": "2026-11-30T17:03:27.412687Z"
+      "checked": "2026-12-02T14:42:06.532882Z"
     },
     "93930-78": {
       "reg": "93930-78",
@@ -13743,7 +13743,7 @@
           "pdffile_accepted_date": "June 10, 2020"
         }
       ],
-      "checked": "2026-11-30T17:03:27.551396Z"
+      "checked": "2026-12-02T14:42:13.938548Z"
     },
     "95783-2": {
       "reg": "95783-2",
@@ -13779,7 +13779,7 @@
           "pdffile_accepted_date": "August 1, 2024"
         }
       ],
-      "checked": "2026-11-30T17:03:27.588767Z"
+      "checked": "2026-12-02T14:42:21.760359Z"
     },
     "99270-1": {
       "reg": "99270-1",
@@ -13807,7 +13807,7 @@
           "pdffile_accepted_date": "March 7, 2022"
         }
       ],
-      "checked": "2026-11-30T17:03:29.049850Z"
+      "checked": "2026-12-02T14:42:18.590132Z"
     }
   },
   "criticalChanges": {
@@ -13841,7 +13841,8 @@
   "scope": "Tracked EPA records, reviewed primary PDFs and two Extension feeds. No automatic approval of changed use directions.",
   "summary": {
     "epaChecks": {
-      "unavailable": 196
+      "matched": 44,
+      "unavailable": 152
     },
     "checks": {
       "matched": 121,
