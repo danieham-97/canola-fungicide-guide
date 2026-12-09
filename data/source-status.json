@@ -1,1721 +1,1721 @@
 {
   "schema": 1,
   "reviewedHash": "400edb4e6323989c0c80b081544d08781316fb5392e12a108583d1c64997ef63",
-  "startedAt": "2026-12-08T05:42:15.253958Z",
-  "generatedAt": "2026-12-08T05:42:48.544507Z",
+  "startedAt": "2026-12-09T02:42:32.014323Z",
+  "generatedAt": "2026-12-09T02:57:03.033655Z",
   "requestTimeoutSeconds": 20,
   "epaChecks": {
     "100-1093": {
       "status": "matched",
-      "date": "2026-12-08T05:42:15.699900Z",
+      "date": "2026-12-09T02:42:51.793800Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1098": {
       "status": "matched",
-      "date": "2026-12-08T05:42:15.554727Z",
+      "date": "2026-12-09T02:42:51.708441Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1262": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:15.546889Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:42:52.340835Z",
+      "result": "Not verified: The read operation timed out"
     },
     "100-1312": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:15.510651Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:42:52.350781Z",
+      "result": "Not verified: The read operation timed out"
     },
     "100-1471": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:15.771271Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:43:11.946170Z",
+      "result": "Not verified: The read operation timed out"
     },
     "100-1475": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:15.841206Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:42:56.084243Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "100-1476": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:15.781745Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:43:12.573113Z",
+      "result": "Not verified: The read operation timed out"
     },
     "100-1480": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:15.983959Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:43:12.581923Z",
+      "result": "Not verified: The read operation timed out"
     },
     "100-1601": {
       "status": "matched",
-      "date": "2026-12-08T05:42:16.055254Z",
+      "date": "2026-12-09T02:43:16.178095Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1602": {
       "status": "matched",
-      "date": "2026-12-08T05:42:16.122943Z",
+      "date": "2026-12-09T02:43:30.007417Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1605": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:16.120168Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:43:16.862450Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "100-1613": {
       "status": "matched",
-      "date": "2026-12-08T05:42:16.210689Z",
+      "date": "2026-12-09T02:43:31.039289Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1716": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:16.294846Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:43:20.467935Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "100-1770": {
       "status": "matched",
-      "date": "2026-12-08T05:42:16.440947Z",
+      "date": "2026-12-09T02:43:36.586047Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-617": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:16.416401Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:43:40.705201Z",
+      "result": "Not verified: The read operation timed out"
     },
     "101458-5": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:16.678714Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:43:50.245584Z",
+      "result": "Not verified: The read operation timed out"
     },
     "10163-324": {
       "status": "matched",
-      "date": "2026-12-08T05:42:16.571834Z",
+      "date": "2026-12-09T02:43:51.226144Z",
       "result": "Federal record matches reviewed baseline"
     },
     "10163-332": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:16.670607Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:43:40.876719Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "10163-397": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:16.663042Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:44:00.926260Z",
+      "result": "Not verified: The read operation timed out"
     },
     "10163-405": {
       "status": "matched",
-      "date": "2026-12-08T05:42:16.775530Z",
+      "date": "2026-12-09T02:43:58.961481Z",
       "result": "Federal record matches reviewed baseline"
     },
     "101986-4": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:16.969316Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:44:10.485760Z",
+      "result": "Not verified: The read operation timed out"
     },
     "103591-138": {
       "status": "matched",
-      "date": "2026-12-08T05:42:17.012565Z",
+      "date": "2026-12-09T02:44:11.061792Z",
       "result": "Federal record matches reviewed baseline"
     },
     "103591-5": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:17.069459Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:44:03.251455Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "104810-3": {
       "status": "matched",
-      "date": "2026-12-08T05:42:17.188440Z",
+      "date": "2026-12-09T02:44:20.416397Z",
       "result": "Federal record matches reviewed baseline"
     },
     "105211-92": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:17.252278Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:44:07.539434Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "1381-244": {
       "status": "matched",
-      "date": "2026-12-08T05:42:17.263867Z",
+      "date": "2026-12-09T02:44:26.378679Z",
       "result": "Federal record matches reviewed baseline"
     },
     "1381-267": {
       "status": "matched",
-      "date": "2026-12-08T05:42:17.521035Z",
+      "date": "2026-12-09T02:44:30.514936Z",
       "result": "Federal record matches reviewed baseline"
     },
     "19713-715": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:17.566201Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:44:31.287685Z",
+      "result": "Not verified: The read operation timed out"
     },
     "228-720": {
       "status": "matched",
-      "date": "2026-12-08T05:42:17.566910Z",
+      "date": "2026-12-09T02:44:40.087874Z",
       "result": "Federal record matches reviewed baseline"
     },
     "228-721": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:17.690066Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:44:30.667211Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "264-1078": {
       "status": "matched",
-      "date": "2026-12-08T05:42:17.812035Z",
+      "date": "2026-12-09T02:44:48.569393Z",
       "result": "Federal record matches reviewed baseline"
     },
     "264-1084": {
       "status": "matched",
-      "date": "2026-12-08T05:42:17.830113Z",
+      "date": "2026-12-09T02:44:31.067065Z",
       "result": "Federal record matches reviewed baseline"
     },
     "264-1151": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:17.834148Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:44:35.367576Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "264-1152": {
       "status": "matched",
-      "date": "2026-12-08T05:42:17.990175Z",
+      "date": "2026-12-09T02:44:51.250475Z",
       "result": "Federal record matches reviewed baseline"
     },
     "264-1153": {
       "status": "matched",
-      "date": "2026-12-08T05:42:18.071382Z",
+      "date": "2026-12-09T02:44:54.405184Z",
       "result": "Federal record matches reviewed baseline"
     },
     "264-1160": {
       "status": "matched",
-      "date": "2026-12-08T05:42:18.134769Z",
+      "date": "2026-12-09T02:44:57.786778Z",
       "result": "Federal record matches reviewed baseline"
     },
     "264-825": {
       "status": "matched",
-      "date": "2026-12-08T05:42:18.053990Z",
+      "date": "2026-12-09T02:45:07.856084Z",
       "result": "Federal record matches reviewed baseline"
     },
     "2686-22": {
       "status": "matched",
-      "date": "2026-12-08T05:42:18.289344Z",
+      "date": "2026-12-09T02:45:10.763658Z",
       "result": "Federal record matches reviewed baseline"
     },
     "2749-649": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:18.290062Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:45:14.644692Z",
+      "result": "Not verified: The read operation timed out"
     },
     "2749-652": {
       "status": "matched",
-      "date": "2026-12-08T05:42:18.303676Z",
+      "date": "2026-12-09T02:45:17.678170Z",
       "result": "Federal record matches reviewed baseline"
     },
     "2749-655": {
       "status": "matched",
-      "date": "2026-12-08T05:42:18.446407Z",
+      "date": "2026-12-09T02:45:28.122521Z",
       "result": "Federal record matches reviewed baseline"
     },
     "279-3592": {
       "status": "matched",
-      "date": "2026-12-08T05:42:18.642071Z",
+      "date": "2026-12-09T02:45:29.786102Z",
       "result": "Federal record matches reviewed baseline"
     },
     "2935-560": {
       "status": "matched",
-      "date": "2026-12-08T05:42:18.616811Z",
+      "date": "2026-12-09T02:45:34.695900Z",
       "result": "Federal record matches reviewed baseline"
     },
     "33270-32": {
       "status": "matched",
-      "date": "2026-12-08T05:42:18.578502Z",
+      "date": "2026-12-09T02:45:37.748572Z",
       "result": "Federal record matches reviewed baseline"
     },
     "34704-1068": {
       "status": "matched",
-      "date": "2026-12-08T05:42:18.766194Z",
+      "date": "2026-12-09T02:45:48.042683Z",
       "result": "Federal record matches reviewed baseline"
     },
     "34704-1141": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:18.865488Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:45:34.076851Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "34704-1163": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:18.921707Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:45:54.302265Z",
+      "result": "Not verified: The read operation timed out"
     },
     "34704-924": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:18.939646Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:45:38.985322Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "352-834": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.186716Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:45:57.986871Z",
+      "result": "Not verified: The read operation timed out"
     },
     "352-836": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.107554Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:45:43.274235Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "352-840": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.199428Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:45:47.565923Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "352-942": {
       "status": "matched",
-      "date": "2026-12-08T05:42:19.163414Z",
+      "date": "2026-12-09T02:46:07.644645Z",
       "result": "Federal record matches reviewed baseline"
     },
     "42750-261": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.372122Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:08.278262Z",
+      "result": "Not verified: The read operation timed out"
     },
     "42750-289": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.410266Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:14.542343Z",
+      "result": "Not verified: The read operation timed out"
     },
     "44956-6": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.551857Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:18.208598Z",
+      "result": "Not verified: The read operation timed out"
     },
     "45002-24": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.516264Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:27.889070Z",
+      "result": "Not verified: The read operation timed out"
     },
     "45002-56": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.659039Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:12.567035Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "51517-11": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.632033Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:13.615330Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "52287-25": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.785169Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:33.843298Z",
+      "result": "Not verified: The read operation timed out"
     },
     "58866-12": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.791408Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:34.780713Z",
+      "result": "Not verified: The read operation timed out"
     },
     "59639-147": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.880195Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:22.497357Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "59639-198": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:19.924188Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:42.726107Z",
+      "result": "Not verified: The read operation timed out"
     },
     "59639-227": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:20.016480Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:48.130048Z",
+      "result": "Not verified: The read operation timed out"
     },
     "60063-12": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:20.014481Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:54.075323Z",
+      "result": "Not verified: The read operation timed out"
     },
     "60063-59": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:20.225085Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:46:55.018419Z",
+      "result": "Not verified: The read operation timed out"
     },
     "60063-80": {
       "status": "matched",
-      "date": "2026-12-08T05:42:20.186384Z",
+      "date": "2026-12-09T02:47:01.768420Z",
       "result": "Federal record matches reviewed baseline"
     },
     "60063-81": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:20.268971Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:47:08.369144Z",
+      "result": "Not verified: The read operation timed out"
     },
     "60063-83": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:20.245050Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:47:14.314577Z",
+      "result": "Not verified: The read operation timed out"
     },
     "60063-86": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:20.418289Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:47:15.246240Z",
+      "result": "Not verified: The read operation timed out"
     },
     "60063-93": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:20.520853Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:47:22.006900Z",
+      "result": "Not verified: The read operation timed out"
     },
     "61842-16": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:20.511997Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:47:28.592446Z",
+      "result": "Not verified: The read operation timed out"
     },
     "61842-18": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:20.510188Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:47:34.555187Z",
+      "result": "Not verified: The read operation timed out"
     },
     "62719-754": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:20.628725Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:47:35.484098Z",
+      "result": "Not verified: The read operation timed out"
     },
     "62719-788": {
       "status": "matched",
-      "date": "2026-12-08T05:42:20.766346Z",
+      "date": "2026-12-09T02:47:24.948064Z",
       "result": "Federal record matches reviewed baseline"
     },
     "64137-13": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:20.768730Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:47:45.172104Z",
+      "result": "Not verified: The read operation timed out"
     },
     "66222-145": {
       "status": "matched",
-      "date": "2026-12-08T05:42:20.811435Z",
+      "date": "2026-12-09T02:47:48.807335Z",
       "result": "Federal record matches reviewed baseline"
     },
     "66222-307": {
       "status": "matched",
-      "date": "2026-12-08T05:42:20.854875Z",
+      "date": "2026-12-09T02:47:36.186775Z",
       "result": "Federal record matches reviewed baseline"
     },
     "67690-109": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:21.025242Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:47:55.723617Z",
+      "result": "Not verified: The read operation timed out"
     },
     "67702-2": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:21.044318Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:47:40.476328Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "67702-22": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:21.036483Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:48:00.716352Z",
+      "result": "Not verified: The read operation timed out"
     },
     "68573-2": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:21.280782Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:48:05.411121Z",
+      "result": "Not verified: The read operation timed out"
     },
     "70051-107": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:21.316035Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:48:09.049618Z",
+      "result": "Not verified: The read operation timed out"
     },
     "70051-2": {
-      "status": "changed",
-      "date": "2026-12-08T05:42:21.334100Z",
-      "result": "Latest EPA document changed"
+      "status": "unavailable",
+      "date": "2026-12-09T02:48:15.963635Z",
+      "result": "Not verified: The read operation timed out"
     },
     "70299-28": {
       "status": "matched",
-      "date": "2026-12-08T05:42:21.287679Z",
+      "date": "2026-12-09T02:48:19.815900Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-243": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:21.501981Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:48:25.651345Z",
+      "result": "Not verified: The read operation timed out"
     },
     "70506-351": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:21.806048Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:48:29.287011Z",
+      "result": "Not verified: The read operation timed out"
     },
     "70506-438": {
       "status": "matched",
-      "date": "2026-12-08T05:42:21.526104Z",
+      "date": "2026-12-09T02:48:35.964592Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-440": {
       "status": "matched",
-      "date": "2026-12-08T05:42:21.612311Z",
+      "date": "2026-12-09T02:48:37.459577Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-442": {
       "status": "matched",
-      "date": "2026-12-08T05:42:21.747168Z",
+      "date": "2026-12-09T02:48:44.745818Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-443": {
       "status": "matched",
-      "date": "2026-12-08T05:42:21.747574Z",
+      "date": "2026-12-09T02:48:29.698241Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-444": {
       "status": "matched",
-      "date": "2026-12-08T05:42:21.836141Z",
+      "date": "2026-12-09T02:48:49.794365Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-508": {
       "status": "matched",
-      "date": "2026-12-08T05:42:22.026856Z",
+      "date": "2026-12-09T02:48:53.959784Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-608": {
       "status": "matched",
-      "date": "2026-12-08T05:42:22.018080Z",
+      "date": "2026-12-09T02:48:57.628123Z",
       "result": "Federal record matches reviewed baseline"
     },
     "71512-22": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:22.020803Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:49:04.966141Z",
+      "result": "Not verified: The read operation timed out"
     },
     "71532-35": {
       "status": "matched",
-      "date": "2026-12-08T05:42:22.206464Z",
+      "date": "2026-12-09T02:49:08.067382Z",
       "result": "Federal record matches reviewed baseline"
     },
     "71771-14": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:22.248713Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:48:55.386384Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "71840-18": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:22.440691Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:48:59.678686Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "71962-1": {
       "status": "matched",
-      "date": "2026-12-08T05:42:22.385060Z",
+      "date": "2026-12-09T02:48:58.388807Z",
       "result": "Federal record matches reviewed baseline"
     },
     "71962-2": {
       "status": "matched",
-      "date": "2026-12-08T05:42:22.489245Z",
+      "date": "2026-12-09T02:49:18.033585Z",
       "result": "Federal record matches reviewed baseline"
     },
     "72431-1": {
       "status": "matched",
-      "date": "2026-12-08T05:42:22.534044Z",
+      "date": "2026-12-09T02:49:18.083893Z",
       "result": "Federal record matches reviewed baseline"
     },
     "72662-10": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:22.625773Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:49:25.205404Z",
+      "result": "Not verified: The read operation timed out"
     },
     "72662-11": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:22.758729Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:49:28.307306Z",
+      "result": "Not verified: The read operation timed out"
     },
     "72662-12": {
       "status": "matched",
-      "date": "2026-12-08T05:42:22.906805Z",
+      "date": "2026-12-09T02:49:36.526728Z",
       "result": "Federal record matches reviewed baseline"
     },
     "72662-15": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:22.800860Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:49:38.318252Z",
+      "result": "Not verified: The read operation timed out"
     },
     "72662-17": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:23.078448Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:49:45.444036Z",
+      "result": "Not verified: The read operation timed out"
     },
     "72662-19": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:23.188797Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:49:48.544085Z",
+      "result": "Not verified: The read operation timed out"
     },
     "73049-522": {
       "status": "matched",
-      "date": "2026-12-08T05:42:23.132013Z",
+      "date": "2026-12-09T02:49:54.287253Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73049-557": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:23.186584Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:49:58.555991Z",
+      "result": "Not verified: The read operation timed out"
     },
     "73049-558": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:23.291876Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:50:05.687241Z",
+      "result": "Not verified: The read operation timed out"
     },
     "73049-559": {
       "status": "matched",
-      "date": "2026-12-08T05:42:23.369874Z",
+      "date": "2026-12-09T02:50:07.713530Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73049-560": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:23.569179Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:50:14.510262Z",
+      "result": "Not verified: The read operation timed out"
     },
     "73314-20": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:23.439012Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:50:18.778922Z",
+      "result": "Not verified: The read operation timed out"
     },
     "73771-11": {
       "status": "changed",
-      "date": "2026-12-08T05:42:23.817420Z",
+      "date": "2026-12-09T02:50:23.436616Z",
       "result": "Federal status changed"
     },
     "73771-5": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:23.971257Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:50:27.954482Z",
+      "result": "Not verified: The read operation timed out"
     },
     "73806-1": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:23.737015Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:50:34.748458Z",
+      "result": "Not verified: The read operation timed out"
     },
     "73806-2": {
       "status": "matched",
-      "date": "2026-12-08T05:42:23.838853Z",
+      "date": "2026-12-09T02:50:28.015145Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73806-3": {
       "status": "matched",
-      "date": "2026-12-08T05:42:24.222441Z",
+      "date": "2026-12-09T02:50:43.579788Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73806-5": {
       "status": "matched",
-      "date": "2026-12-08T05:42:24.165145Z",
+      "date": "2026-12-09T02:50:47.672857Z",
       "result": "Federal record matches reviewed baseline"
     },
     "75747-3": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:24.116773Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:50:48.246232Z",
+      "result": "Not verified: The read operation timed out"
     },
     "75747-5": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:24.246442Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:50:54.990581Z",
+      "result": "Not verified: The read operation timed out"
     },
     "7969-186": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:24.346494Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:51:03.818213Z",
+      "result": "Not verified: The read operation timed out"
     },
     "7969-197": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:24.561038Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:51:07.911333Z",
+      "result": "Not verified: The read operation timed out"
     },
     "7969-289": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:24.454809Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:51:08.475731Z",
+      "result": "Not verified: The read operation timed out"
     },
     "7969-309": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:24.469241Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:51:15.230214Z",
+      "result": "Not verified: The read operation timed out"
     },
     "7969-310": {
       "status": "matched",
-      "date": "2026-12-08T05:42:24.608198Z",
+      "date": "2026-12-09T02:51:20.852328Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-311": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:24.748616Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:51:28.142249Z",
+      "result": "Not verified: The read operation timed out"
     },
     "7969-406": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:24.697594Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:51:28.707760Z",
+      "result": "Not verified: The read operation timed out"
     },
     "7969-408": {
       "status": "matched",
-      "date": "2026-12-08T05:42:24.795539Z",
+      "date": "2026-12-09T02:51:32.352080Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-409": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:24.874540Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:51:41.084913Z",
+      "result": "Not verified: The read operation timed out"
     },
     "7969-411": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:24.996867Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:51:48.381405Z",
+      "result": "Not verified: The read operation timed out"
     },
     "7969-486": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:25.031266Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:51:48.942248Z",
+      "result": "Not verified: The read operation timed out"
     },
     "7969-508": {
       "status": "matched",
-      "date": "2026-12-08T05:42:24.994942Z",
+      "date": "2026-12-09T02:51:45.889470Z",
       "result": "Federal record matches reviewed baseline"
     },
     "8033-122": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:25.125618Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:52:01.325423Z",
+      "result": "Not verified: The read operation timed out"
     },
     "8033-124": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:25.223450Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:52:06.129159Z",
+      "result": "Not verified: The read operation timed out"
     },
     "8033-125": {
       "status": "matched",
-      "date": "2026-12-08T05:42:25.247263Z",
+      "date": "2026-12-09T02:52:04.028612Z",
       "result": "Federal record matches reviewed baseline"
     },
     "8033-126": {
       "status": "matched",
-      "date": "2026-12-08T05:42:25.285726Z",
+      "date": "2026-12-09T02:52:06.586663Z",
       "result": "Federal record matches reviewed baseline"
     },
     "81606-1": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:25.389612Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:52:02.062563Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "82940-1": {
       "status": "matched",
-      "date": "2026-12-08T05:42:25.534652Z",
+      "date": "2026-12-09T02:52:15.205261Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83070-14": {
       "status": "matched",
-      "date": "2026-12-08T05:42:25.482538Z",
+      "date": "2026-12-09T02:52:15.079366Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83100-82": {
       "status": "matched",
-      "date": "2026-12-08T05:42:25.526231Z",
+      "date": "2026-12-09T02:52:08.656568Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83529-124": {
       "status": "matched",
-      "date": "2026-12-08T05:42:25.770723Z",
+      "date": "2026-12-09T02:52:19.479384Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83529-161": {
       "status": "matched",
-      "date": "2026-12-08T05:42:25.743902Z",
+      "date": "2026-12-09T02:52:21.208300Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83529-284": {
       "status": "matched",
-      "date": "2026-12-08T05:42:25.756121Z",
+      "date": "2026-12-09T02:52:26.149288Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83529-368": {
       "status": "matched",
-      "date": "2026-12-08T05:42:25.788072Z",
+      "date": "2026-12-09T02:52:26.041884Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83529-64": {
       "status": "matched",
-      "date": "2026-12-08T05:42:26.124878Z",
+      "date": "2026-12-09T02:52:30.706409Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83772-12": {
       "status": "matched",
-      "date": "2026-12-08T05:42:26.153259Z",
+      "date": "2026-12-09T02:52:31.684884Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84059-22": {
       "status": "matched",
-      "date": "2026-12-08T05:42:26.045925Z",
+      "date": "2026-12-09T02:52:35.916675Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84059-28": {
       "status": "matched",
-      "date": "2026-12-08T05:42:26.044212Z",
+      "date": "2026-12-09T02:52:36.051453Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84059-3": {
       "status": "matched",
-      "date": "2026-12-08T05:42:26.332824Z",
+      "date": "2026-12-09T02:52:41.327881Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84059-34": {
       "status": "matched",
-      "date": "2026-12-08T05:42:26.681676Z",
+      "date": "2026-12-09T02:52:42.980659Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84059-6": {
       "status": "matched",
-      "date": "2026-12-08T05:42:26.399269Z",
+      "date": "2026-12-09T02:52:47.358402Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84229-3": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:26.447386Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:52:37.894081Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "84229-47": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:26.752840Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:52:38.440741Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "85678-69": {
       "status": "matched",
-      "date": "2026-12-08T05:42:26.811682Z",
+      "date": "2026-12-09T02:52:54.234830Z",
       "result": "Federal record matches reviewed baseline"
     },
     "86431-37": {
       "status": "matched",
-      "date": "2026-12-08T05:42:26.693045Z",
+      "date": "2026-12-09T02:52:57.128594Z",
       "result": "Federal record matches reviewed baseline"
     },
     "87373-10": {
       "status": "matched",
-      "date": "2026-12-08T05:42:26.939811Z",
+      "date": "2026-12-09T02:52:59.171976Z",
       "result": "Federal record matches reviewed baseline"
     },
     "87373-6": {
       "status": "matched",
-      "date": "2026-12-08T05:42:26.923532Z",
+      "date": "2026-12-09T02:53:02.897160Z",
       "result": "Federal record matches reviewed baseline"
     },
     "87749-1": {
       "status": "matched",
-      "date": "2026-12-08T05:42:27.037422Z",
+      "date": "2026-12-09T02:53:10.158453Z",
       "result": "Federal record matches reviewed baseline"
     },
     "88760-10": {
       "status": "matched",
-      "date": "2026-12-08T05:42:27.134770Z",
+      "date": "2026-12-09T02:52:57.785260Z",
       "result": "Federal record matches reviewed baseline"
     },
     "88760-11": {
       "status": "matched",
-      "date": "2026-12-08T05:42:27.248959Z",
+      "date": "2026-12-09T02:52:58.280586Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89083-1": {
       "status": "matched",
-      "date": "2026-12-08T05:42:27.306935Z",
+      "date": "2026-12-09T02:53:16.328810Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89118-11": {
       "status": "matched",
-      "date": "2026-12-08T05:42:27.336073Z",
+      "date": "2026-12-09T02:52:59.907747Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89118-14": {
       "status": "matched",
-      "date": "2026-12-08T05:42:27.475449Z",
+      "date": "2026-12-09T02:53:18.128712Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89118-17": {
       "status": "matched",
-      "date": "2026-12-08T05:42:27.487549Z",
+      "date": "2026-12-09T02:53:23.017562Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89118-18": {
       "status": "matched",
-      "date": "2026-12-08T05:42:27.749008Z",
+      "date": "2026-12-09T02:53:29.799353Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89152-4": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:27.724945Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:53:36.551494Z",
+      "result": "Not verified: The read operation timed out"
     },
     "89167-39": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:27.750165Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:53:38.367985Z",
+      "result": "Not verified: The read operation timed out"
     },
     "89167-83": {
-      "status": "changed",
-      "date": "2026-12-08T05:42:27.781485Z",
-      "result": "Latest EPA document changed"
+      "status": "unavailable",
+      "date": "2026-12-09T02:53:43.256023Z",
+      "result": "Not verified: The read operation timed out"
     },
     "89168-114": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:27.955133Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:53:50.038964Z",
+      "result": "Not verified: The read operation timed out"
     },
     "89168-41": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:28.114750Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:53:56.781619Z",
+      "result": "Not verified: The read operation timed out"
     },
     "89615-2": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:28.187216Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:53:58.606066Z",
+      "result": "Not verified: The read operation timed out"
     },
     "89615-3": {
       "status": "matched",
-      "date": "2026-12-08T05:42:28.178839Z",
+      "date": "2026-12-09T02:54:02.643586Z",
       "result": "Federal record matches reviewed baseline"
     },
     "91234-158": {
       "status": "matched",
-      "date": "2026-12-08T05:42:28.231504Z",
+      "date": "2026-12-09T02:54:09.572134Z",
       "result": "Federal record matches reviewed baseline"
     },
     "91234-210": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:28.387838Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:54:17.013639Z",
+      "result": "Not verified: The read operation timed out"
     },
     "91234-248": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:28.550670Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:54:18.843605Z",
+      "result": "Not verified: The read operation timed out"
     },
     "91234-268": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:28.490037Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:54:22.883420Z",
+      "result": "Not verified: The read operation timed out"
     },
     "91234-345": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:28.501955Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:54:29.811157Z",
+      "result": "Not verified: The read operation timed out"
     },
     "91234-412": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:28.696593Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:54:37.254209Z",
+      "result": "Not verified: The read operation timed out"
     },
     "91234-74": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:28.794720Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:54:39.084642Z",
+      "result": "Not verified: The read operation timed out"
     },
     "91473-1": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:28.869163Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:54:27.179107Z",
+      "result": "Not verified: Remote end closed connection without response"
     },
     "91865-2": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:28.805688Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:54:47.406254Z",
+      "result": "Not verified: The read operation timed out"
     },
     "92032-1": {
       "status": "matched",
-      "date": "2026-12-08T05:42:29.075729Z",
+      "date": "2026-12-09T02:54:48.748735Z",
       "result": "Federal record matches reviewed baseline"
     },
     "92144-2": {
       "status": "matched",
-      "date": "2026-12-08T05:42:29.087344Z",
+      "date": "2026-12-09T02:54:57.442698Z",
       "result": "Federal record matches reviewed baseline"
     },
     "92144-3": {
       "status": "matched",
-      "date": "2026-12-08T05:42:29.217182Z",
+      "date": "2026-12-09T02:54:58.694209Z",
       "result": "Federal record matches reviewed baseline"
     },
     "92144-4": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:29.160147Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:55:07.630233Z",
+      "result": "Not verified: The read operation timed out"
     },
     "92647-2": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:29.373806Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:55:08.979491Z",
+      "result": "Not verified: The read operation timed out"
     },
     "93051-4": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:29.467262Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:55:17.681058Z",
+      "result": "Not verified: The read operation timed out"
     },
     "93505-1": {
       "status": "matched",
-      "date": "2026-12-08T05:42:29.462703Z",
+      "date": "2026-12-09T02:55:16.993806Z",
       "result": "Federal record matches reviewed baseline"
     },
     "93809-9": {
       "status": "matched",
-      "date": "2026-12-08T05:42:29.653297Z",
+      "date": "2026-12-09T02:55:27.317088Z",
       "result": "Federal record matches reviewed baseline"
     },
     "93930-4": {
       "status": "matched",
-      "date": "2026-12-08T05:42:29.664136Z",
+      "date": "2026-12-09T02:55:28.919073Z",
       "result": "Federal record matches reviewed baseline"
     },
     "93930-78": {
       "status": "matched",
-      "date": "2026-12-08T05:42:29.763345Z",
+      "date": "2026-12-09T02:55:35.347549Z",
       "result": "Federal record matches reviewed baseline"
     },
     "94614-9": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:29.742295Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:55:37.919179Z",
+      "result": "Not verified: The read operation timed out"
     },
     "94730-6": {
       "status": "matched",
-      "date": "2026-12-08T05:42:30.163986Z",
+      "date": "2026-12-09T02:55:46.954316Z",
       "result": "Federal record matches reviewed baseline"
     },
     "95653-1": {
-      "status": "matched",
-      "date": "2026-12-08T05:42:30.160118Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-09T02:55:49.159465Z",
+      "result": "Not verified: The read operation timed out"
     },
     "95783-2": {
       "status": "matched",
-      "date": "2026-12-08T05:42:30.037168Z",
+      "date": "2026-12-09T02:55:53.625918Z",
       "result": "Federal record matches reviewed baseline"
     },
     "99270-1": {
       "status": "matched",
-      "date": "2026-12-08T05:42:30.219885Z",
+      "date": "2026-12-09T02:55:39.589156Z",
       "result": "Federal record matches reviewed baseline"
     }
   },
   "checks": {
     "epa_86431_37": {
       "status": "matched",
-      "date": "2026-12-08T05:42:30.464649Z",
+      "date": "2026-12-09T02:55:54.614625Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7d9269c056f930757669675ff329b40bd1374c5d2ebbbedfd4d6d94ab8ea1c08"
     },
     "epa_83529_64": {
       "status": "matched",
-      "date": "2026-12-08T05:42:30.502876Z",
+      "date": "2026-12-09T02:55:54.686371Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "61b1a1b94b9797a4d1d5dfb594f34b6d18f55693acded2000deeb0894dac31cd"
     },
     "epa_100_1716": {
       "status": "matched",
-      "date": "2026-12-08T05:42:30.494029Z",
+      "date": "2026-12-09T02:55:54.610166Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d13e247415183dd51218322d66936bff033652690014970ef0e0a389f7a3522a"
     },
     "epa_91234_248": {
       "status": "matched",
-      "date": "2026-12-08T05:42:30.489438Z",
+      "date": "2026-12-09T02:55:54.672634Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3048c107ed018fce55b3a7c94d4c1398fb5ec50f98102cd57a7b811132f9edcd"
     },
     "affiance_gb3": {
       "status": "matched",
-      "date": "2026-12-08T05:42:30.638932Z",
+      "date": "2026-12-09T02:55:55.349176Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eef66975b74695c95f166f4c0a636c730b7863837a6320da5f7747fdc1da2ef1"
     },
     "aframe_live": {
       "status": "matched",
-      "date": "2026-12-08T05:42:33.926128Z",
+      "date": "2026-12-09T02:55:58.564045Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "bb048935c50f6deed57b4f8aebeed85bc46d246de125ff2db43999db54321714"
+      "sha256": "6b72af61e8fa2449d71aea3552b6c1082bb24ae39b155a61b287db7510ce85e5"
     },
     "epa_83070_14": {
       "status": "matched",
-      "date": "2026-12-08T05:42:30.747288Z",
+      "date": "2026-12-09T02:55:55.277338Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7ad8e55058f5bfaaca9fc0dee75e14873a14f61872630b193836722bc12b117e"
     },
     "andiamo": {
       "status": "matched",
-      "date": "2026-12-08T05:42:30.822349Z",
+      "date": "2026-12-09T02:55:55.023695Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1162b7c1b795341a87e183ff904c3b0db97fefa5a46c8cf3899dd8bed28851f4"
     },
     "aproach": {
       "status": "matched",
-      "date": "2026-12-08T05:42:30.894752Z",
+      "date": "2026-12-09T02:55:55.364830Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e86aee8819eba1f87218db456f752a38dddd34b0eace316634edef858f5ec2cb"
     },
     "epa_75747_3": {
       "status": "matched",
-      "date": "2026-12-08T05:42:30.879011Z",
+      "date": "2026-12-09T02:55:55.741965Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1b3820d1c010029e57ef7c3c67ae1ef1d48d225499d0209310ce48b7ad59ad0f"
     },
     "epa_75747_5": {
       "status": "matched",
-      "date": "2026-12-08T05:42:34.217291Z",
+      "date": "2026-12-09T02:56:08.983816Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1c7a34d9bfaa70e998ceb95a9e89740b513c1e7fa6128e356fe9b079c0a101e4"
     },
     "epa_91234_74": {
       "status": "matched",
-      "date": "2026-12-08T05:42:31.340132Z",
+      "date": "2026-12-09T02:55:56.371317Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7f761ecb32eb97486b07db37ac9e27a84029d3ec8a92297e0e62f5b0de65b0e3"
     },
     "aurelia": {
       "status": "matched",
-      "date": "2026-12-08T05:42:31.325104Z",
+      "date": "2026-12-09T02:55:56.249628Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "853aa7ebcb7e3691ffe59cb692bdf457f43174756f5a5348b62f17ba2204dc7b"
     },
     "epa_93930_4": {
       "status": "matched",
-      "date": "2026-12-08T05:42:31.530644Z",
+      "date": "2026-12-09T02:55:57.000460Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "fbecdfeb8009ec692865482589c66573faa7492ebe7727440d4ceb4e011657c4"
     },
     "aviv": {
       "status": "changed",
-      "date": "2026-12-08T05:42:31.517020Z",
+      "date": "2026-12-09T02:55:56.998722Z",
       "result": "PDF changed; directions withheld pending review",
       "sha256": "41d99ad7547d487500208d4bddb1c095e7bc51ce8b05a41ae5bcbe555d9ec232"
     },
     "epa_89167_39": {
       "status": "matched",
-      "date": "2026-12-08T05:42:31.791409Z",
+      "date": "2026-12-09T02:55:58.118118Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1a55492f9886334ada0bbba92c9f345803f3e1d5caf4d16c3411ad835058006f"
     },
     "epa_93809_9": {
       "status": "matched",
-      "date": "2026-12-08T05:42:31.944768Z",
+      "date": "2026-12-09T02:55:59.282477Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a39eaa100ad8354d797133fee54e81014ad2cbdaf07a6404e1db2d4754e8b914"
     },
     "epa_2749_655": {
       "status": "matched",
-      "date": "2026-12-08T05:42:32.143066Z",
+      "date": "2026-12-09T02:56:00.471257Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ef1d070359588fde2cf990b997cc1639dae570c75820743723ecfbc892b6f1a9"
     },
     "azoxystar": {
       "status": "matched",
-      "date": "2026-12-08T05:42:32.100271Z",
+      "date": "2026-12-09T02:55:58.765429Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "99541bbef531eabb0345696eb3f015dee762aa69a8b02de4b0c3cc9b2de734e3"
     },
     "epa_71532_35": {
       "status": "matched",
-      "date": "2026-12-08T05:42:32.487560Z",
+      "date": "2026-12-09T02:55:59.517337Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "66e637cbc23252aba7db165d9186f3126e569f5b5b033b353d95849cf6ad3018"
     },
     "epa_103591_138": {
       "status": "matched",
-      "date": "2026-12-08T05:42:32.334018Z",
+      "date": "2026-12-09T02:56:00.068868Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "2a9f17753575aeaa49c988702b313ef434c9d229934b01bfbe8ce5578cd7b664"
     },
     "epa_85678_69": {
       "status": "matched",
-      "date": "2026-12-08T05:42:32.498502Z",
+      "date": "2026-12-09T02:56:00.262692Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0cf1503800332755790512baa715231a338edb701cdd7fd7e7cc1fff0d6b1416"
     },
     "azoxy_sc": {
       "status": "matched",
-      "date": "2026-12-08T05:42:32.904901Z",
+      "date": "2026-12-09T02:56:02.565084Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7d95d62ce2c82ea84f9f3b2d84368e2b117f0e8d1d5e881c6ff6c6c96021956f"
     },
     "azterknot_gb0": {
       "status": "matched",
-      "date": "2026-12-08T05:42:32.627159Z",
+      "date": "2026-12-09T02:56:00.989806Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "584b53b4c48612fa056c4d0f593769ec8fa874114c16051ff50186356116e97b"
     },
     "azteroid33": {
       "status": "matched",
-      "date": "2026-12-08T05:42:33.024549Z",
+      "date": "2026-12-09T02:56:02.478764Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1006f0bb41a3d5636a8e77dad3344036ad56bb70057694d832986a332e72b03b"
     },
     "epa_89118_18": {
       "status": "matched",
-      "date": "2026-12-08T05:42:33.176566Z",
+      "date": "2026-12-09T02:56:03.462965Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ec877e4a20ebc74ee8d66c449430733e7339d2160ec5f8fee92592081d57dab2"
     },
     "epa_228_720": {
       "status": "matched",
-      "date": "2026-12-08T05:42:33.204942Z",
+      "date": "2026-12-09T02:56:04.473641Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c693668d8f95c033941e488971f70e6ee880c567a0529b6240a379a8dde744a3"
     },
     "epa_93505_1": {
       "status": "matched",
-      "date": "2026-12-08T05:42:33.560637Z",
+      "date": "2026-12-09T02:56:04.860752Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c7bff7b69da19ec18cc598906214f6c43fbe0961ee869b8b7f9d750c474c9fd4"
     },
     "ballad_plus": {
       "status": "matched",
-      "date": "2026-12-08T05:42:33.318535Z",
+      "date": "2026-12-09T02:56:04.264460Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "50fed582e40faf162d80e0bce82834b6c78309c536f3c81a9e97cb956779fa84"
     },
     "epa_60063_80": {
       "status": "matched",
-      "date": "2026-12-08T05:42:33.524224Z",
+      "date": "2026-12-09T02:56:05.567730Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "256d62ddbae32c877d7abae85015fb7e422c5fd0564f0ea8d08798168a5da6b8"
     },
     "bonafide": {
       "status": "matched",
-      "date": "2026-12-08T05:42:33.802579Z",
+      "date": "2026-12-09T02:56:05.256852Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0048579deb0255025deb9259bf492cec140da6f3916a2a5c299981e3a1429cf7"
     },
     "brixen": {
       "status": "matched",
-      "date": "2026-12-08T05:42:33.704512Z",
+      "date": "2026-12-09T02:56:05.654628Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c789becb3ff2b6b6926cef633be57be8324e72d7e78e87e3c0625d47e324c6d8"
     },
     "cortina_epa": {
       "status": "matched",
-      "date": "2026-12-08T05:42:33.990088Z",
+      "date": "2026-12-09T02:56:06.919848Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d89c769fb68627e989728a3598bc6b74e9ddb996a6999a333467dafbceae93ae"
     },
     "cover_live": {
       "status": "matched",
-      "date": "2026-12-08T05:42:33.843590Z",
+      "date": "2026-12-09T02:56:05.670070Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7e3dff3a4e3a07f99adbcba798e3c11cb187192bb76129cc340a699a4a31fece"
     },
     "epa_101458_5": {
       "status": "matched",
-      "date": "2026-12-08T05:42:34.383378Z",
+      "date": "2026-12-09T02:56:09.438707Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5ac34a6016692e53d3c5a323cb42a2373ecc73f134d459a2af9572d675444b86"
     },
     "epa_73049_558": {
       "status": "matched",
-      "date": "2026-12-08T05:42:34.217007Z",
+      "date": "2026-12-09T02:56:07.472146Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f8332013c930303517cfd275e25403857b9ff4fd9f42118952e5adbbdcc07280"
     },
     "epa_73049_559": {
       "status": "matched",
-      "date": "2026-12-08T05:42:34.265667Z",
+      "date": "2026-12-09T02:56:08.473927Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ee2422173460c8ad18125446af544d35409a53f19bb760f8e21df42327f4bb7a"
     },
     "epa_73049_557": {
       "status": "matched",
-      "date": "2026-12-08T05:42:34.558334Z",
+      "date": "2026-12-09T02:56:09.625719Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "6df079ca655a429552d9943e662b6a9191a39737e219aa0a637460b443a71975"
     },
     "epa_73049_560": {
       "status": "matched",
-      "date": "2026-12-08T05:42:34.400103Z",
+      "date": "2026-12-09T02:56:09.285707Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "90b08020f3ad762dd54ef8fc7edc4c8482f614806e05984673a075917ea6419f"
     },
     "epa_70506_351": {
       "status": "matched",
-      "date": "2026-12-08T05:42:34.848789Z",
+      "date": "2026-12-09T02:56:10.579108Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "21fcf8f139cf9ebef65a6134d1b1ef18926b4ec55a6117cdcca819ee5ccfdcf5"
     },
     "domark": {
       "status": "matched",
-      "date": "2026-12-08T05:42:34.592904Z",
+      "date": "2026-12-09T02:56:09.572981Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d45cd7f9a180e995503ee327dcd72b424d973249da3f24e23590445d92c004dc"
     },
     "endura": {
       "status": "matched",
-      "date": "2026-12-08T05:42:34.988128Z",
+      "date": "2026-12-09T02:56:09.842673Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e186240c9f74027939c1c5327679bca8e1c46f8afa14b92b4dd15dfb0a2155c8"
     },
     "endura_pro": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.099382Z",
+      "date": "2026-12-09T02:56:09.869706Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "8f3a0ace55a877e6e7ff74674ff26bb50abaabd1c7ca39840de4686e35fe81d5"
     },
     "entador": {
       "status": "matched",
-      "date": "2026-12-08T05:42:34.746842Z",
+      "date": "2026-12-09T02:56:09.991982Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eeaca6a227b6fcaf35b7a9578ff679b307b808882337894d481fc85b70af9ef0"
     },
     "epa_279_3592": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.078981Z",
+      "date": "2026-12-09T02:56:11.725054Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3722d1e280c7b31e5d767a2dbc821d2a30920e5c218dc4d3e6f9f1d82e837294"
     },
     "epa_91234_268": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.129105Z",
+      "date": "2026-12-09T02:56:10.474677Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3f7baeb26a55da816d58776256455233215e045de25ff3f3f43b27af85e2d220"
     },
     "everlon": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.124480Z",
+      "date": "2026-12-09T02:56:10.531801Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "fef4e2b6e8a844f395a264b92c832ed4dbc2448a8e444f3411500dc25f905778"
     },
     "fontelis_current": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.655454Z",
+      "date": "2026-12-09T02:56:10.849342Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eb8be714e504a0754b486becbbf19c1cd11138026e574ce81f7b249c1dd6828c"
     },
     "epa_92144_2": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.331431Z",
+      "date": "2026-12-09T02:56:13.342479Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9e66a6f7674728367dd2fa2f62555a22c4baa755aa071d8974cab6d3552f2a82"
     },
     "epa_92144_3": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.491623Z",
+      "date": "2026-12-09T02:56:12.303406Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "741bd28eaf79de631222b9f83236bd170fa6a3800b8b727da82be05fcb7d16e2"
     },
     "epa_70506_442": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.340600Z",
+      "date": "2026-12-09T02:56:12.994157Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cff52be426bc2864782dfad97ff916d6e8cc9eb9d195c1055565b74bfcc9f5af"
     },
     "gcs_azoxy": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.489391Z",
+      "date": "2026-12-09T02:56:12.383158Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5dc08f75268c9558cdc72c8714a364ba1ceaf37e2584395458b27915f85e34f5"
     },
     "epa_62719_754": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.492157Z",
+      "date": "2026-12-09T02:56:13.693691Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "2ddbc57cd17cde935f552fb5b7ed3ed2f23fe37898e81ce7b5a1ad053e70757e"
     },
     "epa_2686_22": {
       "status": "matched",
-      "date": "2026-12-08T05:42:36.042806Z",
+      "date": "2026-12-09T02:56:15.330377Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5a6d3df3bb9509b6b875003cf4e420b24103722bf0603ad39496f0152a693709"
     },
     "epa_59639_198": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.815029Z",
+      "date": "2026-12-09T02:56:13.724025Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d6d7b7e2a6d698507f408558bb161fec787d4cde6b2cddb9d2b6cf240bba8848"
     },
     "kenja": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.656937Z",
+      "date": "2026-12-09T02:56:13.889021Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1c1c286c84480a6a2e1a5eec608ae229b4360631db8e3c917673e000bd8fe065"
     },
     "epa_99270_1": {
       "status": "matched",
-      "date": "2026-12-08T05:42:35.943136Z",
+      "date": "2026-12-09T02:56:14.811808Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "928cb88abb88adda0879e2a3ee655bc271192b7d1e26ba8b62671050778ce9f8"
     },
     "epa_89168_41": {
       "status": "matched",
-      "date": "2026-12-08T05:42:36.116613Z",
+      "date": "2026-12-09T02:56:15.764930Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "83f07d5dae46e582c63ca6d6a036be6ae541a2783ecb621e492723407f2b8989"
     },
     "epa_34704_1163": {
       "status": "matched",
-      "date": "2026-12-08T05:42:36.166470Z",
+      "date": "2026-12-09T02:56:14.713091Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "41fd81dd317fce6ffe0c51718df505af5c8e4b4a25cd11f6e416b1e3b467004d"
     },
     "epa_264_1078": {
       "status": "matched",
-      "date": "2026-12-08T05:42:36.532044Z",
+      "date": "2026-12-09T02:56:17.801977Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "35d1f67aa2ff110b807279c7a50b3bad68079970a347de59ed044f99ba36cbfb"
     },
     "maxentis": {
       "status": "matched",
-      "date": "2026-12-08T05:42:36.574734Z",
+      "date": "2026-12-09T02:56:15.114927Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7823dfa2fd81b23d160097dd1b5597206a202ac56a91e48c1a9b05325a0672a4"
     },
     "epa_7969_310": {
       "status": "matched",
-      "date": "2026-12-08T05:42:36.442010Z",
+      "date": "2026-12-09T02:56:16.439203Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "4aefc94011709a82174af00a2265c35210ce2c46378254c605b097f56c087b7b"
     },
     "microp_supp3": {
       "status": "matched",
-      "date": "2026-12-08T05:42:36.245621Z",
+      "date": "2026-12-09T02:56:15.970926Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "6a548ac8c48ed165daf35232045608f972d3720bb01a55ed8774d84ea9c961f7"
     },
     "epa_72662_10": {
       "status": "matched",
-      "date": "2026-12-08T05:42:36.429110Z",
+      "date": "2026-12-09T02:56:16.575453Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "70104af7c143031ebba08eac8a95a062af482c7dba70e02df295474d1047d3e4"
     },
     "epa_89615_2": {
       "status": "matched",
-      "date": "2026-12-08T05:42:36.793952Z",
+      "date": "2026-12-09T02:56:18.134414Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3d7256f754f45458dbe3f91da61d0bd5df2e2f1d0227ab5a74c480ff37b03702"
     },
     "epa_89615_3": {
       "status": "matched",
-      "date": "2026-12-08T05:42:36.763041Z",
+      "date": "2026-12-09T02:56:19.784130Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "353d47db58a9c3e31f142629c8c38858759253b17984c34361afc605ac8c96aa"
     },
     "epa_60063_12": {
       "status": "matched",
-      "date": "2026-12-08T05:42:36.908106Z",
+      "date": "2026-12-09T02:56:18.854014Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5cdecb3e2ed5b4494b5e451ede6d788afa00c81671052f36ffcaea3e5eab6225"
     },
     "epa_100_1601": {
       "status": "matched",
-      "date": "2026-12-08T05:42:36.894168Z",
+      "date": "2026-12-09T02:56:18.774416Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "8e3912d7a677af7592e38d1bc19de53f55219ac35905d796c7de0ccbe33c6566"
     },
     "miravis_neo": {
       "status": "matched",
-      "date": "2026-12-08T05:42:39.413558Z",
+      "date": "2026-12-09T02:56:21.578977Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "af263760810b8469bd3227752359f831acee5e80628da980148b2360c560f6ee"
+      "sha256": "7b8421cbed73f2b7956020ddbda5e322137d12e62026b081bfaedad0ad491620"
     },
     "epa_100_1602": {
       "status": "matched",
-      "date": "2026-12-08T05:42:37.113197Z",
+      "date": "2026-12-09T02:56:20.829661Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c4e5f17d12f615d061474eb5832f22024a6878332dceca7a244091ab5084f1ca"
     },
     "epa_228_721": {
       "status": "matched",
-      "date": "2026-12-08T05:42:37.298252Z",
+      "date": "2026-12-09T02:56:21.336345Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "95ea887ae444170b8ba1a73cdb619bbdcbc8683ed17faa84aa3e7fb3375a37d1"
     },
     "oxidate": {
       "status": "matched",
-      "date": "2026-12-08T05:42:37.272699Z",
+      "date": "2026-12-09T02:56:20.436726Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a64eee3c267682552a716e0fa61c4edcb29aa1247b2ed0dea87c0164d803f804"
     },
     "epa_73806_3": {
       "status": "matched",
-      "date": "2026-12-08T05:42:37.321903Z",
+      "date": "2026-12-09T02:56:22.412776Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9717c8b46e2b0dde37d0a04ed567ce384ffa639aff932daa76e1fd3c7b871b95"
     },
     "epa_73806_1": {
       "status": "matched",
-      "date": "2026-12-08T05:42:37.854951Z",
+      "date": "2026-12-09T02:56:24.910760Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0e236cef23cdf9f67ae32afe46e415d01b2ab473a4b20ddbaee5dc62605fc995"
     },
     "epa_73806_5": {
       "status": "matched",
-      "date": "2026-12-08T05:42:37.521290Z",
+      "date": "2026-12-09T02:56:24.141889Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d3e9006847509609d7f51d1946b7f051018aceecc264b1db6fdd05ef8d34b563"
     },
     "epa_71771_14": {
       "status": "matched",
-      "date": "2026-12-08T05:42:37.650099Z",
+      "date": "2026-12-09T02:56:22.490580Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b771a0f9a79c33b29ae71e96a8cc8a2762abc036386e8b99b33c24f54f1cd064"
     },
     "phobos": {
       "status": "matched",
-      "date": "2026-12-08T05:42:37.887185Z",
+      "date": "2026-12-09T02:56:23.183535Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "bba2560a91a27f36eed8a89d497099b4924015fcd0c3fe4afae0cf3a5f99236d"
     },
     "polyversum": {
       "status": "matched",
-      "date": "2026-12-08T05:42:38.116519Z",
+      "date": "2026-12-09T02:56:25.967884Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ccbe5a4bd56b009ba6f40f500f2695bd6399b27ffbd94015966731204831cb0f"
     },
     "prabha": {
       "status": "matched",
-      "date": "2026-12-08T05:42:38.043760Z",
+      "date": "2026-12-09T02:56:23.779751Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "697e32789790b51a3ad450957c7bf4c593e68c32e4ce51fdcb267fc432d0901a"
     },
     "epa_64137_13": {
       "status": "matched",
-      "date": "2026-12-08T05:42:38.368966Z",
+      "date": "2026-12-09T02:56:26.891184Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "310eaadb8fd26d91145f5fb5e33e24ac43c8ea83e7346f162abf4412f315ac82"
     },
     "priaxor": {
       "status": "matched",
-      "date": "2026-12-08T05:42:38.737915Z",
+      "date": "2026-12-09T02:56:24.391317Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d97571413b86fc0097327925e85d9bbdb71e6838cf0f5cf124cecdc2a55b51ce"
     },
     "proline": {
       "status": "matched",
-      "date": "2026-12-08T05:42:38.384390Z",
+      "date": "2026-12-09T02:56:26.212435Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "15ab1bfd06f03564c0b6b6035a657a44cfe1ab41eb15de9ee7a2c8f37a17d63a"
     },
     "propulse_epa": {
       "status": "matched",
-      "date": "2026-12-08T05:42:38.654160Z",
+      "date": "2026-12-09T02:56:26.952993Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "00d092195573a8baa8ebbd9064294f7ecb953a9f1c02ceefbb2fd8428a13a76f"
     },
     "epa_95783_2": {
       "status": "matched",
-      "date": "2026-12-08T05:42:38.918310Z",
+      "date": "2026-12-09T02:56:27.392600Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b937cb339bdca07bff3d787a8a97f93409b95ad254304d930d5706797307fc37"
     },
     "epa_2749_652": {
       "status": "matched",
-      "date": "2026-12-08T05:42:38.956716Z",
+      "date": "2026-12-09T02:56:27.856846Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b59f2298e6c7f1e7df6ffac48503f57337a5ae22d91903e70aa4b82b28dff86e"
     },
     "epa_91234_345": {
       "status": "matched",
-      "date": "2026-12-08T05:42:39.218524Z",
+      "date": "2026-12-09T02:56:29.617647Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "93065f2bef8c000335d5e58399eb789b7b4dda539a141638d1e01def50964641"
     },
     "prozio_sc": {
       "status": "matched",
-      "date": "2026-12-08T05:42:39.458513Z",
+      "date": "2026-12-09T02:56:27.141901Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "bb4b67a1c97b28750988dde38a47ab6249ac1fa8b75cfc1420af84d9af0fa88c"
     },
     "quadris": {
       "status": "matched",
-      "date": "2026-12-08T05:42:41.700505Z",
+      "date": "2026-12-09T02:56:30.799406Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "a93a8b2205fb4c70d2696973c0ad70320c3f11789555605f2e08eefa467d99b4"
+      "sha256": "8cdffcb79d2e5e002359db98a197b83e12ed549858b28c79aa498a5d4bd5397b"
     },
     "epa_59639_227": {
       "status": "matched",
-      "date": "2026-12-08T05:42:39.372753Z",
+      "date": "2026-12-09T02:56:28.870650Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a25c6c4c002550855602ba889e3aebcd6d2890bafe1489c5e12fd38536776247"
     },
     "quash": {
       "status": "matched",
-      "date": "2026-12-08T05:42:40.198508Z",
+      "date": "2026-12-09T02:56:28.186993Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "071adb2416de9ebcb0dce78e585802b79fbd464d3bd3e51b9e0f25e21420713f"
     },
     "epa_84059_22": {
       "status": "matched",
-      "date": "2026-12-08T05:42:43.956407Z",
+      "date": "2026-12-09T02:56:53.111952Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c74dc72288cbb5e7bcde4c649d961d1a912cba9de28f91559bae66ec2bc9bf85"
     },
     "regalia": {
       "status": "matched",
-      "date": "2026-12-08T05:42:39.769978Z",
+      "date": "2026-12-09T02:56:29.206406Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cd1040c30213948f5a3d6b448294981ab3044bd1a9fd5fc76b8e8ef0977f9ea1"
     },
     "regalia_rx": {
       "status": "matched",
-      "date": "2026-12-08T05:42:39.916684Z",
+      "date": "2026-12-09T02:56:29.940584Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "983bea74c3ddd7d7db5b98f422f463f39d67452690517180efec1a2ac4d2e0f3"
     },
     "republic": {
       "status": "matched",
-      "date": "2026-12-08T05:42:40.066349Z",
+      "date": "2026-12-09T02:56:29.842018Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cd59959fa9dd71b432e14e3b673760de9a8f4c8cace97166074f5f9b6e386da4"
     },
     "revytek_gb0": {
       "status": "matched",
-      "date": "2026-12-08T05:42:40.367271Z",
+      "date": "2026-12-09T02:56:30.373047Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9c09d57ee85884b46d1ab9d5b5be361b1d40f4c4cb4bb9e4e5301707033f1cbb"
     },
     "epa_93051_4": {
       "status": "matched",
-      "date": "2026-12-08T05:42:40.700642Z",
+      "date": "2026-12-09T02:56:32.692403Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "50f6582f67c9846cc789b968d5f56008fc5f1a0f9bc330d264b97879753dbca9"
     },
     "epa_103591_5": {
       "status": "matched",
-      "date": "2026-12-08T05:42:40.640193Z",
+      "date": "2026-12-09T02:56:32.400046Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0db3b895596846b56fa7bc19152d81fb42472e8c8714d3b7b9cfdc3d3899d9b1"
     },
     "satori": {
       "status": "matched",
-      "date": "2026-12-08T05:42:40.741002Z",
+      "date": "2026-12-09T02:56:31.540775Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "de65b169069da9025e7d5712a2347fd4dfe45b577df2566ee57c50fed9b2072e"
     },
     "epa_7969_309": {
       "status": "matched",
-      "date": "2026-12-08T05:42:41.055116Z",
+      "date": "2026-12-09T02:56:33.657956Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "75089d429a2e3bfd42e6d6b837a6bcf248f4846401adb7b892dd139ee467afa7"
     },
     "serenade_aso": {
       "status": "matched",
-      "date": "2026-12-08T05:42:41.116583Z",
+      "date": "2026-12-09T02:56:33.355033Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "37638ba15a3a2203c9ef75dbc48c94e2cad04b7a59e11250fb845f3c02578ddb"
     },
     "epa_264_1151": {
       "status": "matched",
-      "date": "2026-12-08T05:42:42.829535Z",
+      "date": "2026-12-09T02:56:39.587711Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f7c47e4627ffd70f8cf182988a0fd67fbd1551db292f2d51ae55fd17f6b00cc7"
     },
     "serenade_opti": {
       "status": "matched",
-      "date": "2026-12-08T05:42:41.398985Z",
+      "date": "2026-12-09T02:56:33.750934Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b501669187a24d3170fbc4c9652cdc90912f70a3d45bbe8e069f09c242013c1f"
     },
     "epa_71840_18": {
       "status": "matched",
-      "date": "2026-12-08T05:42:41.933234Z",
+      "date": "2026-12-09T02:56:36.492313Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "91cf4b149219309323676ef82104cd3e3eb9a3317986f01ecbedabcc2825c839"
     },
     "epa_72662_11": {
       "status": "matched",
-      "date": "2026-12-08T05:42:41.997516Z",
+      "date": "2026-12-09T02:56:36.325823Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e57cea1d94912ecdc5a57cd896d8cb596cc21f4c3b6f00aa8302bfb8945a5e46"
     },
     "sonata_current": {
       "status": "matched",
-      "date": "2026-12-08T05:42:42.093519Z",
+      "date": "2026-12-09T02:56:36.750020Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a36486e19f016e3d349dea5e519fed05b9a9cbed86d8d3d98ccf562e09099a19"
     },
     "stargus": {
       "status": "matched",
-      "date": "2026-12-08T05:42:42.129786Z",
+      "date": "2026-12-09T02:56:36.625697Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "defd24cf998f86be9291cdfd76f9bf9717a6eaf2a478133382b923a0c4f5a23e"
     },
     "epa_100_1770": {
       "status": "matched",
-      "date": "2026-12-08T05:42:42.423233Z",
+      "date": "2026-12-09T02:56:38.899565Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0d1dab2bb0512dd3addcb95b261697af81bd0c558ebbda5ce0410448d2d14694"
     },
     "epa_70506_440": {
       "status": "matched",
-      "date": "2026-12-08T05:42:42.514715Z",
+      "date": "2026-12-09T02:56:39.203499Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f682d9bc7025610ea4c8b3b77ea75c0474a6fd44dd0297618f089edcdf8e6365"
     },
     "epa_70506_508": {
       "status": "matched",
-      "date": "2026-12-08T05:42:42.703865Z",
+      "date": "2026-12-09T02:56:40.842701Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f8ab959cdd656be50e238f0c4f00da6838517f16d29ede4ad824e4464d3e03d5"
     },
     "tetraban": {
       "status": "matched",
-      "date": "2026-12-08T05:42:42.676429Z",
+      "date": "2026-12-09T02:56:39.963982Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5cf5205cf6f53ceabe9a355ec4625cb80416a2ceea8aa34fdf84f438d2b96c82"
     },
     "epa_33270_32": {
       "status": "matched",
-      "date": "2026-12-08T05:42:43.062149Z",
+      "date": "2026-12-09T02:56:42.276899Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "11186dc9225211a5e2a725367d4c13f4276c4660bfbc8a0fd57ad4e8f307189c"
     },
     "epa_84229_47": {
       "status": "matched",
-      "date": "2026-12-08T05:42:43.127796Z",
+      "date": "2026-12-09T02:56:42.208669Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "821c972bfb7f26e06344151e8ca957b8a68d81e4ed1cfb0c88337218e50540e5"
     },
     "epa_92647_2": {
       "status": "matched",
-      "date": "2026-12-08T05:42:43.761535Z",
+      "date": "2026-12-09T02:56:47.130275Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b9c39c63036dc6143b5b32956aeeb2c6fcbcbc0196d1bd06b7bb5549fb67572f"
     },
     "epa_60063_86": {
       "status": "matched",
-      "date": "2026-12-08T05:42:43.275959Z",
+      "date": "2026-12-09T02:56:43.562733Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1fd34feacaa9ea9a6e85dd4d4771eebde7dbed077ec6cc9dc98bee582748b980"
     },
     "vacciplant": {
       "status": "matched",
-      "date": "2026-12-08T05:42:43.587295Z",
+      "date": "2026-12-09T02:56:43.363445Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9eff80253bc4b80fd8b214087ef9c654c0576ad64418e705ce005d3ce28e65d2"
     },
     "epa_62719_788": {
       "status": "matched",
-      "date": "2026-12-08T05:42:43.592229Z",
+      "date": "2026-12-09T02:56:45.079419Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d8eb4688cbf0eb0fb97a5eae938be6abe12264752012f308fc2eef2a4880b89d"
     },
     "vertisan": {
       "status": "matched",
-      "date": "2026-12-08T05:42:47.031697Z",
+      "date": "2026-12-09T02:57:01.140277Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "067c548d29a2e01f5a26e26a55ee4105d35c84b2f37a15c48cc3be3e58788221"
     },
     "viatude": {
       "status": "matched",
-      "date": "2026-12-08T05:42:44.485617Z",
+      "date": "2026-12-09T02:56:45.476289Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "67ccf40ac5102cab98171532a00e202d6d3fcac2f5bef14bc6f925ebb70e6d25"
     },
     "epa_10163_405": {
       "status": "matched",
-      "date": "2026-12-08T05:42:43.903792Z",
+      "date": "2026-12-09T02:56:46.761623Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "db4f8e37bda74365a3006bdc77a3c6752b408782246db698b990ee408d5b109a"
     },
     "zolera_fx": {
       "status": "matched",
-      "date": "2026-12-08T05:42:44.124454Z",
+      "date": "2026-12-09T02:56:48.286661Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e5605d2720c37bc9be93ddee9c47ffd1a8455c1b87b3971ad8147dafda4f50fc"
     },
     "epa_70506_443": {
       "status": "matched",
-      "date": "2026-12-08T05:42:44.136765Z",
+      "date": "2026-12-09T02:56:48.377795Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7bfb7d43fefd6bf28aa061d6dfdba713524a21ddf9d157ac9dca8bc54efeae2c"
     },
     "zorina": {
       "status": "matched",
-      "date": "2026-12-08T05:42:44.669385Z",
+      "date": "2026-12-09T02:56:48.639561Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ce8a647c3988510c62f50b0d5dcffee2789fb35667b25ce3d2b11f174675281d"
     }
@@ -1723,7 +1723,7 @@
   "feedChecks": {
     "uk": {
       "status": "matched",
-      "date": "2026-12-08T05:42:48.142679Z",
+      "date": "2026-12-09T02:57:02.565842Z",
       "url": "https://kentuckypestnews.wordpress.com/2026/03/24/consider-a-foliar-fungicide-application-on-canola-for-management-of-white-mold-2/",
       "modified": "2026-03-24T14:17:31-04:00",
       "title": "Consider a Foliar Fungicide Application on Canola for Management of White Mold",
@@ -1731,7 +1731,7 @@
     },
     "ut": {
       "status": "matched",
-      "date": "2026-12-08T05:42:48.544197Z",
+      "date": "2026-12-09T02:57:03.033410Z",
       "url": "https://news.utcrops.com/2026/02/white-mold-sclerotinia-stem-rot-in-tennessee-winter-canola/",
       "modified": "2026-06-22T09:33:06",
       "title": "White Mold (Sclerotinia Stem Rot) in Tennessee Winter Canola",
@@ -1851,7 +1851,7 @@
           "pdffile_accepted_date": "February 7, 1997"
         }
       ],
-      "checked": "2026-12-08T05:42:15.699843Z"
+      "checked": "2026-12-09T02:42:51.793748Z"
     },
     "100-1098": {
       "reg": "100-1098",
@@ -1869,11 +1869,11 @@
         }
       ],
       "aliases": [
-        "AFRAME",
-        "QUADRIS FLOWABLE FUNGICIDE",
-        "DIPLOMA",
         "AZOXY FLOWABLE FUNGICIDE",
-        "DIPLOMA FUNGICIDE"
+        "AFRAME",
+        "DIPLOMA",
+        "DIPLOMA FUNGICIDE",
+        "QUADRIS FLOWABLE FUNGICIDE"
       ],
       "transfers": [
         {
@@ -2086,7 +2086,7 @@
           "pdffile_accepted_date": "June 3, 1997"
         }
       ],
-      "checked": "2026-12-08T05:42:15.554693Z"
+      "checked": "2026-12-09T02:42:51.708393Z"
     },
     "100-1262": {
       "reg": "100-1262",
@@ -2609,7 +2609,7 @@
           "pdffile_accepted_date": "May 23, 2018"
         }
       ],
-      "checked": "2026-12-08T05:42:16.055209Z"
+      "checked": "2026-12-09T02:43:16.178047Z"
     },
     "100-1602": {
       "reg": "100-1602",
@@ -2661,7 +2661,7 @@
           "pdffile_accepted_date": "May 23, 2018"
         }
       ],
-      "checked": "2026-12-08T05:42:16.122915Z"
+      "checked": "2026-12-09T02:43:30.007378Z"
     },
     "100-1605": {
       "reg": "100-1605",
@@ -2810,7 +2810,7 @@
           "pdffile_accepted_date": "February 16, 2017"
         }
       ],
-      "checked": "2026-12-08T05:42:16.210662Z"
+      "checked": "2026-12-09T02:43:31.039260Z"
     },
     "100-1716": {
       "reg": "100-1716",
@@ -2885,7 +2885,7 @@
           "pdffile_accepted_date": "August 22, 2025"
         }
       ],
-      "checked": "2026-12-08T05:42:16.440906Z"
+      "checked": "2026-12-09T02:43:36.585996Z"
     },
     "100-617": {
       "reg": "100-617",
@@ -3176,8 +3176,8 @@
         }
       ],
       "aliases": [
-        "M-PEDE INSECTICIDE/FUNGICIDE",
-        "M-PEDE INSECTICIDE/MITICIDE/FUNGICIDE"
+        "M-PEDE INSECTICIDE/MITICIDE/FUNGICIDE",
+        "M-PEDE INSECTICIDE/FUNGICIDE"
       ],
       "transfers": [
         {
@@ -3305,7 +3305,7 @@
           "pdffile_accepted_date": "May 9, 1991"
         }
       ],
-      "checked": "2026-12-08T05:42:16.571796Z"
+      "checked": "2026-12-09T02:43:51.226108Z"
     },
     "10163-332": {
       "reg": "10163-332",
@@ -3510,7 +3510,7 @@
           "pdffile_accepted_date": "January 28, 2015"
         }
       ],
-      "checked": "2026-12-08T05:42:16.775494Z"
+      "checked": "2026-12-09T02:43:58.961455Z"
     },
     "101986-4": {
       "reg": "101986-4",
@@ -3578,7 +3578,7 @@
           "pdffile_accepted_date": "August 18, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:17.012516Z"
+      "checked": "2026-12-09T02:44:11.061736Z"
     },
     "103591-5": {
       "reg": "103591-5",
@@ -3648,7 +3648,7 @@
           "pdffile_accepted_date": "August 23, 2024"
         }
       ],
-      "checked": "2026-12-08T05:42:17.188395Z"
+      "checked": "2026-12-09T02:44:20.416352Z"
     },
     "105211-92": {
       "reg": "105211-92",
@@ -3859,7 +3859,7 @@
           "pdffile_accepted_date": "September 23, 2010"
         }
       ],
-      "checked": "2026-12-08T05:42:17.263845Z"
+      "checked": "2026-12-09T02:44:26.378647Z"
     },
     "1381-267": {
       "reg": "1381-267",
@@ -3902,7 +3902,7 @@
           "pdffile_accepted_date": "December 7, 2018"
         }
       ],
-      "checked": "2026-12-08T05:42:17.520983Z"
+      "checked": "2026-12-09T02:44:30.514880Z"
     },
     "19713-715": {
       "reg": "19713-715",
@@ -3980,7 +3980,7 @@
           "pdffile_accepted_date": "September 20, 2013"
         }
       ],
-      "checked": "2026-12-08T05:42:17.566860Z"
+      "checked": "2026-12-09T02:44:40.087825Z"
     },
     "228-721": {
       "reg": "228-721",
@@ -4032,9 +4032,9 @@
       ],
       "aliases": [
         "VELUM 500",
-        "FLUOPYRAM 500 ST",
         "VELUM PRIME",
         "VELUM ONE",
+        "FLUOPYRAM 500 ST",
         "VELUM"
       ],
       "transfers": [],
@@ -4122,7 +4122,7 @@
           "pdffile_accepted_date": "February 2, 2012"
         }
       ],
-      "checked": "2026-12-08T05:42:17.811979Z"
+      "checked": "2026-12-09T02:44:48.569336Z"
     },
     "264-1084": {
       "reg": "264-1084",
@@ -4208,7 +4208,7 @@
           "pdffile_accepted_date": "February 2, 2012"
         }
       ],
-      "checked": "2026-12-08T05:42:17.830090Z"
+      "checked": "2026-12-09T02:44:31.067036Z"
     },
     "264-1151": {
       "reg": "264-1151",
@@ -4300,15 +4300,15 @@
       ],
       "aliases": [
         "SERENADE GARDEN DISEASE CONTROL-READY TO SPRAY",
-        "SERENADE SOIL",
+        "SERENADE GARDEN TURF DISEASE CONTROL",
+        "SERENADE GARDEN LAWN DISEASE CONTROL",
         "SERENADE GARDEN TURF DISEASE CONTROL - READY TO SPRAY",
         "SERENADE GARDEN DISEASE CONTROL FOR TURF - READY TO SPRAY",
         "SERENADE GARDEN DISEASE CONTROL FOR LAWNS - READY TO SPRAY",
         "SERENADE GARDEN LAWN DISEASE CONTROL - READY TO SPRAY",
         "SERENADE GARDEN DISEASE CONTROL CONCENTRATE",
         "SERENADE BIOFUNGICIDE",
-        "SERENADE GARDEN TURF DISEASE CONTROL",
-        "SERENADE GARDEN LAWN DISEASE CONTROL"
+        "SERENADE SOIL"
       ],
       "transfers": [
         {
@@ -4416,7 +4416,7 @@
           "pdffile_accepted_date": "March 18, 2004"
         }
       ],
-      "checked": "2026-12-08T05:42:17.990109Z"
+      "checked": "2026-12-09T02:44:51.250424Z"
     },
     "264-1153": {
       "reg": "264-1153",
@@ -4509,7 +4509,7 @@
           "pdffile_accepted_date": "October 14, 2004"
         }
       ],
-      "checked": "2026-12-08T05:42:18.071335Z"
+      "checked": "2026-12-09T02:44:54.405139Z"
     },
     "264-1160": {
       "reg": "264-1160",
@@ -4568,7 +4568,7 @@
           "pdffile_accepted_date": "October 15, 2009"
         }
       ],
-      "checked": "2026-12-08T05:42:18.134728Z"
+      "checked": "2026-12-09T02:44:57.786735Z"
     },
     "264-825": {
       "reg": "264-825",
@@ -4586,9 +4586,9 @@
         }
       ],
       "aliases": [
+        "Acceleron D-342 Fungicide Seed Treatment",
         "REDIGO 480",
-        "PTZ 480 ST",
-        "Acceleron D-342 Fungicide Seed Treatment"
+        "PTZ 480 ST"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00825-20260430.pdf",
@@ -4695,7 +4695,7 @@
           "pdffile_accepted_date": "March 27, 2007"
         }
       ],
-      "checked": "2026-12-08T05:42:18.053953Z"
+      "checked": "2026-12-09T02:45:07.856052Z"
     },
     "2686-22": {
       "reg": "2686-22",
@@ -4732,7 +4732,7 @@
           "pdffile_accepted_date": "March 9, 2023"
         }
       ],
-      "checked": "2026-12-08T05:42:18.289275Z"
+      "checked": "2026-12-09T02:45:10.763618Z"
     },
     "2749-649": {
       "reg": "2749-649",
@@ -4798,7 +4798,7 @@
           "pdffile_accepted_date": "September 19, 2025"
         }
       ],
-      "checked": "2026-12-08T05:42:18.303614Z"
+      "checked": "2026-12-09T02:45:17.678130Z"
     },
     "2749-655": {
       "reg": "2749-655",
@@ -4829,7 +4829,7 @@
           "pdffile_accepted_date": "March 31, 2026"
         }
       ],
-      "checked": "2026-12-08T05:42:18.446328Z"
+      "checked": "2026-12-09T02:45:28.122462Z"
     },
     "279-3592": {
       "reg": "279-3592",
@@ -4847,9 +4847,9 @@
         }
       ],
       "aliases": [
+        "EQUATION SC FUNGICIDE",
         "AZAKA FUNGICIDE",
-        "EQUATION FUNGICIDE",
-        "EQUATION SC FUNGICIDE"
+        "EQUATION FUNGICIDE"
       ],
       "transfers": [
         {
@@ -4872,7 +4872,7 @@
           "pdffile_accepted_date": "April 23, 2014"
         }
       ],
-      "checked": "2026-12-08T05:42:18.642009Z"
+      "checked": "2026-12-09T02:45:29.786037Z"
     },
     "2935-560": {
       "reg": "2935-560",
@@ -4902,7 +4902,7 @@
           "pdffile_accepted_date": "November 8, 2022"
         }
       ],
-      "checked": "2026-12-08T05:42:18.616739Z"
+      "checked": "2026-12-09T02:45:34.695824Z"
     },
     "33270-32": {
       "reg": "33270-32",
@@ -4947,7 +4947,7 @@
           "pdffile_accepted_date": "January 22, 2015"
         }
       ],
-      "checked": "2026-12-08T05:42:18.578450Z"
+      "checked": "2026-12-09T02:45:37.748520Z"
     },
     "34704-1068": {
       "reg": "34704-1068",
@@ -5015,7 +5015,7 @@
           "pdffile_accepted_date": "December 6, 2012"
         }
       ],
-      "checked": "2026-12-08T05:42:18.766139Z"
+      "checked": "2026-12-09T02:45:48.042623Z"
     },
     "34704-1141": {
       "reg": "34704-1141",
@@ -5375,7 +5375,7 @@
           "pdffile_accepted_date": "December 22, 2022"
         }
       ],
-      "checked": "2026-12-08T05:42:19.163388Z"
+      "checked": "2026-12-09T02:46:07.644618Z"
     },
     "42750-261": {
       "reg": "42750-261",
@@ -6152,7 +6152,7 @@
           "pdffile_accepted_date": "August 23, 2016"
         }
       ],
-      "checked": "2026-12-08T05:42:20.186334Z"
+      "checked": "2026-12-09T02:47:01.768392Z"
     },
     "60063-81": {
       "reg": "60063-81",
@@ -6559,7 +6559,7 @@
           "pdffile_accepted_date": "April 24, 2026"
         }
       ],
-      "checked": "2026-12-08T05:42:20.766322Z"
+      "checked": "2026-12-09T02:47:24.948040Z"
     },
     "64137-13": {
       "reg": "64137-13",
@@ -6627,9 +6627,9 @@
         }
       ],
       "aliases": [
+        "INCOGNITO 85 WDG",
         "QUALI-PRO TM 85 WDG",
-        "THIOPHANATE METHYL 85 WDG",
-        "INCOGNITO 85 WDG"
+        "THIOPHANATE METHYL 85 WDG"
       ],
       "transfers": [
         {
@@ -6702,7 +6702,7 @@
           "pdffile_accepted_date": "November 14, 2001"
         }
       ],
-      "checked": "2026-12-08T05:42:20.811402Z"
+      "checked": "2026-12-09T02:47:48.807295Z"
     },
     "66222-307": {
       "reg": "66222-307",
@@ -6738,7 +6738,7 @@
           "pdffile_accepted_date": "August 7, 2024"
         }
       ],
-      "checked": "2026-12-08T05:42:20.854845Z"
+      "checked": "2026-12-09T02:47:36.186741Z"
     },
     "67690-109": {
       "reg": "67690-109",
@@ -7466,7 +7466,7 @@
           "pdffile_accepted_date": "December 28, 2018"
         }
       ],
-      "checked": "2026-12-08T05:42:21.287652Z"
+      "checked": "2026-12-09T02:48:19.815860Z"
     },
     "70506-243": {
       "reg": "70506-243",
@@ -7609,7 +7609,7 @@
           "pdffile_accepted_date": "May 5, 2015"
         }
       ],
-      "checked": "2026-12-08T05:42:21.526083Z"
+      "checked": "2026-12-09T02:48:35.964565Z"
     },
     "70506-440": {
       "reg": "70506-440",
@@ -7653,7 +7653,7 @@
           "pdffile_accepted_date": "January 31, 2017"
         }
       ],
-      "checked": "2026-12-08T05:42:21.612279Z"
+      "checked": "2026-12-09T02:48:37.459539Z"
     },
     "70506-442": {
       "reg": "70506-442",
@@ -7700,7 +7700,7 @@
           "pdffile_accepted_date": "January 16, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:21.747141Z"
+      "checked": "2026-12-09T02:48:44.745788Z"
     },
     "70506-443": {
       "reg": "70506-443",
@@ -7745,7 +7745,7 @@
           "pdffile_accepted_date": "January 21, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:21.747557Z"
+      "checked": "2026-12-09T02:48:29.698212Z"
     },
     "70506-444": {
       "reg": "70506-444",
@@ -7795,7 +7795,7 @@
           "pdffile_accepted_date": "November 13, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:21.836113Z"
+      "checked": "2026-12-09T02:48:49.794329Z"
     },
     "70506-508": {
       "reg": "70506-508",
@@ -7847,7 +7847,7 @@
           "pdffile_accepted_date": "January 31, 2017"
         }
       ],
-      "checked": "2026-12-08T05:42:22.026833Z"
+      "checked": "2026-12-09T02:48:53.959749Z"
     },
     "70506-608": {
       "reg": "70506-608",
@@ -7906,7 +7906,7 @@
           "pdffile_accepted_date": "February 15, 2010"
         }
       ],
-      "checked": "2026-12-08T05:42:22.018041Z"
+      "checked": "2026-12-09T02:48:57.628082Z"
     },
     "71512-22": {
       "reg": "71512-22",
@@ -8005,7 +8005,7 @@
           "pdffile_accepted_date": "October 1, 2015"
         }
       ],
-      "checked": "2026-12-08T05:42:22.206400Z"
+      "checked": "2026-12-09T02:49:08.067324Z"
     },
     "71771-14": {
       "reg": "71771-14",
@@ -8215,7 +8215,7 @@
           "pdffile_accepted_date": "February 5, 2002"
         }
       ],
-      "checked": "2026-12-08T05:42:22.384983Z"
+      "checked": "2026-12-09T02:48:58.388722Z"
     },
     "71962-2": {
       "reg": "71962-2",
@@ -8258,7 +8258,7 @@
           "pdffile_accepted_date": "February 10, 2015"
         }
       ],
-      "checked": "2026-12-08T05:42:22.489216Z"
+      "checked": "2026-12-09T02:49:18.033551Z"
     },
     "72431-1": {
       "reg": "72431-1",
@@ -8328,7 +8328,7 @@
           "pdffile_accepted_date": "March 23, 2004"
         }
       ],
-      "checked": "2026-12-08T05:42:22.534004Z"
+      "checked": "2026-12-09T02:49:18.083863Z"
     },
     "72662-10": {
       "reg": "72662-10",
@@ -8466,7 +8466,7 @@
           "pdffile_accepted_date": "September 29, 1995"
         }
       ],
-      "checked": "2026-12-08T05:42:22.906766Z"
+      "checked": "2026-12-09T02:49:36.526689Z"
     },
     "72662-15": {
       "reg": "72662-15",
@@ -8623,13 +8623,13 @@
         }
       ],
       "aliases": [
-        "AMYLOSHIELD BIOLOGICAL FUNGICIDE",
+        "MAGIC GARDENER BIOFUNGICIDE",
         "MAGIC GARDENER BIOLOGICAL DISEASE CONTROL",
         "MAGIC GARDENER DISEASE CONTROL",
         "AMYLOSHIELD",
         "FOLIFENCE",
-        "MAGIC GARDENER BIOFUNGICIDE",
-        "ZORDA BIOLOGICAL FUNGICIDE/ BACTERICIDE"
+        "ZORDA BIOLOGICAL FUNGICIDE/ BACTERICIDE",
+        "AMYLOSHIELD BIOLOGICAL FUNGICIDE"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/073049-00522-20250519.pdf",
@@ -8661,7 +8661,7 @@
           "pdffile_accepted_date": "December 17, 2021"
         }
       ],
-      "checked": "2026-12-08T05:42:23.131960Z"
+      "checked": "2026-12-09T02:49:54.287196Z"
     },
     "73049-557": {
       "reg": "73049-557",
@@ -8926,7 +8926,7 @@
           "pdffile_accepted_date": "January 21, 2016"
         }
       ],
-      "checked": "2026-12-08T05:42:23.369838Z"
+      "checked": "2026-12-09T02:50:07.713491Z"
     },
     "73049-560": {
       "reg": "73049-560",
@@ -9187,7 +9187,7 @@
           "pdffile_accepted_date": "January 26, 2018"
         }
       ],
-      "checked": "2026-12-08T05:42:23.817311Z"
+      "checked": "2026-12-09T02:50:23.436530Z"
     },
     "73771-5": {
       "reg": "73771-5",
@@ -9447,8 +9447,8 @@
         }
       ],
       "aliases": [
-        "BIOPHOS FUNGICIDE",
-        "DUAL PHOS"
+        "DUAL PHOS",
+        "BIOPHOS FUNGICIDE"
       ],
       "transfers": [
         {
@@ -9501,7 +9501,7 @@
           "pdffile_accepted_date": "September 16, 2002"
         }
       ],
-      "checked": "2026-12-08T05:42:23.838826Z"
+      "checked": "2026-12-09T02:50:28.015113Z"
     },
     "73806-3": {
       "reg": "73806-3",
@@ -9526,14 +9526,14 @@
       ],
       "aliases": [
         "RENEW PLUS SYSTEMIC FUNGICIDE BACTERICIDE",
+        "PHLOEM PLUS SYSTEMIC FUNGICIDE BACTERICIDE",
+        "SILVER BULLET SYSTEMIC FUNGICIDE BACTERICIDE",
+        "XYLEM PK SYSTEMIC FUNGICIDE BACTERICIDE",
         "HLB Bullet Systemic Fungicide Bactericide",
         "Bullet HLB Systemic Fungicide Bactericide",
         "Renew HLB Systemic Fungicide Bactericide",
         "RENEW SYSTEMIC FUNGICIDE BACTERICIDE",
-        "BULLET SYSTEMIC FUNGICIDE BACTERICIDE",
-        "PHLOEM PLUS SYSTEMIC FUNGICIDE BACTERICIDE",
-        "SILVER BULLET SYSTEMIC FUNGICIDE BACTERICIDE",
-        "XYLEM PK SYSTEMIC FUNGICIDE BACTERICIDE"
+        "BULLET SYSTEMIC FUNGICIDE BACTERICIDE"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/073806-00003-20230330.pdf",
@@ -9560,7 +9560,7 @@
           "pdffile_accepted_date": "March 2, 2018"
         }
       ],
-      "checked": "2026-12-08T05:42:24.222335Z"
+      "checked": "2026-12-09T02:50:43.579706Z"
     },
     "73806-5": {
       "reg": "73806-5",
@@ -9590,7 +9590,7 @@
           "pdffile_accepted_date": "February 27, 2023"
         }
       ],
-      "checked": "2026-12-08T05:42:24.165071Z"
+      "checked": "2026-12-09T02:50:47.672782Z"
     },
     "75747-3": {
       "reg": "75747-3",
@@ -10216,7 +10216,7 @@
           "pdffile_accepted_date": "May 2, 2012"
         }
       ],
-      "checked": "2026-12-08T05:42:24.608171Z"
+      "checked": "2026-12-09T02:51:20.852294Z"
     },
     "7969-311": {
       "reg": "7969-311",
@@ -10408,7 +10408,7 @@
           "pdffile_accepted_date": "June 26, 2019"
         }
       ],
-      "checked": "2026-12-08T05:42:24.795510Z"
+      "checked": "2026-12-09T02:51:32.352045Z"
     },
     "7969-409": {
       "reg": "7969-409",
@@ -10573,7 +10573,7 @@
           "pdffile_accepted_date": "March 31, 2025"
         }
       ],
-      "checked": "2026-12-08T05:42:24.994919Z"
+      "checked": "2026-12-09T02:51:45.889446Z"
     },
     "8033-122": {
       "reg": "8033-122",
@@ -11043,7 +11043,7 @@
           "pdffile_accepted_date": "December 22, 1993"
         }
       ],
-      "checked": "2026-12-08T05:42:25.247236Z"
+      "checked": "2026-12-09T02:52:04.028579Z"
     },
     "8033-126": {
       "reg": "8033-126",
@@ -11097,7 +11097,7 @@
           "pdffile_accepted_date": "June 7, 2005"
         }
       ],
-      "checked": "2026-12-08T05:42:25.285694Z"
+      "checked": "2026-12-09T02:52:06.586625Z"
     },
     "81606-1": {
       "reg": "81606-1",
@@ -11221,7 +11221,7 @@
           "pdffile_accepted_date": "June 13, 2006"
         }
       ],
-      "checked": "2026-12-08T05:42:25.534606Z"
+      "checked": "2026-12-09T02:52:15.205202Z"
     },
     "83070-14": {
       "reg": "83070-14",
@@ -11267,7 +11267,7 @@
           "pdffile_accepted_date": "February 29, 2016"
         }
       ],
-      "checked": "2026-12-08T05:42:25.482509Z"
+      "checked": "2026-12-09T02:52:15.079336Z"
     },
     "83100-82": {
       "reg": "83100-82",
@@ -11297,7 +11297,7 @@
           "pdffile_accepted_date": "November 19, 2025"
         }
       ],
-      "checked": "2026-12-08T05:42:25.526201Z"
+      "checked": "2026-12-09T02:52:08.656536Z"
     },
     "83529-124": {
       "reg": "83529-124",
@@ -11332,7 +11332,7 @@
           "pdffile_accepted_date": "March 17, 2022"
         }
       ],
-      "checked": "2026-12-08T05:42:25.770694Z"
+      "checked": "2026-12-09T02:52:19.479346Z"
     },
     "83529-161": {
       "reg": "83529-161",
@@ -11368,7 +11368,7 @@
           "pdffile_accepted_date": "January 20, 2022"
         }
       ],
-      "checked": "2026-12-08T05:42:25.743877Z"
+      "checked": "2026-12-09T02:52:21.208275Z"
     },
     "83529-284": {
       "reg": "83529-284",
@@ -11413,7 +11413,7 @@
           "pdffile_accepted_date": "August 30, 2023"
         }
       ],
-      "checked": "2026-12-08T05:42:25.756096Z"
+      "checked": "2026-12-09T02:52:26.149259Z"
     },
     "83529-368": {
       "reg": "83529-368",
@@ -11443,7 +11443,7 @@
           "pdffile_accepted_date": "February 28, 2025"
         }
       ],
-      "checked": "2026-12-08T05:42:25.788055Z"
+      "checked": "2026-12-09T02:52:26.041858Z"
     },
     "83529-64": {
       "reg": "83529-64",
@@ -11490,7 +11490,7 @@
           "pdffile_accepted_date": "February 17, 2017"
         }
       ],
-      "checked": "2026-12-08T05:42:26.124809Z"
+      "checked": "2026-12-09T02:52:30.706341Z"
     },
     "83772-12": {
       "reg": "83772-12",
@@ -11525,7 +11525,7 @@
           "pdffile_accepted_date": "April 11, 2017"
         }
       ],
-      "checked": "2026-12-08T05:42:26.153205Z"
+      "checked": "2026-12-09T02:52:31.684831Z"
     },
     "84059-22": {
       "reg": "84059-22",
@@ -11559,7 +11559,7 @@
           "pdffile_accepted_date": "December 20, 2013"
         }
       ],
-      "checked": "2026-12-08T05:42:26.045890Z"
+      "checked": "2026-12-09T02:52:35.916626Z"
     },
     "84059-28": {
       "reg": "84059-28",
@@ -11577,16 +11577,16 @@
         }
       ],
       "aliases": [
-        "STARGUS ST",
-        "AMPLITUDE ST",
-        "AMPLITUDE BIOFUNGICIDE",
-        "MBI-110 EP BIOFUNGICIDE",
-        "STARGUS CG BIOFUNGICIDE",
         "MBI-110 ST",
         "AMPLITUDE",
         "STARGUS CG",
         "STARGUS",
-        "STARGUS BIOFUNGICIDE"
+        "STARGUS ST",
+        "AMPLITUDE ST",
+        "STARGUS BIOFUNGICIDE",
+        "AMPLITUDE BIOFUNGICIDE",
+        "MBI-110 EP BIOFUNGICIDE",
+        "STARGUS CG BIOFUNGICIDE"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/084059-00028-20260410.pdf",
@@ -11623,7 +11623,7 @@
           "pdffile_accepted_date": "October 27, 2017"
         }
       ],
-      "checked": "2026-12-08T05:42:26.044167Z"
+      "checked": "2026-12-09T02:52:36.051407Z"
     },
     "84059-3": {
       "reg": "84059-3",
@@ -11642,19 +11642,19 @@
       ],
       "aliases": [
         "REGALIA RX BIOPROTECTANT CONCENTRATE",
-        "REGALIA RX",
-        "REGALIA RX BIOFUNGICIDE",
         "REGALIA HOME & GARDEN BIOFUNGICIDE",
         "REGALIA HOME & GARDEN",
         "REGALIA GARDEN BIOFUNGICIDE",
         "REGALIA GARDEN",
         "REGALIA BIOFUNGICIDE",
         "REGALIA BIOFUNGICIDE CONCENTRATE",
-        "REGALIA PTO BIOFUNGICIDE",
-        "REGALIA ST",
-        "REGALIA CG BIOFUNGICIDE",
+        "REGALIA CG",
         "REGALIA",
-        "REGALIA CG"
+        "REGALIA CG BIOFUNGICIDE",
+        "REGALIA RX",
+        "REGALIA RX BIOFUNGICIDE",
+        "REGALIA PTO BIOFUNGICIDE",
+        "REGALIA ST"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/084059-00003-20260820.pdf",
@@ -11766,7 +11766,7 @@
           "pdffile_accepted_date": "May 22, 2009"
         }
       ],
-      "checked": "2026-12-08T05:42:26.332773Z"
+      "checked": "2026-12-09T02:52:41.327831Z"
     },
     "84059-34": {
       "reg": "84059-34",
@@ -11831,7 +11831,7 @@
           "pdffile_accepted_date": "March 7, 2025"
         }
       ],
-      "checked": "2026-12-08T05:42:26.681546Z"
+      "checked": "2026-12-09T02:52:42.980529Z"
     },
     "84059-6": {
       "reg": "84059-6",
@@ -11849,8 +11849,8 @@
         }
       ],
       "aliases": [
-        "REGALIA RX BIOFUNGICIDE",
-        "REGALIA RX"
+        "REGALIA RX",
+        "REGALIA RX BIOFUNGICIDE"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/084059-00006-20130226.pdf",
@@ -11887,7 +11887,7 @@
           "pdffile_accepted_date": "January 25, 2010"
         }
       ],
-      "checked": "2026-12-08T05:42:26.399222Z"
+      "checked": "2026-12-09T02:52:47.358356Z"
     },
     "84229-3": {
       "reg": "84229-3",
@@ -12001,7 +12001,7 @@
           "pdffile_accepted_date": "November 18, 2019"
         }
       ],
-      "checked": "2026-12-08T05:42:26.811621Z"
+      "checked": "2026-12-09T02:52:54.234762Z"
     },
     "86431-37": {
       "reg": "86431-37",
@@ -12035,7 +12035,7 @@
           "pdffile_accepted_date": "December 13, 2021"
         }
       ],
-      "checked": "2026-12-08T05:42:26.693031Z"
+      "checked": "2026-12-09T02:52:57.128568Z"
     },
     "87373-10": {
       "reg": "87373-10",
@@ -12131,7 +12131,7 @@
           "pdffile_accepted_date": "August 5, 2004"
         }
       ],
-      "checked": "2026-12-08T05:42:26.939779Z"
+      "checked": "2026-12-09T02:52:59.171904Z"
     },
     "87373-6": {
       "reg": "87373-6",
@@ -12224,7 +12224,7 @@
           "pdffile_accepted_date": "September 6, 2001"
         }
       ],
-      "checked": "2026-12-08T05:42:26.923504Z"
+      "checked": "2026-12-09T02:53:02.897130Z"
     },
     "87749-1": {
       "reg": "87749-1",
@@ -12245,8 +12245,8 @@
         "HARVESTGUARD ",
         "AGROCLARA",
         "CROP CLEAN",
-        "DYNABLOCK CPT",
-        "CLEAR CROP"
+        "CLEAR CROP",
+        "DYNABLOCK CPT"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/087749-00001-20190618.pdf",
@@ -12268,7 +12268,7 @@
           "pdffile_accepted_date": "September 18, 2012"
         }
       ],
-      "checked": "2026-12-08T05:42:27.037389Z"
+      "checked": "2026-12-09T02:53:10.158419Z"
     },
     "88760-10": {
       "reg": "88760-10",
@@ -12287,9 +12287,9 @@
       ],
       "aliases": [
         "PROOF COLD-PRESSED NEEM OIL CONCENTRATE",
-        "SOCORO",
+        "RANGO",
         "PROOF NEEM OIL BIOPESTICIDE",
-        "RANGO"
+        "SOCORO"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/088760-00010-20230302.pdf",
@@ -12331,7 +12331,7 @@
           "pdffile_accepted_date": "October 16, 2018"
         }
       ],
-      "checked": "2026-12-08T05:42:27.134714Z"
+      "checked": "2026-12-09T02:52:57.785203Z"
     },
     "88760-11": {
       "reg": "88760-11",
@@ -12372,7 +12372,7 @@
           "pdffile_accepted_date": "October 10, 2019"
         }
       ],
-      "checked": "2026-12-08T05:42:27.248919Z"
+      "checked": "2026-12-09T02:52:58.280545Z"
     },
     "89083-1": {
       "reg": "89083-1",
@@ -12400,7 +12400,7 @@
           "pdffile_accepted_date": "April 22, 2026"
         }
       ],
-      "checked": "2026-12-08T05:42:27.306861Z"
+      "checked": "2026-12-09T02:53:16.328735Z"
     },
     "89118-11": {
       "reg": "89118-11",
@@ -12433,7 +12433,7 @@
           "pdffile_accepted_date": "January 29, 2019"
         }
       ],
-      "checked": "2026-12-08T05:42:27.336021Z"
+      "checked": "2026-12-09T02:52:59.907695Z"
     },
     "89118-14": {
       "reg": "89118-14",
@@ -12477,7 +12477,7 @@
           "pdffile_accepted_date": "April 21, 2021"
         }
       ],
-      "checked": "2026-12-08T05:42:27.475344Z"
+      "checked": "2026-12-09T02:53:18.128645Z"
     },
     "89118-17": {
       "reg": "89118-17",
@@ -12495,8 +12495,8 @@
         }
       ],
       "aliases": [
-        "PHOBOS FC",
-        "PHOBOS"
+        "PHOBOS",
+        "PHOBOS FC"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/089118-00017-20251016.pdf",
@@ -12518,7 +12518,7 @@
           "pdffile_accepted_date": "December 21, 2023"
         }
       ],
-      "checked": "2026-12-08T05:42:27.487529Z"
+      "checked": "2026-12-09T02:53:23.017533Z"
     },
     "89118-18": {
       "reg": "89118-18",
@@ -12549,7 +12549,7 @@
           "pdffile_accepted_date": "September 23, 2025"
         }
       ],
-      "checked": "2026-12-08T05:42:27.748955Z"
+      "checked": "2026-12-09T02:53:29.799297Z"
     },
     "89152-4": {
       "reg": "89152-4",
@@ -12835,7 +12835,7 @@
           "pdffile_accepted_date": "February 5, 2015"
         }
       ],
-      "checked": "2026-12-08T05:42:28.178798Z"
+      "checked": "2026-12-09T02:54:02.643544Z"
     },
     "91234-158": {
       "reg": "91234-158",
@@ -12884,7 +12884,7 @@
           "pdffile_accepted_date": "January 30, 2015"
         }
       ],
-      "checked": "2026-12-08T05:42:28.231478Z"
+      "checked": "2026-12-09T02:54:09.572101Z"
     },
     "91234-210": {
       "reg": "91234-210",
@@ -13240,11 +13240,6 @@
         }
       ],
       "aliases": [
-        "DOMO",
-        "CHITPRO",
-        "ASSURE",
-        "CHITOSAP",
-        "CHITOLAYA",
         "CHITO-FIX",
         "CHITO-MEND",
         "CHITO-X",
@@ -13257,8 +13252,13 @@
         "QUILLOL",
         "QUILLA-CIDE",
         "VERDANT",
-        "CHITOPRO-F",
+        "DOMO",
+        "CHITPRO",
+        "ASSURE",
+        "CHITOSAP",
+        "CHITOLAYA",
         "AVANT",
+        "CHITOPRO-F",
         "CHITOPRO-I",
         "OMNICOAT",
         "OMNIKOTE",
@@ -13300,7 +13300,7 @@
           "pdffile_accepted_date": "December 2, 2016"
         }
       ],
-      "checked": "2026-12-08T05:42:29.075658Z"
+      "checked": "2026-12-09T02:54:48.748678Z"
     },
     "92144-2": {
       "reg": "92144-2",
@@ -13346,7 +13346,7 @@
           "pdffile_accepted_date": "June 18, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:29.087304Z"
+      "checked": "2026-12-09T02:54:57.442644Z"
     },
     "92144-3": {
       "reg": "92144-3",
@@ -13382,7 +13382,7 @@
           "pdffile_accepted_date": "June 18, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:29.217135Z"
+      "checked": "2026-12-09T02:54:58.694160Z"
     },
     "92144-4": {
       "reg": "92144-4",
@@ -13549,7 +13549,7 @@
           "pdffile_accepted_date": "October 18, 2018"
         }
       ],
-      "checked": "2026-12-08T05:42:29.462656Z"
+      "checked": "2026-12-09T02:55:16.993758Z"
     },
     "93809-9": {
       "reg": "93809-9",
@@ -13584,7 +13584,7 @@
           "pdffile_accepted_date": "June 8, 2022"
         }
       ],
-      "checked": "2026-12-08T05:42:29.653215Z"
+      "checked": "2026-12-09T02:55:27.317005Z"
     },
     "93930-4": {
       "reg": "93930-4",
@@ -13614,7 +13614,7 @@
           "pdffile_accepted_date": "March 5, 2019"
         }
       ],
-      "checked": "2026-12-08T05:42:29.664089Z"
+      "checked": "2026-12-09T02:55:28.919015Z"
     },
     "93930-78": {
       "reg": "93930-78",
@@ -13644,7 +13644,7 @@
           "pdffile_accepted_date": "October 26, 2021"
         }
       ],
-      "checked": "2026-12-08T05:42:29.763323Z"
+      "checked": "2026-12-09T02:55:35.347519Z"
     },
     "94614-9": {
       "reg": "94614-9",
@@ -13701,9 +13701,9 @@
         }
       ],
       "aliases": [
-        "FARMERS FIRST AZOXYSTROBIN 2SC",
+        "WILLOWOOD AZOXY 2SC",
         "GCS AZOXY 2SC",
-        "WILLOWOOD AZOXY 2SC"
+        "FARMERS FIRST AZOXYSTROBIN 2SC"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/094730-00006-20230830.pdf",
@@ -13720,7 +13720,7 @@
           "pdffile_accepted_date": "August 6, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:30.163922Z"
+      "checked": "2026-12-09T02:55:46.954240Z"
     },
     "95653-1": {
       "reg": "95653-1",
@@ -13784,7 +13784,7 @@
           "pdffile_accepted_date": "August 1, 2024"
         }
       ],
-      "checked": "2026-12-08T05:42:30.037112Z"
+      "checked": "2026-12-09T02:55:53.625863Z"
     },
     "99270-1": {
       "reg": "99270-1",
@@ -13812,7 +13812,7 @@
           "pdffile_accepted_date": "March 7, 2022"
         }
       ],
-      "checked": "2026-12-08T05:42:30.219822Z"
+      "checked": "2026-12-09T02:55:39.589089Z"
     }
   },
   "criticalChanges": {
@@ -13854,8 +13854,9 @@
   "scope": "Tracked EPA records, reviewed primary PDFs and two Extension feeds. No automatic approval of changed use directions.",
   "summary": {
     "epaChecks": {
-      "matched": 193,
-      "changed": 3
+      "matched": 92,
+      "unavailable": 103,
+      "changed": 1
     },
     "checks": {
       "matched": 121,
