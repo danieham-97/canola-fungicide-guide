@@ -1,1721 +1,1720 @@
 {
   "schema": 1,
   "reviewedHash": "400edb4e6323989c0c80b081544d08781316fb5392e12a108583d1c64997ef63",
-  "startedAt": "2026-12-16T01:19:22.424142Z",
-  "generatedAt": "2026-12-16T01:20:54.741066Z",
+  "startedAt": "2026-12-16T16:03:30.308313Z",
+  "generatedAt": "2026-12-16T16:04:51.511761Z",
   "requestTimeoutSeconds": 20,
   "epaChecks": {
     "100-1093": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:23.740369Z",
+      "date": "2026-12-16T16:03:30.524843Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1098": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:23.746185Z",
+      "date": "2026-12-16T16:03:30.523826Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1262": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:23.261873Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:32.578091Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1312": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:23.182255Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:32.592945Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1471": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:23.769083Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.608226Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1475": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:23.349252Z",
+      "date": "2026-12-16T16:03:30.607625Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1476": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:23.431133Z",
+      "date": "2026-12-16T16:03:30.690114Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1480": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:23.514399Z",
+      "date": "2026-12-16T16:03:30.692545Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1601": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:23.597321Z",
+      "date": "2026-12-16T16:03:30.787745Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1602": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:23.683842Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692599Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "100-1605": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:23.765448Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692610Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "100-1613": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:23.823597Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692618Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "100-1716": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:23.827675Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692625Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "100-1770": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:24.378664Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692631Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "100-617": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:24.467485Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692637Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "101458-5": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:23.906227Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692643Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "10163-324": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:24.492390Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692649Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "10163-332": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:23.988216Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692655Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "10163-397": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:24.563138Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692660Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "10163-405": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:24.937650Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692665Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "101986-4": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:24.548988Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692670Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "103591-138": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:25.283938Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692676Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "103591-5": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:24.630185Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692682Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "104810-3": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:25.254547Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692688Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "105211-92": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:25.277719Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692695Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "1381-244": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:25.018287Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692701Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "1381-267": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:25.701826Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692706Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "19713-715": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:26.264782Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692712Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "228-720": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:25.361329Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692717Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "228-721": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:25.371051Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692722Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-1078": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:25.447788Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692727Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-1084": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:25.453956Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692732Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-1151": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:26.137317Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692737Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-1152": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:25.535110Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692742Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-1153": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:26.146686Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692747Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-1160": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:25.782971Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692751Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "264-825": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:26.304351Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692756Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "2686-22": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.218740Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692761Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "2749-649": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.233772Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692769Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "2749-652": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.301382Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692774Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "2749-655": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.316319Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692779Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "279-3592": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:27.005127Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692784Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "2935-560": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.387932Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692789Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "33270-32": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.385258Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692794Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "34704-1068": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.403441Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692798Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "34704-1141": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.476117Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692804Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "34704-1163": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.471315Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692811Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "34704-924": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:27.106482Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692816Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "352-834": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.552270Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692821Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "352-836": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.556894Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692826Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "352-840": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:27.072066Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692831Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "352-942": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.645361Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692837Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "42750-261": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:26.726813Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692842Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "42750-289": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:27.256803Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692847Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "44956-6": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:27.091552Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692853Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "45002-24": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:27.153263Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692874Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "45002-56": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:27.599350Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692883Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "51517-11": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:27.602967Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692893Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "52287-25": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:27.811174Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692897Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "58866-12": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:27.344362Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692902Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "59639-147": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:27.887852Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692907Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "59639-198": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:28.159338Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692913Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "59639-227": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:27.689795Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692917Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-12": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:27.773123Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692922Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-59": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:27.854237Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692927Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-80": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:28.403457Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692931Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-81": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:27.937348Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692936Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-83": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:27.970260Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692941Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-86": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:28.023610Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692945Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "60063-93": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:28.458755Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692950Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "61842-16": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:28.786861Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692954Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "61842-18": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:28.676520Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692959Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "62719-754": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:28.485524Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692963Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "62719-788": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:28.545775Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692968Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "64137-13": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:29.128313Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692973Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "66222-145": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:29.196200Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692980Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "66222-307": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:29.213595Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692984Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "67690-109": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:28.869254Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.692989Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "67702-2": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:29.521229Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692993Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "67702-22": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:29.632652Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.692998Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "68573-2": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:29.278916Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693003Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70051-107": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:29.295598Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693007Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70051-2": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:29.361150Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693014Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70299-28": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:29.383464Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693018Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-243": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:29.964671Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693024Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-351": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:29.466813Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693028Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-438": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:29.958586Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693033Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-440": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:29.604356Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693038Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-442": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:30.094622Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693042Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-443": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:30.135268Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693049Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-444": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:30.465089Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693053Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-508": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:30.051053Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693058Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "70506-608": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:30.662646Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693063Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "71512-22": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:30.177027Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693068Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "71532-35": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:30.221523Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693072Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "71771-14": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:30.263528Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693077Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "71840-18": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:30.304667Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693082Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "71962-1": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:30.346143Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693087Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "71962-2": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:30.817921Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693092Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72431-1": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:30.975935Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693096Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72662-10": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:30.552499Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693103Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72662-11": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:31.211369Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693110Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72662-12": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:30.745382Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693115Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72662-15": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:31.414065Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693119Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72662-17": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:30.905335Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693124Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "72662-19": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:30.987139Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693129Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73049-522": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:31.795795Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693133Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73049-557": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:31.068107Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693138Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73049-558": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:31.155244Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693157Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73049-559": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:31.810694Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693162Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73049-560": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:31.291573Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693167Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73314-20": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:31.372630Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693172Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73771-11": {
-      "status": "changed",
-      "date": "2026-12-16T01:19:32.440351Z",
-      "result": "Federal status changed"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693176Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73771-5": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:32.338907Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693181Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73806-1": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:31.878168Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693186Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73806-2": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:32.456206Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693191Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73806-3": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:32.618813Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693195Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "73806-5": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:32.425743Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693200Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "75747-3": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:33.139387Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693206Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "75747-5": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:33.097508Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693211Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-186": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:32.955217Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693215Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-197": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:32.701142Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693222Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-289": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:32.788603Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693227Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-309": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:32.878129Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693231Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-310": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:33.382647Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693236Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-311": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:33.043699Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693240Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-406": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:33.581916Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693247Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-408": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:33.184220Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693251Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-409": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:33.222682Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693256Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-411": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:33.862308Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693261Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-486": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:33.930255Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693265Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "7969-508": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:33.470159Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693270Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "8033-122": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:33.557429Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693275Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "8033-124": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:33.639022Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693279Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "8033-125": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:33.666412Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693284Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "8033-126": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:33.719558Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693288Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "81606-1": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:33.753256Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693293Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "82940-1": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:33.806974Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693297Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83070-14": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:33.833883Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693302Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83100-82": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:34.389625Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693307Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83529-124": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:33.920227Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693311Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83529-161": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:34.343690Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693315Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83529-284": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.007543Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693320Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83529-368": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.012392Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693324Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83529-64": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.088801Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693329Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "83772-12": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.093918Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693333Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84059-22": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.171200Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693337Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84059-28": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.173859Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693342Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84059-3": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.251878Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693347Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84059-34": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.254895Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693352Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84059-6": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.339051Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693356Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84229-3": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.335181Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693361Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "84229-47": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.431256Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693369Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "85678-69": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.421406Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693374Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "86431-37": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:34.432297Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693386Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "87373-10": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:34.993452Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693390Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "87373-6": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:34.932673Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693395Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "87749-1": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:35.050087Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693400Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "88760-10": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:35.178472Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693404Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "88760-11": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:35.013800Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693409Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89083-1": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:35.080312Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693413Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89118-11": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:35.685238Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693418Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89118-14": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:35.147436Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693422Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89118-17": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:35.604684Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693427Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89118-18": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:35.845005Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693431Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89152-4": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:36.081714Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693436Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89167-39": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:36.294239Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693441Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89167-83": {
-      "status": "changed",
-      "date": "2026-12-16T01:19:36.167092Z",
-      "result": "Latest EPA document changed"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693446Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89168-114": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:36.325736Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693451Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89168-41": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:36.170011Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693456Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89615-2": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:36.796083Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693461Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "89615-3": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:36.256159Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693465Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-158": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:36.857117Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693471Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-210": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:36.849894Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693476Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-248": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:37.226382Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693481Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-268": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:37.369099Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693486Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-345": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:36.937194Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693490Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-412": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:37.470084Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693497Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91234-74": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:37.730428Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693501Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91473-1": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:37.313306Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693506Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "91865-2": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:37.845636Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693511Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "92032-1": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:38.206741Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693516Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "92144-2": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:38.114675Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693520Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "92144-3": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:38.439881Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693525Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "92144-4": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:38.576636Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693532Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "92647-2": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:38.202404Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693536Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "93051-4": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:39.087427Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693541Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "93505-1": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:38.981654Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693546Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "93809-9": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:38.520601Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693550Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "93930-4": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:39.394698Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693555Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "93930-78": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:39.127738Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693559Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "94614-9": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:39.547620Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693566Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "94730-6": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:39.831544Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693571Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "95653-1": {
-      "status": "matched",
-      "date": "2026-12-16T01:19:40.277566Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T16:03:30.693576Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "95783-2": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:39.482306Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693581Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     },
     "99270-1": {
       "status": "unavailable",
-      "date": "2026-12-16T01:19:39.569767Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "date": "2026-12-16T16:03:30.693586Z",
+      "result": "Not verified: Not requested: repeated EPA endpoint failures in this run"
     }
   },
   "checks": {
     "epa_86431_37": {
       "status": "matched",
-      "date": "2026-12-16T01:19:42.597852Z",
+      "date": "2026-12-16T16:03:33.413631Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7d9269c056f930757669675ff329b40bd1374c5d2ebbbedfd4d6d94ab8ea1c08"
     },
     "epa_83529_64": {
       "status": "matched",
-      "date": "2026-12-16T01:19:41.375458Z",
+      "date": "2026-12-16T16:03:33.691143Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "61b1a1b94b9797a4d1d5dfb594f34b6d18f55693acded2000deeb0894dac31cd"
     },
     "epa_100_1716": {
       "status": "matched",
-      "date": "2026-12-16T01:19:41.469714Z",
+      "date": "2026-12-16T16:03:33.490562Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d13e247415183dd51218322d66936bff033652690014970ef0e0a389f7a3522a"
     },
     "epa_91234_248": {
       "status": "matched",
-      "date": "2026-12-16T01:19:41.471285Z",
+      "date": "2026-12-16T16:03:33.566953Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3048c107ed018fce55b3a7c94d4c1398fb5ec50f98102cd57a7b811132f9edcd"
     },
     "affiance_gb3": {
       "status": "matched",
-      "date": "2026-12-16T01:19:41.963083Z",
+      "date": "2026-12-16T16:03:34.002727Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eef66975b74695c95f166f4c0a636c730b7863837a6320da5f7747fdc1da2ef1"
     },
     "aframe_live": {
       "status": "matched",
-      "date": "2026-12-16T01:19:43.937911Z",
+      "date": "2026-12-16T16:03:37.441244Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "39fe7f8c0c747c14b3715f9818208aeb6249712e83c0da4027222e49d07354cd"
+      "sha256": "3deb46eed489c3938cd13d06b179907774d5db19794c78fb14341174b1480f9a"
     },
     "epa_83070_14": {
       "status": "matched",
-      "date": "2026-12-16T01:19:42.767730Z",
+      "date": "2026-12-16T16:03:34.093051Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7ad8e55058f5bfaaca9fc0dee75e14873a14f61872630b193836722bc12b117e"
     },
     "andiamo": {
       "status": "matched",
-      "date": "2026-12-16T01:19:42.178735Z",
+      "date": "2026-12-16T16:03:33.992229Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1162b7c1b795341a87e183ff904c3b0db97fefa5a46c8cf3899dd8bed28851f4"
     },
     "aproach": {
       "status": "matched",
-      "date": "2026-12-16T01:19:42.373914Z",
+      "date": "2026-12-16T16:03:34.331301Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e86aee8819eba1f87218db456f752a38dddd34b0eace316634edef858f5ec2cb"
     },
     "epa_75747_3": {
       "status": "matched",
-      "date": "2026-12-16T01:19:42.971500Z",
+      "date": "2026-12-16T16:03:34.777373Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1b3820d1c010029e57ef7c3c67ae1ef1d48d225499d0209310ce48b7ad59ad0f"
     },
     "epa_75747_5": {
       "status": "matched",
-      "date": "2026-12-16T01:19:58.934468Z",
+      "date": "2026-12-16T16:03:50.150913Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1c7a34d9bfaa70e998ceb95a9e89740b513c1e7fa6128e356fe9b079c0a101e4"
     },
     "epa_91234_74": {
       "status": "matched",
-      "date": "2026-12-16T01:19:45.766693Z",
+      "date": "2026-12-16T16:03:37.294072Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7f761ecb32eb97486b07db37ac9e27a84029d3ec8a92297e0e62f5b0de65b0e3"
     },
     "aurelia": {
       "status": "matched",
-      "date": "2026-12-16T01:19:43.890400Z",
+      "date": "2026-12-16T16:03:35.312821Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "853aa7ebcb7e3691ffe59cb692bdf457f43174756f5a5348b62f17ba2204dc7b"
     },
     "epa_93930_4": {
       "status": "matched",
-      "date": "2026-12-16T01:19:46.238072Z",
+      "date": "2026-12-16T16:03:37.319146Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "fbecdfeb8009ec692865482589c66573faa7492ebe7727440d4ceb4e011657c4"
     },
     "aviv": {
       "status": "changed",
-      "date": "2026-12-16T01:19:44.568363Z",
+      "date": "2026-12-16T16:03:38.009787Z",
       "result": "PDF changed; directions withheld pending review",
       "sha256": "41d99ad7547d487500208d4bddb1c095e7bc51ce8b05a41ae5bcbe555d9ec232"
     },
     "epa_89167_39": {
       "status": "matched",
-      "date": "2026-12-16T01:19:48.091639Z",
+      "date": "2026-12-16T16:03:38.474693Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1a55492f9886334ada0bbba92c9f345803f3e1d5caf4d16c3411ad835058006f"
     },
     "epa_93809_9": {
       "status": "matched",
-      "date": "2026-12-16T01:19:48.214959Z",
+      "date": "2026-12-16T16:03:40.016153Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a39eaa100ad8354d797133fee54e81014ad2cbdaf07a6404e1db2d4754e8b914"
     },
     "epa_2749_655": {
       "status": "matched",
-      "date": "2026-12-16T01:19:48.672111Z",
+      "date": "2026-12-16T16:03:40.435880Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ef1d070359588fde2cf990b997cc1639dae570c75820743723ecfbc892b6f1a9"
     },
     "azoxystar": {
       "status": "matched",
-      "date": "2026-12-16T01:19:48.288732Z",
+      "date": "2026-12-16T16:03:38.697578Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "99541bbef531eabb0345696eb3f015dee762aa69a8b02de4b0c3cc9b2de734e3"
     },
     "epa_71532_35": {
       "status": "matched",
-      "date": "2026-12-16T01:19:50.134451Z",
+      "date": "2026-12-16T16:03:40.835846Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "66e637cbc23252aba7db165d9186f3126e569f5b5b033b353d95849cf6ad3018"
     },
     "epa_103591_138": {
       "status": "matched",
-      "date": "2026-12-16T01:19:50.536383Z",
+      "date": "2026-12-16T16:03:42.180504Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "2a9f17753575aeaa49c988702b313ef434c9d229934b01bfbe8ce5578cd7b664"
     },
     "epa_85678_69": {
       "status": "matched",
-      "date": "2026-12-16T01:19:50.650770Z",
+      "date": "2026-12-16T16:03:42.169370Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0cf1503800332755790512baa715231a338edb701cdd7fd7e7cc1fff0d6b1416"
     },
     "azoxy_sc": {
       "status": "matched",
-      "date": "2026-12-16T01:19:52.732541Z",
+      "date": "2026-12-16T16:03:42.631668Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7d95d62ce2c82ea84f9f3b2d84368e2b117f0e8d1d5e881c6ff6c6c96021956f"
     },
     "azterknot_gb0": {
       "status": "matched",
-      "date": "2026-12-16T01:19:51.312007Z",
+      "date": "2026-12-16T16:03:42.849228Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "584b53b4c48612fa056c4d0f593769ec8fa874114c16051ff50186356116e97b"
     },
     "azteroid33": {
       "status": "matched",
-      "date": "2026-12-16T01:19:53.206782Z",
+      "date": "2026-12-16T16:03:43.981277Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1006f0bb41a3d5636a8e77dad3344036ad56bb70057694d832986a332e72b03b"
     },
     "epa_89118_18": {
       "status": "matched",
-      "date": "2026-12-16T01:19:55.115544Z",
+      "date": "2026-12-16T16:03:46.086485Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ec877e4a20ebc74ee8d66c449430733e7339d2160ec5f8fee92592081d57dab2"
     },
     "epa_228_720": {
       "status": "matched",
-      "date": "2026-12-16T01:19:54.704459Z",
+      "date": "2026-12-16T16:03:45.023238Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c693668d8f95c033941e488971f70e6ee880c567a0529b6240a379a8dde744a3"
     },
     "epa_93505_1": {
       "status": "matched",
-      "date": "2026-12-16T01:19:54.238137Z",
+      "date": "2026-12-16T16:03:46.242606Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c7bff7b69da19ec18cc598906214f6c43fbe0961ee869b8b7f9d750c474c9fd4"
     },
     "ballad_plus": {
       "status": "matched",
-      "date": "2026-12-16T01:19:55.067661Z",
+      "date": "2026-12-16T16:03:45.640907Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "50fed582e40faf162d80e0bce82834b6c78309c536f3c81a9e97cb956779fa84"
     },
     "epa_60063_80": {
       "status": "matched",
-      "date": "2026-12-16T01:19:55.867326Z",
+      "date": "2026-12-16T16:03:47.066810Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "256d62ddbae32c877d7abae85015fb7e422c5fd0564f0ea8d08798168a5da6b8"
     },
     "bonafide": {
       "status": "matched",
-      "date": "2026-12-16T01:19:55.881994Z",
+      "date": "2026-12-16T16:03:47.090592Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0048579deb0255025deb9259bf492cec140da6f3916a2a5c299981e3a1429cf7"
     },
     "brixen": {
       "status": "matched",
-      "date": "2026-12-16T01:19:55.676606Z",
+      "date": "2026-12-16T16:03:46.918803Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c789becb3ff2b6b6926cef633be57be8324e72d7e78e87e3c0625d47e324c6d8"
     },
     "cortina_epa": {
       "status": "matched",
-      "date": "2026-12-16T01:19:56.460532Z",
+      "date": "2026-12-16T16:03:48.511268Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d89c769fb68627e989728a3598bc6b74e9ddb996a6999a333467dafbceae93ae"
     },
     "cover_live": {
       "status": "matched",
-      "date": "2026-12-16T01:19:56.372542Z",
+      "date": "2026-12-16T16:03:47.106689Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7e3dff3a4e3a07f99adbcba798e3c11cb187192bb76129cc340a699a4a31fece"
     },
     "epa_101458_5": {
       "status": "matched",
-      "date": "2026-12-16T01:19:59.740758Z",
+      "date": "2026-12-16T16:03:50.489027Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5ac34a6016692e53d3c5a323cb42a2373ecc73f134d459a2af9572d675444b86"
     },
     "epa_73049_558": {
       "status": "matched",
-      "date": "2026-12-16T01:19:58.032841Z",
+      "date": "2026-12-16T16:03:47.874715Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f8332013c930303517cfd275e25403857b9ff4fd9f42118952e5adbbdcc07280"
     },
     "epa_73049_559": {
       "status": "matched",
-      "date": "2026-12-16T01:19:57.645634Z",
+      "date": "2026-12-16T16:03:49.223935Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ee2422173460c8ad18125446af544d35409a53f19bb760f8e21df42327f4bb7a"
     },
     "epa_73049_557": {
       "status": "matched",
-      "date": "2026-12-16T01:19:59.689287Z",
+      "date": "2026-12-16T16:03:50.362926Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "6df079ca655a429552d9943e662b6a9191a39737e219aa0a637460b443a71975"
     },
     "epa_73049_560": {
       "status": "matched",
-      "date": "2026-12-16T01:19:58.812595Z",
+      "date": "2026-12-16T16:03:51.001643Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "90b08020f3ad762dd54ef8fc7edc4c8482f614806e05984673a075917ea6419f"
     },
     "epa_70506_351": {
       "status": "matched",
-      "date": "2026-12-16T01:20:01.792420Z",
+      "date": "2026-12-16T16:03:53.245496Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "21fcf8f139cf9ebef65a6134d1b1ef18926b4ec55a6117cdcca819ee5ccfdcf5"
     },
     "domark": {
       "status": "matched",
-      "date": "2026-12-16T01:19:59.140921Z",
+      "date": "2026-12-16T16:03:50.526121Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d45cd7f9a180e995503ee327dcd72b424d973249da3f24e23590445d92c004dc"
     },
     "endura": {
       "status": "matched",
-      "date": "2026-12-16T01:19:59.437836Z",
+      "date": "2026-12-16T16:03:50.781537Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e186240c9f74027939c1c5327679bca8e1c46f8afa14b92b4dd15dfb0a2155c8"
     },
     "endura_pro": {
       "status": "matched",
-      "date": "2026-12-16T01:19:59.624469Z",
+      "date": "2026-12-16T16:03:50.917641Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "8f3a0ace55a877e6e7ff74674ff26bb50abaabd1c7ca39840de4686e35fe81d5"
     },
     "entador": {
       "status": "matched",
-      "date": "2026-12-16T01:19:59.916662Z",
+      "date": "2026-12-16T16:03:51.040834Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eeaca6a227b6fcaf35b7a9578ff679b307b808882337894d481fc85b70af9ef0"
     },
     "epa_279_3592": {
       "status": "matched",
-      "date": "2026-12-16T01:20:01.476277Z",
+      "date": "2026-12-16T16:03:52.858573Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3722d1e280c7b31e5d767a2dbc821d2a30920e5c218dc4d3e6f9f1d82e837294"
     },
     "epa_91234_268": {
       "status": "matched",
-      "date": "2026-12-16T01:20:01.132147Z",
+      "date": "2026-12-16T16:03:52.704308Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3f7baeb26a55da816d58776256455233215e045de25ff3f3f43b27af85e2d220"
     },
     "everlon": {
       "status": "matched",
-      "date": "2026-12-16T01:20:00.479558Z",
+      "date": "2026-12-16T16:03:51.584251Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "fef4e2b6e8a844f395a264b92c832ed4dbc2448a8e444f3411500dc25f905778"
     },
     "fontelis_current": {
       "status": "matched",
-      "date": "2026-12-16T01:20:00.692142Z",
+      "date": "2026-12-16T16:03:51.806279Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eb8be714e504a0754b486becbbf19c1cd11138026e574ce81f7b249c1dd6828c"
     },
     "epa_92144_2": {
       "status": "matched",
-      "date": "2026-12-16T01:20:02.965087Z",
+      "date": "2026-12-16T16:03:54.549818Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9e66a6f7674728367dd2fa2f62555a22c4baa755aa071d8974cab6d3552f2a82"
     },
     "epa_92144_3": {
       "status": "matched",
-      "date": "2026-12-16T01:20:02.937245Z",
+      "date": "2026-12-16T16:03:54.645177Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "741bd28eaf79de631222b9f83236bd170fa6a3800b8b727da82be05fcb7d16e2"
     },
     "epa_70506_442": {
       "status": "matched",
-      "date": "2026-12-16T01:20:03.499006Z",
+      "date": "2026-12-16T16:03:55.150999Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cff52be426bc2864782dfad97ff916d6e8cc9eb9d195c1055565b74bfcc9f5af"
     },
     "gcs_azoxy": {
       "status": "matched",
-      "date": "2026-12-16T01:20:02.314545Z",
+      "date": "2026-12-16T16:03:53.780421Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5dc08f75268c9558cdc72c8714a364ba1ceaf37e2584395458b27915f85e34f5"
     },
     "epa_62719_754": {
       "status": "matched",
-      "date": "2026-12-16T01:20:03.218832Z",
+      "date": "2026-12-16T16:03:55.364530Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "2ddbc57cd17cde935f552fb5b7ed3ed2f23fe37898e81ce7b5a1ad053e70757e"
     },
     "epa_2686_22": {
       "status": "matched",
-      "date": "2026-12-16T01:20:06.081317Z",
+      "date": "2026-12-16T16:03:55.872178Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5a6d3df3bb9509b6b875003cf4e420b24103722bf0603ad39496f0152a693709"
     },
     "epa_59639_198": {
       "status": "matched",
-      "date": "2026-12-16T01:20:05.151915Z",
+      "date": "2026-12-16T16:03:56.561688Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d6d7b7e2a6d698507f408558bb161fec787d4cde6b2cddb9d2b6cf240bba8848"
     },
     "kenja": {
       "status": "matched",
-      "date": "2026-12-16T01:20:03.720485Z",
+      "date": "2026-12-16T16:03:55.813090Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1c1c286c84480a6a2e1a5eec608ae229b4360631db8e3c917673e000bd8fe065"
     },
     "epa_99270_1": {
       "status": "matched",
-      "date": "2026-12-16T01:20:05.308540Z",
+      "date": "2026-12-16T16:03:56.140789Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "928cb88abb88adda0879e2a3ee655bc271192b7d1e26ba8b62671050778ce9f8"
     },
     "epa_89168_41": {
       "status": "matched",
-      "date": "2026-12-16T01:20:09.343680Z",
+      "date": "2026-12-16T16:04:00.777415Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "83f07d5dae46e582c63ca6d6a036be6ae541a2783ecb621e492723407f2b8989"
     },
     "epa_34704_1163": {
       "status": "matched",
-      "date": "2026-12-16T01:20:06.337795Z",
+      "date": "2026-12-16T16:03:58.109986Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "41fd81dd317fce6ffe0c51718df505af5c8e4b4a25cd11f6e416b1e3b467004d"
     },
     "epa_264_1078": {
-      "status": "matched",
-      "date": "2026-12-16T01:20:07.946622Z",
-      "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "35d1f67aa2ff110b807279c7a50b3bad68079970a347de59ed044f99ba36cbfb"
+      "status": "unavailable",
+      "date": "2026-12-16T16:04:16.217743Z",
+      "result": "Not verified: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "maxentis": {
       "status": "matched",
-      "date": "2026-12-16T01:20:06.277739Z",
+      "date": "2026-12-16T16:03:56.872201Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7823dfa2fd81b23d160097dd1b5597206a202ac56a91e48c1a9b05325a0672a4"
     },
     "epa_7969_310": {
       "status": "matched",
-      "date": "2026-12-16T01:20:10.098674Z",
+      "date": "2026-12-16T16:03:59.900005Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "4aefc94011709a82174af00a2265c35210ce2c46378254c605b097f56c087b7b"
     },
     "microp_supp3": {
       "status": "matched",
-      "date": "2026-12-16T01:20:06.902952Z",
+      "date": "2026-12-16T16:03:58.475760Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "6a548ac8c48ed165daf35232045608f972d3720bb01a55ed8774d84ea9c961f7"
     },
     "epa_72662_10": {
       "status": "matched",
-      "date": "2026-12-16T01:20:08.267772Z",
+      "date": "2026-12-16T16:04:00.399889Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "70104af7c143031ebba08eac8a95a062af482c7dba70e02df295474d1047d3e4"
     },
     "epa_89615_2": {
       "status": "matched",
-      "date": "2026-12-16T01:20:09.844337Z",
+      "date": "2026-12-16T16:04:02.053141Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3d7256f754f45458dbe3f91da61d0bd5df2e2f1d0227ab5a74c480ff37b03702"
     },
     "epa_89615_3": {
       "status": "matched",
-      "date": "2026-12-16T01:20:09.590938Z",
+      "date": "2026-12-16T16:04:01.766101Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "353d47db58a9c3e31f142629c8c38858759253b17984c34361afc605ac8c96aa"
     },
     "epa_60063_12": {
       "status": "matched",
-      "date": "2026-12-16T01:20:10.172755Z",
+      "date": "2026-12-16T16:04:03.074912Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5cdecb3e2ed5b4494b5e451ede6d788afa00c81671052f36ffcaea3e5eab6225"
     },
     "epa_100_1601": {
       "status": "matched",
-      "date": "2026-12-16T01:20:10.336090Z",
+      "date": "2026-12-16T16:04:03.672097Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "8e3912d7a677af7592e38d1bc19de53f55219ac35905d796c7de0ccbe33c6566"
     },
     "miravis_neo": {
       "status": "matched",
-      "date": "2026-12-16T01:20:12.612345Z",
+      "date": "2026-12-16T16:04:05.206431Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "f5ee360b82a256157a2a2d2e0a27e96177706445a2bd92f9f2b0ae17f6906867"
+      "sha256": "a2ce3ce65546352bf7ba1190a2289ba600498935332347f20a2f13b63de0cccf"
     },
     "epa_100_1602": {
       "status": "matched",
-      "date": "2026-12-16T01:20:10.762878Z",
+      "date": "2026-12-16T16:04:04.817487Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c4e5f17d12f615d061474eb5832f22024a6878332dceca7a244091ab5084f1ca"
     },
     "epa_228_721": {
       "status": "matched",
-      "date": "2026-12-16T01:20:11.019726Z",
+      "date": "2026-12-16T16:04:05.955063Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "95ea887ae444170b8ba1a73cdb619bbdcbc8683ed17faa84aa3e7fb3375a37d1"
     },
     "oxidate": {
       "status": "matched",
-      "date": "2026-12-16T01:20:11.084983Z",
+      "date": "2026-12-16T16:04:05.270886Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a64eee3c267682552a716e0fa61c4edcb29aa1247b2ed0dea87c0164d803f804"
     },
     "epa_73806_3": {
       "status": "matched",
-      "date": "2026-12-16T01:20:12.641695Z",
+      "date": "2026-12-16T16:04:07.239494Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9717c8b46e2b0dde37d0a04ed567ce384ffa639aff932daa76e1fd3c7b871b95"
     },
     "epa_73806_1": {
       "status": "matched",
-      "date": "2026-12-16T01:20:12.330721Z",
+      "date": "2026-12-16T16:04:08.881272Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0e236cef23cdf9f67ae32afe46e415d01b2ab473a4b20ddbaee5dc62605fc995"
     },
     "epa_73806_5": {
       "status": "matched",
-      "date": "2026-12-16T01:20:13.046143Z",
+      "date": "2026-12-16T16:04:06.932329Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d3e9006847509609d7f51d1946b7f051018aceecc264b1db6fdd05ef8d34b563"
     },
     "epa_71771_14": {
       "status": "matched",
-      "date": "2026-12-16T01:20:14.144783Z",
+      "date": "2026-12-16T16:04:08.965030Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b771a0f9a79c33b29ae71e96a8cc8a2762abc036386e8b99b33c24f54f1cd064"
     },
     "phobos": {
       "status": "matched",
-      "date": "2026-12-16T01:20:13.304348Z",
+      "date": "2026-12-16T16:04:07.727081Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "bba2560a91a27f36eed8a89d497099b4924015fcd0c3fe4afae0cf3a5f99236d"
     },
     "polyversum": {
       "status": "matched",
-      "date": "2026-12-16T01:20:15.337581Z",
+      "date": "2026-12-16T16:04:10.800032Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ccbe5a4bd56b009ba6f40f500f2695bd6399b27ffbd94015966731204831cb0f"
     },
     "prabha": {
       "status": "matched",
-      "date": "2026-12-16T01:20:13.715926Z",
+      "date": "2026-12-16T16:04:09.553834Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "697e32789790b51a3ad450957c7bf4c593e68c32e4ce51fdcb267fc432d0901a"
     },
     "epa_64137_13": {
       "status": "matched",
-      "date": "2026-12-16T01:20:15.889743Z",
+      "date": "2026-12-16T16:04:11.050394Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "310eaadb8fd26d91145f5fb5e33e24ac43c8ea83e7346f162abf4412f315ac82"
     },
     "priaxor": {
       "status": "matched",
-      "date": "2026-12-16T01:20:14.205894Z",
+      "date": "2026-12-16T16:04:09.826918Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d97571413b86fc0097327925e85d9bbdb71e6838cf0f5cf124cecdc2a55b51ce"
     },
     "proline": {
       "status": "matched",
-      "date": "2026-12-16T01:20:14.794523Z",
+      "date": "2026-12-16T16:04:11.539904Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "15ab1bfd06f03564c0b6b6035a657a44cfe1ab41eb15de9ee7a2c8f37a17d63a"
     },
     "propulse_epa": {
       "status": "matched",
-      "date": "2026-12-16T01:20:14.868837Z",
+      "date": "2026-12-16T16:04:12.038258Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "00d092195573a8baa8ebbd9064294f7ecb953a9f1c02ceefbb2fd8428a13a76f"
     },
     "epa_95783_2": {
       "status": "matched",
-      "date": "2026-12-16T01:20:15.817583Z",
+      "date": "2026-12-16T16:04:13.338000Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b937cb339bdca07bff3d787a8a97f93409b95ad254304d930d5706797307fc37"
     },
     "epa_2749_652": {
       "status": "matched",
-      "date": "2026-12-16T01:20:16.235827Z",
+      "date": "2026-12-16T16:04:12.859377Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b59f2298e6c7f1e7df6ffac48503f57337a5ae22d91903e70aa4b82b28dff86e"
     },
     "epa_91234_345": {
       "status": "matched",
-      "date": "2026-12-16T01:20:16.266939Z",
+      "date": "2026-12-16T16:04:14.612068Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "93065f2bef8c000335d5e58399eb789b7b4dda539a141638d1e01def50964641"
     },
     "prozio_sc": {
       "status": "matched",
-      "date": "2026-12-16T01:20:16.056773Z",
+      "date": "2026-12-16T16:04:13.136448Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "bb4b67a1c97b28750988dde38a47ab6249ac1fa8b75cfc1420af84d9af0fa88c"
     },
     "quadris": {
       "status": "matched",
-      "date": "2026-12-16T01:20:20.103507Z",
+      "date": "2026-12-16T16:04:16.993478Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "51feae80ec8c487c64d11580c7086e93b9c10bdaccfeba361e2a0fc4db619bcb"
+      "sha256": "93488547a50efbd166709a65633808bb3d8c94132d0f68596ed851217983a2f8"
     },
     "epa_59639_227": {
       "status": "matched",
-      "date": "2026-12-16T01:20:17.333148Z",
+      "date": "2026-12-16T16:04:14.898932Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a25c6c4c002550855602ba889e3aebcd6d2890bafe1489c5e12fd38536776247"
     },
     "quash": {
       "status": "matched",
-      "date": "2026-12-16T01:20:16.526688Z",
+      "date": "2026-12-16T16:04:15.017375Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "071adb2416de9ebcb0dce78e585802b79fbd464d3bd3e51b9e0f25e21420713f"
     },
     "epa_84059_22": {
       "status": "matched",
-      "date": "2026-12-16T01:20:42.331434Z",
+      "date": "2026-12-16T16:04:41.123483Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c74dc72288cbb5e7bcde4c649d961d1a912cba9de28f91559bae66ec2bc9bf85"
     },
     "regalia": {
       "status": "matched",
-      "date": "2026-12-16T01:20:16.759416Z",
+      "date": "2026-12-16T16:04:15.325493Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cd1040c30213948f5a3d6b448294981ab3044bd1a9fd5fc76b8e8ef0977f9ea1"
     },
     "regalia_rx": {
       "status": "matched",
-      "date": "2026-12-16T01:20:17.611719Z",
+      "date": "2026-12-16T16:04:15.917888Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "983bea74c3ddd7d7db5b98f422f463f39d67452690517180efec1a2ac4d2e0f3"
     },
     "republic": {
       "status": "matched",
-      "date": "2026-12-16T01:20:17.611228Z",
+      "date": "2026-12-16T16:04:16.066229Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cd59959fa9dd71b432e14e3b673760de9a8f4c8cace97166074f5f9b6e386da4"
     },
     "revytek_gb0": {
       "status": "matched",
-      "date": "2026-12-16T01:20:18.145867Z",
+      "date": "2026-12-16T16:04:16.598448Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9c09d57ee85884b46d1ab9d5b5be361b1d40f4c4cb4bb9e4e5301707033f1cbb"
     },
     "epa_93051_4": {
       "status": "matched",
-      "date": "2026-12-16T01:20:19.814095Z",
+      "date": "2026-12-16T16:04:17.159852Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "50f6582f67c9846cc789b968d5f56008fc5f1a0f9bc330d264b97879753dbca9"
     },
     "epa_103591_5": {
       "status": "matched",
-      "date": "2026-12-16T01:20:20.719734Z",
+      "date": "2026-12-16T16:04:19.427440Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0db3b895596846b56fa7bc19152d81fb42472e8c8714d3b7b9cfdc3d3899d9b1"
     },
     "satori": {
       "status": "matched",
-      "date": "2026-12-16T01:20:20.614789Z",
+      "date": "2026-12-16T16:04:17.516056Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "de65b169069da9025e7d5712a2347fd4dfe45b577df2566ee57c50fed9b2072e"
     },
     "epa_7969_309": {
       "status": "matched",
-      "date": "2026-12-16T01:20:21.576530Z",
+      "date": "2026-12-16T16:04:19.045391Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "75089d429a2e3bfd42e6d6b837a6bcf248f4846401adb7b892dd139ee467afa7"
     },
     "serenade_aso": {
       "status": "matched",
-      "date": "2026-12-16T01:20:22.908295Z",
+      "date": "2026-12-16T16:04:18.393129Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "37638ba15a3a2203c9ef75dbc48c94e2cad04b7a59e11250fb845f3c02578ddb"
     },
     "epa_264_1151": {
       "status": "matched",
-      "date": "2026-12-16T01:20:31.626872Z",
+      "date": "2026-12-16T16:04:27.842122Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f7c47e4627ffd70f8cf182988a0fd67fbd1551db292f2d51ae55fd17f6b00cc7"
     },
     "serenade_opti": {
       "status": "matched",
-      "date": "2026-12-16T01:20:22.359497Z",
+      "date": "2026-12-16T16:04:19.587669Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b501669187a24d3170fbc4c9652cdc90912f70a3d45bbe8e069f09c242013c1f"
     },
     "epa_71840_18": {
       "status": "matched",
-      "date": "2026-12-16T01:20:26.196198Z",
+      "date": "2026-12-16T16:04:22.883192Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "91cf4b149219309323676ef82104cd3e3eb9a3317986f01ecbedabcc2825c839"
     },
     "epa_72662_11": {
       "status": "matched",
-      "date": "2026-12-16T01:20:24.176767Z",
+      "date": "2026-12-16T16:04:22.050104Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e57cea1d94912ecdc5a57cd896d8cb596cc21f4c3b6f00aa8302bfb8945a5e46"
     },
     "sonata_current": {
       "status": "matched",
-      "date": "2026-12-16T01:20:24.850884Z",
+      "date": "2026-12-16T16:04:22.503294Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a36486e19f016e3d349dea5e519fed05b9a9cbed86d8d3d98ccf562e09099a19"
     },
     "stargus": {
       "status": "matched",
-      "date": "2026-12-16T01:20:25.029139Z",
+      "date": "2026-12-16T16:04:22.655168Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "defd24cf998f86be9291cdfd76f9bf9717a6eaf2a478133382b923a0c4f5a23e"
     },
     "epa_100_1770": {
       "status": "matched",
-      "date": "2026-12-16T01:20:25.734745Z",
+      "date": "2026-12-16T16:04:24.566639Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0d1dab2bb0512dd3addcb95b261697af81bd0c558ebbda5ce0410448d2d14694"
     },
     "epa_70506_440": {
       "status": "matched",
-      "date": "2026-12-16T01:20:27.597070Z",
+      "date": "2026-12-16T16:04:25.103467Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f682d9bc7025610ea4c8b3b77ea75c0474a6fd44dd0297618f089edcdf8e6365"
     },
     "epa_70506_508": {
       "status": "matched",
-      "date": "2026-12-16T01:20:26.903282Z",
+      "date": "2026-12-16T16:04:26.475662Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f8ab959cdd656be50e238f0c4f00da6838517f16d29ede4ad824e4464d3e03d5"
     },
     "tetraban": {
       "status": "matched",
-      "date": "2026-12-16T01:20:27.457116Z",
+      "date": "2026-12-16T16:04:25.715788Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5cf5205cf6f53ceabe9a355ec4625cb80416a2ceea8aa34fdf84f438d2b96c82"
     },
     "epa_33270_32": {
       "status": "matched",
-      "date": "2026-12-16T01:20:28.237215Z",
+      "date": "2026-12-16T16:04:28.525067Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "11186dc9225211a5e2a725367d4c13f4276c4660bfbc8a0fd57ad4e8f307189c"
     },
     "epa_84229_47": {
       "status": "matched",
-      "date": "2026-12-16T01:20:29.569336Z",
+      "date": "2026-12-16T16:04:29.261949Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "821c972bfb7f26e06344151e8ca957b8a68d81e4ed1cfb0c88337218e50540e5"
     },
     "epa_92647_2": {
       "status": "matched",
-      "date": "2026-12-16T01:20:34.571141Z",
+      "date": "2026-12-16T16:04:31.170704Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b9c39c63036dc6143b5b32956aeeb2c6fcbcbc0196d1bd06b7bb5549fb67572f"
     },
     "epa_60063_86": {
       "status": "matched",
-      "date": "2026-12-16T01:20:30.473979Z",
+      "date": "2026-12-16T16:04:30.505549Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1fd34feacaa9ea9a6e85dd4d4771eebde7dbed077ec6cc9dc98bee582748b980"
     },
     "vacciplant": {
       "status": "matched",
-      "date": "2026-12-16T01:20:33.237190Z",
+      "date": "2026-12-16T16:04:30.374400Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9eff80253bc4b80fd8b214087ef9c654c0576ad64418e705ce005d3ce28e65d2"
     },
     "epa_62719_788": {
       "status": "matched",
-      "date": "2026-12-16T01:20:32.909917Z",
+      "date": "2026-12-16T16:04:32.788985Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d8eb4688cbf0eb0fb97a5eae938be6abe12264752012f308fc2eef2a4880b89d"
     },
     "vertisan": {
       "status": "matched",
-      "date": "2026-12-16T01:20:52.948507Z",
+      "date": "2026-12-16T16:04:49.583180Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "067c548d29a2e01f5a26e26a55ee4105d35c84b2f37a15c48cc3be3e58788221"
     },
     "viatude": {
       "status": "matched",
-      "date": "2026-12-16T01:20:33.664512Z",
+      "date": "2026-12-16T16:04:31.649348Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "67ccf40ac5102cab98171532a00e202d6d3fcac2f5bef14bc6f925ebb70e6d25"
     },
     "epa_10163_405": {
       "status": "matched",
-      "date": "2026-12-16T01:20:34.266335Z",
+      "date": "2026-12-16T16:04:33.268628Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "db4f8e37bda74365a3006bdc77a3c6752b408782246db698b990ee408d5b109a"
     },
     "zolera_fx": {
       "status": "matched",
-      "date": "2026-12-16T01:20:34.856568Z",
+      "date": "2026-12-16T16:04:34.417056Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e5605d2720c37bc9be93ddee9c47ffd1a8455c1b87b3971ad8147dafda4f50fc"
     },
     "epa_70506_443": {
       "status": "matched",
-      "date": "2026-12-16T01:20:36.114477Z",
+      "date": "2026-12-16T16:04:35.100218Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7bfb7d43fefd6bf28aa061d6dfdba713524a21ddf9d157ac9dca8bc54efeae2c"
     },
     "zorina": {
       "status": "matched",
-      "date": "2026-12-16T01:20:35.021825Z",
+      "date": "2026-12-16T16:04:35.404395Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ce8a647c3988510c62f50b0d5dcffee2789fb35667b25ce3d2b11f174675281d"
     }
@@ -1723,7 +1722,7 @@
   "feedChecks": {
     "uk": {
       "status": "matched",
-      "date": "2026-12-16T01:20:54.237469Z",
+      "date": "2026-12-16T16:04:51.023950Z",
       "url": "https://kentuckypestnews.wordpress.com/2026/03/24/consider-a-foliar-fungicide-application-on-canola-for-management-of-white-mold-2/",
       "modified": "2026-03-24T14:17:31-04:00",
       "title": "Consider a Foliar Fungicide Application on Canola for Management of White Mold",
@@ -1731,7 +1730,7 @@
     },
     "ut": {
       "status": "matched",
-      "date": "2026-12-16T01:20:54.740817Z",
+      "date": "2026-12-16T16:04:51.511572Z",
       "url": "https://news.utcrops.com/2026/02/white-mold-sclerotinia-stem-rot-in-tennessee-winter-canola/",
       "modified": "2026-06-22T09:33:06",
       "title": "White Mold (Sclerotinia Stem Rot) in Tennessee Winter Canola",
@@ -13859,13 +13858,12 @@
   "scope": "Tracked EPA records, reviewed primary PDFs and two Extension feeds. No automatic approval of changed use directions.",
   "summary": {
     "epaChecks": {
-      "unavailable": 107,
-      "matched": 87,
-      "changed": 2
+      "unavailable": 196
     },
     "checks": {
-      "matched": 121,
-      "changed": 1
+      "matched": 120,
+      "changed": 1,
+      "unavailable": 1
     },
     "feedChecks": {
       "matched": 2
