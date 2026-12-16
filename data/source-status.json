@@ -1,1721 +1,1721 @@
 {
   "schema": 1,
   "reviewedHash": "400edb4e6323989c0c80b081544d08781316fb5392e12a108583d1c64997ef63",
-  "startedAt": "2026-12-14T22:51:39.529031Z",
-  "generatedAt": "2026-12-14T22:52:02.613423Z",
+  "startedAt": "2026-12-16T01:19:22.424142Z",
+  "generatedAt": "2026-12-16T01:20:54.741066Z",
   "requestTimeoutSeconds": 20,
   "epaChecks": {
     "100-1093": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.614208Z",
+      "date": "2026-12-16T01:19:23.740369Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1098": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.614932Z",
+      "date": "2026-12-16T01:19:23.746185Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1262": {
       "status": "matched",
-      "date": "2026-12-14T22:51:39.958527Z",
+      "date": "2026-12-16T01:19:23.261873Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1312": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:39.604150Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:23.182255Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "100-1471": {
       "status": "matched",
-      "date": "2026-12-14T22:51:39.866821Z",
+      "date": "2026-12-16T01:19:23.769083Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1475": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:39.885599Z",
+      "date": "2026-12-16T01:19:23.349252Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1476": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:39.901505Z",
+      "date": "2026-12-16T01:19:23.431133Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1480": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:39.921214Z",
+      "date": "2026-12-16T01:19:23.514399Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1601": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:39.938851Z",
+      "date": "2026-12-16T01:19:23.597321Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1602": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:40.211018Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:23.683842Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1605": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:39.978500Z",
+      "date": "2026-12-16T01:19:23.765448Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1613": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:39.994232Z",
+      "date": "2026-12-16T01:19:23.823597Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1716": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.013878Z",
+      "date": "2026-12-16T01:19:23.827675Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "100-1770": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:40.029779Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:24.378664Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "100-617": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:40.048852Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:24.467485Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "101458-5": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.067952Z",
+      "date": "2026-12-16T01:19:23.906227Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "10163-324": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:40.084248Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:24.492390Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "10163-332": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.101446Z",
+      "date": "2026-12-16T01:19:23.988216Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "10163-397": {
       "status": "matched",
-      "date": "2026-12-14T22:51:40.321683Z",
+      "date": "2026-12-16T01:19:24.563138Z",
       "result": "Federal record matches reviewed baseline"
     },
     "10163-405": {
       "status": "matched",
-      "date": "2026-12-14T22:51:40.490121Z",
+      "date": "2026-12-16T01:19:24.937650Z",
       "result": "Federal record matches reviewed baseline"
     },
     "101986-4": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.339011Z",
+      "date": "2026-12-16T01:19:24.548988Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "103591-138": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:40.358946Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
-    },
-    "103591-5": {
       "status": "matched",
-      "date": "2026-12-14T22:51:40.704651Z",
+      "date": "2026-12-16T01:19:25.283938Z",
       "result": "Federal record matches reviewed baseline"
     },
-    "104810-3": {
+    "103591-5": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.513252Z",
+      "date": "2026-12-16T01:19:24.630185Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    "104810-3": {
+      "status": "matched",
+      "date": "2026-12-16T01:19:25.254547Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "105211-92": {
       "status": "matched",
-      "date": "2026-12-14T22:51:40.958725Z",
+      "date": "2026-12-16T01:19:25.277719Z",
       "result": "Federal record matches reviewed baseline"
     },
     "1381-244": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.631004Z",
+      "date": "2026-12-16T01:19:25.018287Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "1381-267": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:40.631635Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:25.701826Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "19713-715": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:40.648120Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:26.264782Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "228-720": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:40.906349Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:25.361329Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "228-721": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.667583Z",
+      "date": "2026-12-16T01:19:25.371051Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "264-1078": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:40.981683Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:25.447788Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "264-1084": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.725205Z",
+      "date": "2026-12-16T01:19:25.453956Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "264-1151": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:40.743158Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:26.137317Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "264-1152": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.763017Z",
+      "date": "2026-12-16T01:19:25.535110Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "264-1153": {
       "status": "matched",
-      "date": "2026-12-14T22:51:41.040248Z",
+      "date": "2026-12-16T01:19:26.146686Z",
       "result": "Federal record matches reviewed baseline"
     },
     "264-1160": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.928025Z",
+      "date": "2026-12-16T01:19:25.782971Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "264-825": {
       "status": "matched",
-      "date": "2026-12-14T22:51:41.162244Z",
+      "date": "2026-12-16T01:19:26.304351Z",
       "result": "Federal record matches reviewed baseline"
     },
     "2686-22": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.975418Z",
+      "date": "2026-12-16T01:19:26.218740Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "2749-649": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:40.995163Z",
+      "date": "2026-12-16T01:19:26.233772Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "2749-652": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:41.229005Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:26.301382Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "2749-655": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.014043Z",
+      "date": "2026-12-16T01:19:26.316319Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "279-3592": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.037224Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:27.005127Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "2935-560": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.058527Z",
+      "date": "2026-12-16T01:19:26.387932Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "33270-32": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.069189Z",
+      "date": "2026-12-16T01:19:26.385258Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "34704-1068": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.089926Z",
+      "date": "2026-12-16T01:19:26.403441Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "34704-1141": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.087748Z",
+      "date": "2026-12-16T01:19:26.476117Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "34704-1163": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.108523Z",
+      "date": "2026-12-16T01:19:26.471315Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "34704-924": {
       "status": "matched",
-      "date": "2026-12-14T22:51:41.363890Z",
+      "date": "2026-12-16T01:19:27.106482Z",
       "result": "Federal record matches reviewed baseline"
     },
     "352-834": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.125282Z",
+      "date": "2026-12-16T01:19:26.552270Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "352-836": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.143793Z",
+      "date": "2026-12-16T01:19:26.556894Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "352-840": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.160959Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:27.072066Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "352-942": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.185195Z",
+      "date": "2026-12-16T01:19:26.645361Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "42750-261": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.185005Z",
+      "date": "2026-12-16T01:19:26.726813Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "42750-289": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.204315Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:27.256803Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "44956-6": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:41.490601Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:27.091552Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "45002-24": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.221192Z",
+      "date": "2026-12-16T01:19:27.153263Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "45002-56": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.238061Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:27.599350Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "51517-11": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.245569Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:27.602967Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "52287-25": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.261448Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:27.811174Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "58866-12": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.263459Z",
+      "date": "2026-12-16T01:19:27.344362Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "59639-147": {
       "status": "matched",
-      "date": "2026-12-14T22:51:41.557542Z",
+      "date": "2026-12-16T01:19:27.887852Z",
       "result": "Federal record matches reviewed baseline"
     },
     "59639-198": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.283357Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:28.159338Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "59639-227": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.299054Z",
+      "date": "2026-12-16T01:19:27.689795Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "60063-12": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.317423Z",
+      "date": "2026-12-16T01:19:27.773123Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "60063-59": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:41.701924Z",
-      "result": "Federal record matches reviewed baseline"
-    },
-    "60063-80": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.391574Z",
+      "date": "2026-12-16T01:19:27.854237Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
-    "60063-81": {
+    "60063-80": {
       "status": "matched",
-      "date": "2026-12-14T22:51:41.618136Z",
+      "date": "2026-12-16T01:19:28.403457Z",
       "result": "Federal record matches reviewed baseline"
+    },
+    "60063-81": {
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:27.937348Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "60063-83": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.507657Z",
+      "date": "2026-12-16T01:19:27.970260Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "60063-86": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:41.731979Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:28.023610Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "60063-93": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.573122Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:28.458755Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "61842-16": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.591380Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:28.786861Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "61842-18": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.610236Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:28.676520Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "62719-754": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.629942Z",
+      "date": "2026-12-16T01:19:28.485524Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "62719-788": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.635520Z",
+      "date": "2026-12-16T01:19:28.545775Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "64137-13": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.645954Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:29.128313Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "66222-145": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.653921Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:29.196200Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "66222-307": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.663751Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:29.213595Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "67690-109": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.679209Z",
+      "date": "2026-12-16T01:19:28.869254Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "67702-2": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.682347Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:29.521229Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "67702-22": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.697215Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:29.632652Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "68573-2": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.700475Z",
+      "date": "2026-12-16T01:19:29.278916Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "70051-107": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:41.979311Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:29.295598Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "70051-2": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.717321Z",
+      "date": "2026-12-16T01:19:29.361150Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "70299-28": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.717557Z",
+      "date": "2026-12-16T01:19:29.383464Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "70506-243": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.735537Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:29.964671Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "70506-351": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.734023Z",
+      "date": "2026-12-16T01:19:29.466813Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "70506-438": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.750505Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:29.958586Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "70506-440": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.759695Z",
+      "date": "2026-12-16T01:19:29.604356Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "70506-442": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.759454Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:30.094622Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "70506-443": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.779463Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:30.135268Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "70506-444": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.775080Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:30.465089Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "70506-508": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.777227Z",
+      "date": "2026-12-16T01:19:30.051053Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "70506-608": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.793324Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:30.662646Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "71512-22": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.796410Z",
+      "date": "2026-12-16T01:19:30.177027Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "71532-35": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.805086Z",
+      "date": "2026-12-16T01:19:30.221523Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "71771-14": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:42.047055Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:30.263528Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "71840-18": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.815987Z",
+      "date": "2026-12-16T01:19:30.304667Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "71962-1": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.824880Z",
+      "date": "2026-12-16T01:19:30.346143Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "71962-2": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.831752Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:30.817921Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "72431-1": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.844244Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:30.975935Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "72662-10": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.848756Z",
+      "date": "2026-12-16T01:19:30.552499Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "72662-11": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.862187Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
-    },
-    "72662-12": {
       "status": "matched",
-      "date": "2026-12-14T22:51:42.108810Z",
+      "date": "2026-12-16T01:19:31.211369Z",
       "result": "Federal record matches reviewed baseline"
     },
-    "72662-15": {
+    "72662-12": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.885114Z",
+      "date": "2026-12-16T01:19:30.745382Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    "72662-15": {
+      "status": "matched",
+      "date": "2026-12-16T01:19:31.414065Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "72662-17": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.904816Z",
+      "date": "2026-12-16T01:19:30.905335Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "72662-19": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.921766Z",
+      "date": "2026-12-16T01:19:30.987139Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "73049-522": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:41.941837Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:31.795795Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "73049-557": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:41.960621Z",
+      "date": "2026-12-16T01:19:31.068107Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "73049-558": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:42.188696Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:31.155244Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "73049-559": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.001103Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:31.810694Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "73049-560": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.018779Z",
+      "date": "2026-12-16T01:19:31.291573Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "73314-20": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.048357Z",
+      "date": "2026-12-16T01:19:31.372630Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "73771-11": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.064139Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "changed",
+      "date": "2026-12-16T01:19:32.440351Z",
+      "result": "Federal status changed"
     },
     "73771-5": {
       "status": "matched",
-      "date": "2026-12-14T22:51:42.523990Z",
+      "date": "2026-12-16T01:19:32.338907Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73806-1": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.082227Z",
+      "date": "2026-12-16T01:19:31.878168Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "73806-2": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.099266Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:32.456206Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "73806-3": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.115320Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:32.618813Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "73806-5": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.127346Z",
+      "date": "2026-12-16T01:19:32.425743Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "75747-3": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.134332Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:33.139387Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "75747-5": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.154184Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:33.097508Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "7969-186": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.154404Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:32.955217Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "7969-197": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.185199Z",
+      "date": "2026-12-16T01:19:32.701142Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-289": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.176369Z",
+      "date": "2026-12-16T01:19:32.788603Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-309": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.199741Z",
+      "date": "2026-12-16T01:19:32.878129Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-310": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.201125Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:33.382647Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "7969-311": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.221458Z",
+      "date": "2026-12-16T01:19:33.043699Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-406": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.221231Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:33.581916Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "7969-408": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.223024Z",
+      "date": "2026-12-16T01:19:33.184220Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-409": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.237930Z",
+      "date": "2026-12-16T01:19:33.222682Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "7969-411": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.240396Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:33.862308Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "7969-486": {
       "status": "matched",
-      "date": "2026-12-14T22:51:42.464096Z",
+      "date": "2026-12-16T01:19:33.930255Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-508": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.257478Z",
+      "date": "2026-12-16T01:19:33.470159Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "8033-122": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.257694Z",
+      "date": "2026-12-16T01:19:33.557429Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "8033-124": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.281688Z",
+      "date": "2026-12-16T01:19:33.639022Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "8033-125": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.275446Z",
+      "date": "2026-12-16T01:19:33.666412Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "8033-126": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:42.536181Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:33.719558Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "81606-1": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.302357Z",
+      "date": "2026-12-16T01:19:33.753256Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "82940-1": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.324389Z",
+      "date": "2026-12-16T01:19:33.806974Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "83070-14": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:42.579862Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:33.833883Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "83100-82": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.481334Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:34.389625Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "83529-124": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.498711Z",
+      "date": "2026-12-16T01:19:33.920227Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "83529-161": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.521442Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:34.343690Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "83529-284": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.537783Z",
+      "date": "2026-12-16T01:19:34.007543Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "83529-368": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.540857Z",
+      "date": "2026-12-16T01:19:34.012392Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "83529-64": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.552968Z",
+      "date": "2026-12-16T01:19:34.088801Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "83772-12": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:42.837138Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:34.093918Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "84059-22": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.562320Z",
+      "date": "2026-12-16T01:19:34.171200Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "84059-28": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.576174Z",
+      "date": "2026-12-16T01:19:34.173859Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "84059-3": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.578646Z",
+      "date": "2026-12-16T01:19:34.251878Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "84059-34": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.591895Z",
+      "date": "2026-12-16T01:19:34.254895Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "84059-6": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.598466Z",
+      "date": "2026-12-16T01:19:34.339051Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "84229-3": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:42.803970Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:34.335181Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "84229-47": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.613204Z",
+      "date": "2026-12-16T01:19:34.431256Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "85678-69": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.617228Z",
+      "date": "2026-12-16T01:19:34.421406Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "86431-37": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:42.830259Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:34.432297Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "87373-10": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.636952Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:34.993452Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "87373-6": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.660351Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:34.932673Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "87749-1": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.677203Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:35.050087Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "88760-10": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.694222Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:35.178472Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "88760-11": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.709874Z",
+      "date": "2026-12-16T01:19:35.013800Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "89083-1": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.732066Z",
+      "date": "2026-12-16T01:19:35.080312Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "89118-11": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.750383Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:35.685238Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "89118-14": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.766698Z",
+      "date": "2026-12-16T01:19:35.147436Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "89118-17": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.783242Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:35.604684Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "89118-18": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.805460Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:35.845005Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "89152-4": {
       "status": "matched",
-      "date": "2026-12-14T22:51:43.136636Z",
+      "date": "2026-12-16T01:19:36.081714Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89167-39": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.822181Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:36.294239Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "89167-83": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.844709Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "changed",
+      "date": "2026-12-16T01:19:36.167092Z",
+      "result": "Latest EPA document changed"
     },
     "89168-114": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.850339Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:36.325736Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "89168-41": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.854672Z",
+      "date": "2026-12-16T01:19:36.170011Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "89615-2": {
       "status": "matched",
-      "date": "2026-12-14T22:51:43.142414Z",
+      "date": "2026-12-16T01:19:36.796083Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89615-3": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.872758Z",
+      "date": "2026-12-16T01:19:36.256159Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "91234-158": {
       "status": "matched",
-      "date": "2026-12-14T22:51:43.086660Z",
+      "date": "2026-12-16T01:19:36.857117Z",
       "result": "Federal record matches reviewed baseline"
     },
     "91234-210": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.891637Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:36.849894Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "91234-248": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.910773Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:37.226382Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "91234-268": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.926693Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:37.369099Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "91234-345": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:42.945745Z",
+      "date": "2026-12-16T01:19:36.937194Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "91234-412": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.967446Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:37.470084Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "91234-74": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:42.992571Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:37.730428Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "91473-1": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:43.010053Z",
+      "date": "2026-12-16T01:19:37.313306Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "91865-2": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:43.028490Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:37.845636Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "92032-1": {
       "status": "matched",
-      "date": "2026-12-14T22:51:43.335467Z",
+      "date": "2026-12-16T01:19:38.206741Z",
       "result": "Federal record matches reviewed baseline"
     },
     "92144-2": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:43.102993Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:38.114675Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "92144-3": {
       "status": "matched",
-      "date": "2026-12-14T22:51:43.450537Z",
+      "date": "2026-12-16T01:19:38.439881Z",
       "result": "Federal record matches reviewed baseline"
     },
     "92144-4": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:43.158203Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:38.576636Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "92647-2": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:43.159243Z",
+      "date": "2026-12-16T01:19:38.202404Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "93051-4": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:43.174534Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:39.087427Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "93505-1": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:43.185661Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:38.981654Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "93809-9": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:43.192494Z",
+      "date": "2026-12-16T01:19:38.520601Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "93930-4": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:43.201538Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:39.394698Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "93930-78": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:43.209131Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:39.127738Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "94614-9": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:43.220036Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:39.547620Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "94730-6": {
       "status": "matched",
-      "date": "2026-12-14T22:51:43.543689Z",
+      "date": "2026-12-16T01:19:39.831544Z",
       "result": "Federal record matches reviewed baseline"
     },
     "95653-1": {
-      "status": "unavailable",
-      "date": "2026-12-14T22:51:43.241205Z",
-      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "matched",
+      "date": "2026-12-16T01:19:40.277566Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "95783-2": {
-      "status": "matched",
-      "date": "2026-12-14T22:51:43.526875Z",
-      "result": "Federal record matches reviewed baseline"
+      "status": "unavailable",
+      "date": "2026-12-16T01:19:39.482306Z",
+      "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     },
     "99270-1": {
       "status": "unavailable",
-      "date": "2026-12-14T22:51:43.353046Z",
+      "date": "2026-12-16T01:19:39.569767Z",
       "result": "Not verified: <urlopen error [Errno 101] Network is unreachable>"
     }
   },
   "checks": {
     "epa_86431_37": {
       "status": "matched",
-      "date": "2026-12-14T22:51:43.769136Z",
+      "date": "2026-12-16T01:19:42.597852Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7d9269c056f930757669675ff329b40bd1374c5d2ebbbedfd4d6d94ab8ea1c08"
     },
     "epa_83529_64": {
       "status": "matched",
-      "date": "2026-12-14T22:51:43.795191Z",
+      "date": "2026-12-16T01:19:41.375458Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "61b1a1b94b9797a4d1d5dfb594f34b6d18f55693acded2000deeb0894dac31cd"
     },
     "epa_100_1716": {
       "status": "matched",
-      "date": "2026-12-14T22:51:43.811991Z",
+      "date": "2026-12-16T01:19:41.469714Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d13e247415183dd51218322d66936bff033652690014970ef0e0a389f7a3522a"
     },
     "epa_91234_248": {
       "status": "matched",
-      "date": "2026-12-14T22:51:43.797044Z",
+      "date": "2026-12-16T01:19:41.471285Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3048c107ed018fce55b3a7c94d4c1398fb5ec50f98102cd57a7b811132f9edcd"
     },
     "affiance_gb3": {
       "status": "matched",
-      "date": "2026-12-14T22:51:43.894533Z",
+      "date": "2026-12-16T01:19:41.963083Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eef66975b74695c95f166f4c0a636c730b7863837a6320da5f7747fdc1da2ef1"
     },
     "aframe_live": {
       "status": "matched",
-      "date": "2026-12-14T22:51:46.968813Z",
+      "date": "2026-12-16T01:19:43.937911Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "e67cdb6a6a3c52821d650bc281515458b5be6c584be8e9b394ac633c5115c6a2"
+      "sha256": "39fe7f8c0c747c14b3715f9818208aeb6249712e83c0da4027222e49d07354cd"
     },
     "epa_83070_14": {
       "status": "matched",
-      "date": "2026-12-14T22:51:44.031905Z",
+      "date": "2026-12-16T01:19:42.767730Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7ad8e55058f5bfaaca9fc0dee75e14873a14f61872630b193836722bc12b117e"
     },
     "andiamo": {
       "status": "matched",
-      "date": "2026-12-14T22:51:44.165763Z",
+      "date": "2026-12-16T01:19:42.178735Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1162b7c1b795341a87e183ff904c3b0db97fefa5a46c8cf3899dd8bed28851f4"
     },
     "aproach": {
       "status": "matched",
-      "date": "2026-12-14T22:51:44.233472Z",
+      "date": "2026-12-16T01:19:42.373914Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e86aee8819eba1f87218db456f752a38dddd34b0eace316634edef858f5ec2cb"
     },
     "epa_75747_3": {
       "status": "matched",
-      "date": "2026-12-14T22:51:44.221181Z",
+      "date": "2026-12-16T01:19:42.971500Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1b3820d1c010029e57ef7c3c67ae1ef1d48d225499d0209310ce48b7ad59ad0f"
     },
     "epa_75747_5": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.035763Z",
+      "date": "2026-12-16T01:19:58.934468Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1c7a34d9bfaa70e998ceb95a9e89740b513c1e7fa6128e356fe9b079c0a101e4"
     },
     "epa_91234_74": {
       "status": "matched",
-      "date": "2026-12-14T22:51:44.824217Z",
+      "date": "2026-12-16T01:19:45.766693Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7f761ecb32eb97486b07db37ac9e27a84029d3ec8a92297e0e62f5b0de65b0e3"
     },
     "aurelia": {
       "status": "matched",
-      "date": "2026-12-14T22:51:45.384678Z",
+      "date": "2026-12-16T01:19:43.890400Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "853aa7ebcb7e3691ffe59cb692bdf457f43174756f5a5348b62f17ba2204dc7b"
     },
     "epa_93930_4": {
       "status": "matched",
-      "date": "2026-12-14T22:51:45.285001Z",
+      "date": "2026-12-16T01:19:46.238072Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "fbecdfeb8009ec692865482589c66573faa7492ebe7727440d4ceb4e011657c4"
     },
     "aviv": {
       "status": "changed",
-      "date": "2026-12-14T22:51:45.480119Z",
+      "date": "2026-12-16T01:19:44.568363Z",
       "result": "PDF changed; directions withheld pending review",
       "sha256": "41d99ad7547d487500208d4bddb1c095e7bc51ce8b05a41ae5bcbe555d9ec232"
     },
     "epa_89167_39": {
       "status": "matched",
-      "date": "2026-12-14T22:51:45.680772Z",
+      "date": "2026-12-16T01:19:48.091639Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1a55492f9886334ada0bbba92c9f345803f3e1d5caf4d16c3411ad835058006f"
     },
     "epa_93809_9": {
       "status": "matched",
-      "date": "2026-12-14T22:51:45.717097Z",
+      "date": "2026-12-16T01:19:48.214959Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a39eaa100ad8354d797133fee54e81014ad2cbdaf07a6404e1db2d4754e8b914"
     },
     "epa_2749_655": {
       "status": "matched",
-      "date": "2026-12-14T22:51:46.043823Z",
+      "date": "2026-12-16T01:19:48.672111Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ef1d070359588fde2cf990b997cc1639dae570c75820743723ecfbc892b6f1a9"
     },
     "azoxystar": {
       "status": "matched",
-      "date": "2026-12-14T22:51:45.838060Z",
+      "date": "2026-12-16T01:19:48.288732Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "99541bbef531eabb0345696eb3f015dee762aa69a8b02de4b0c3cc9b2de734e3"
     },
     "epa_71532_35": {
       "status": "matched",
-      "date": "2026-12-14T22:51:46.182617Z",
+      "date": "2026-12-16T01:19:50.134451Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "66e637cbc23252aba7db165d9186f3126e569f5b5b033b353d95849cf6ad3018"
     },
     "epa_103591_138": {
       "status": "matched",
-      "date": "2026-12-14T22:51:46.408157Z",
+      "date": "2026-12-16T01:19:50.536383Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "2a9f17753575aeaa49c988702b313ef434c9d229934b01bfbe8ce5578cd7b664"
     },
     "epa_85678_69": {
       "status": "matched",
-      "date": "2026-12-14T22:51:46.525647Z",
+      "date": "2026-12-16T01:19:50.650770Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0cf1503800332755790512baa715231a338edb701cdd7fd7e7cc1fff0d6b1416"
     },
     "azoxy_sc": {
       "status": "matched",
-      "date": "2026-12-14T22:51:46.619496Z",
+      "date": "2026-12-16T01:19:52.732541Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7d95d62ce2c82ea84f9f3b2d84368e2b117f0e8d1d5e881c6ff6c6c96021956f"
     },
     "azterknot_gb0": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.178880Z",
+      "date": "2026-12-16T01:19:51.312007Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "584b53b4c48612fa056c4d0f593769ec8fa874114c16051ff50186356116e97b"
     },
     "azteroid33": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.002885Z",
+      "date": "2026-12-16T01:19:53.206782Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1006f0bb41a3d5636a8e77dad3344036ad56bb70057694d832986a332e72b03b"
     },
     "epa_89118_18": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.436669Z",
+      "date": "2026-12-16T01:19:55.115544Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ec877e4a20ebc74ee8d66c449430733e7339d2160ec5f8fee92592081d57dab2"
     },
     "epa_228_720": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.178143Z",
+      "date": "2026-12-16T01:19:54.704459Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c693668d8f95c033941e488971f70e6ee880c567a0529b6240a379a8dde744a3"
     },
     "epa_93505_1": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.435867Z",
+      "date": "2026-12-16T01:19:54.238137Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c7bff7b69da19ec18cc598906214f6c43fbe0961ee869b8b7f9d750c474c9fd4"
     },
     "ballad_plus": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.599397Z",
+      "date": "2026-12-16T01:19:55.067661Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "50fed582e40faf162d80e0bce82834b6c78309c536f3c81a9e97cb956779fa84"
     },
     "epa_60063_80": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.322708Z",
+      "date": "2026-12-16T01:19:55.867326Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "256d62ddbae32c877d7abae85015fb7e422c5fd0564f0ea8d08798168a5da6b8"
     },
     "bonafide": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.594218Z",
+      "date": "2026-12-16T01:19:55.881994Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0048579deb0255025deb9259bf492cec140da6f3916a2a5c299981e3a1429cf7"
     },
     "brixen": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.837555Z",
+      "date": "2026-12-16T01:19:55.676606Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c789becb3ff2b6b6926cef633be57be8324e72d7e78e87e3c0625d47e324c6d8"
     },
     "cortina_epa": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.731600Z",
+      "date": "2026-12-16T01:19:56.460532Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d89c769fb68627e989728a3598bc6b74e9ddb996a6999a333467dafbceae93ae"
     },
     "cover_live": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.636946Z",
+      "date": "2026-12-16T01:19:56.372542Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7e3dff3a4e3a07f99adbcba798e3c11cb187192bb76129cc340a699a4a31fece"
     },
     "epa_101458_5": {
       "status": "matched",
-      "date": "2026-12-14T22:51:48.175728Z",
+      "date": "2026-12-16T01:19:59.740758Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5ac34a6016692e53d3c5a323cb42a2373ecc73f134d459a2af9572d675444b86"
     },
     "epa_73049_558": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.958008Z",
+      "date": "2026-12-16T01:19:58.032841Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f8332013c930303517cfd275e25403857b9ff4fd9f42118952e5adbbdcc07280"
     },
     "epa_73049_559": {
       "status": "matched",
-      "date": "2026-12-14T22:51:47.982845Z",
+      "date": "2026-12-16T01:19:57.645634Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ee2422173460c8ad18125446af544d35409a53f19bb760f8e21df42327f4bb7a"
     },
     "epa_73049_557": {
       "status": "matched",
-      "date": "2026-12-14T22:51:48.009762Z",
+      "date": "2026-12-16T01:19:59.689287Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "6df079ca655a429552d9943e662b6a9191a39737e219aa0a637460b443a71975"
     },
     "epa_73049_560": {
       "status": "matched",
-      "date": "2026-12-14T22:51:48.296408Z",
+      "date": "2026-12-16T01:19:58.812595Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "90b08020f3ad762dd54ef8fc7edc4c8482f614806e05984673a075917ea6419f"
     },
     "epa_70506_351": {
       "status": "matched",
-      "date": "2026-12-14T22:51:48.266344Z",
+      "date": "2026-12-16T01:20:01.792420Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "21fcf8f139cf9ebef65a6134d1b1ef18926b4ec55a6117cdcca819ee5ccfdcf5"
     },
     "domark": {
       "status": "matched",
-      "date": "2026-12-14T22:51:48.247672Z",
+      "date": "2026-12-16T01:19:59.140921Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d45cd7f9a180e995503ee327dcd72b424d973249da3f24e23590445d92c004dc"
     },
     "endura": {
       "status": "matched",
-      "date": "2026-12-14T22:51:48.554960Z",
+      "date": "2026-12-16T01:19:59.437836Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e186240c9f74027939c1c5327679bca8e1c46f8afa14b92b4dd15dfb0a2155c8"
     },
     "endura_pro": {
       "status": "matched",
-      "date": "2026-12-14T22:51:48.391560Z",
+      "date": "2026-12-16T01:19:59.624469Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "8f3a0ace55a877e6e7ff74674ff26bb50abaabd1c7ca39840de4686e35fe81d5"
     },
     "entador": {
       "status": "matched",
-      "date": "2026-12-14T22:51:48.512617Z",
+      "date": "2026-12-16T01:19:59.916662Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eeaca6a227b6fcaf35b7a9578ff679b307b808882337894d481fc85b70af9ef0"
     },
     "epa_279_3592": {
       "status": "matched",
-      "date": "2026-12-14T22:51:48.623245Z",
+      "date": "2026-12-16T01:20:01.476277Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3722d1e280c7b31e5d767a2dbc821d2a30920e5c218dc4d3e6f9f1d82e837294"
     },
     "epa_91234_268": {
       "status": "matched",
-      "date": "2026-12-14T22:51:48.718597Z",
+      "date": "2026-12-16T01:20:01.132147Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3f7baeb26a55da816d58776256455233215e045de25ff3f3f43b27af85e2d220"
     },
     "everlon": {
       "status": "matched",
-      "date": "2026-12-14T22:51:48.885720Z",
+      "date": "2026-12-16T01:20:00.479558Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "fef4e2b6e8a844f395a264b92c832ed4dbc2448a8e444f3411500dc25f905778"
     },
     "fontelis_current": {
       "status": "matched",
-      "date": "2026-12-14T22:51:48.861055Z",
+      "date": "2026-12-16T01:20:00.692142Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eb8be714e504a0754b486becbbf19c1cd11138026e574ce81f7b249c1dd6828c"
     },
     "epa_92144_2": {
       "status": "matched",
-      "date": "2026-12-14T22:51:49.056904Z",
+      "date": "2026-12-16T01:20:02.965087Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9e66a6f7674728367dd2fa2f62555a22c4baa755aa071d8974cab6d3552f2a82"
     },
     "epa_92144_3": {
       "status": "matched",
-      "date": "2026-12-14T22:51:49.076947Z",
+      "date": "2026-12-16T01:20:02.937245Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "741bd28eaf79de631222b9f83236bd170fa6a3800b8b727da82be05fcb7d16e2"
     },
     "epa_70506_442": {
       "status": "matched",
-      "date": "2026-12-14T22:51:49.246909Z",
+      "date": "2026-12-16T01:20:03.499006Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cff52be426bc2864782dfad97ff916d6e8cc9eb9d195c1055565b74bfcc9f5af"
     },
     "gcs_azoxy": {
       "status": "matched",
-      "date": "2026-12-14T22:51:49.057509Z",
+      "date": "2026-12-16T01:20:02.314545Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5dc08f75268c9558cdc72c8714a364ba1ceaf37e2584395458b27915f85e34f5"
     },
     "epa_62719_754": {
       "status": "matched",
-      "date": "2026-12-14T22:51:49.393522Z",
+      "date": "2026-12-16T01:20:03.218832Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "2ddbc57cd17cde935f552fb5b7ed3ed2f23fe37898e81ce7b5a1ad053e70757e"
     },
     "epa_2686_22": {
       "status": "matched",
-      "date": "2026-12-14T22:51:49.675932Z",
+      "date": "2026-12-16T01:20:06.081317Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5a6d3df3bb9509b6b875003cf4e420b24103722bf0603ad39496f0152a693709"
     },
     "epa_59639_198": {
       "status": "matched",
-      "date": "2026-12-14T22:51:49.412780Z",
+      "date": "2026-12-16T01:20:05.151915Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d6d7b7e2a6d698507f408558bb161fec787d4cde6b2cddb9d2b6cf240bba8848"
     },
     "kenja": {
       "status": "matched",
-      "date": "2026-12-14T22:51:49.420970Z",
+      "date": "2026-12-16T01:20:03.720485Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1c1c286c84480a6a2e1a5eec608ae229b4360631db8e3c917673e000bd8fe065"
     },
     "epa_99270_1": {
       "status": "matched",
-      "date": "2026-12-14T22:51:49.727771Z",
+      "date": "2026-12-16T01:20:05.308540Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "928cb88abb88adda0879e2a3ee655bc271192b7d1e26ba8b62671050778ce9f8"
     },
     "epa_89168_41": {
       "status": "matched",
-      "date": "2026-12-14T22:51:50.272481Z",
+      "date": "2026-12-16T01:20:09.343680Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "83f07d5dae46e582c63ca6d6a036be6ae541a2783ecb621e492723407f2b8989"
     },
     "epa_34704_1163": {
       "status": "matched",
-      "date": "2026-12-14T22:51:49.941160Z",
+      "date": "2026-12-16T01:20:06.337795Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "41fd81dd317fce6ffe0c51718df505af5c8e4b4a25cd11f6e416b1e3b467004d"
     },
     "epa_264_1078": {
       "status": "matched",
-      "date": "2026-12-14T22:51:50.292152Z",
+      "date": "2026-12-16T01:20:07.946622Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "35d1f67aa2ff110b807279c7a50b3bad68079970a347de59ed044f99ba36cbfb"
     },
     "maxentis": {
       "status": "matched",
-      "date": "2026-12-14T22:51:50.321699Z",
+      "date": "2026-12-16T01:20:06.277739Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7823dfa2fd81b23d160097dd1b5597206a202ac56a91e48c1a9b05325a0672a4"
     },
     "epa_7969_310": {
       "status": "matched",
-      "date": "2026-12-14T22:51:50.690848Z",
+      "date": "2026-12-16T01:20:10.098674Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "4aefc94011709a82174af00a2265c35210ce2c46378254c605b097f56c087b7b"
     },
     "microp_supp3": {
       "status": "matched",
-      "date": "2026-12-14T22:51:50.590418Z",
+      "date": "2026-12-16T01:20:06.902952Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "6a548ac8c48ed165daf35232045608f972d3720bb01a55ed8774d84ea9c961f7"
     },
     "epa_72662_10": {
       "status": "matched",
-      "date": "2026-12-14T22:51:50.637374Z",
+      "date": "2026-12-16T01:20:08.267772Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "70104af7c143031ebba08eac8a95a062af482c7dba70e02df295474d1047d3e4"
     },
     "epa_89615_2": {
       "status": "matched",
-      "date": "2026-12-14T22:51:50.704217Z",
+      "date": "2026-12-16T01:20:09.844337Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3d7256f754f45458dbe3f91da61d0bd5df2e2f1d0227ab5a74c480ff37b03702"
     },
     "epa_89615_3": {
       "status": "matched",
-      "date": "2026-12-14T22:51:50.918663Z",
+      "date": "2026-12-16T01:20:09.590938Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "353d47db58a9c3e31f142629c8c38858759253b17984c34361afc605ac8c96aa"
     },
     "epa_60063_12": {
       "status": "matched",
-      "date": "2026-12-14T22:51:50.848048Z",
+      "date": "2026-12-16T01:20:10.172755Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5cdecb3e2ed5b4494b5e451ede6d788afa00c81671052f36ffcaea3e5eab6225"
     },
     "epa_100_1601": {
       "status": "matched",
-      "date": "2026-12-14T22:51:51.084312Z",
+      "date": "2026-12-16T01:20:10.336090Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "8e3912d7a677af7592e38d1bc19de53f55219ac35905d796c7de0ccbe33c6566"
     },
     "miravis_neo": {
       "status": "matched",
-      "date": "2026-12-14T22:51:53.334268Z",
+      "date": "2026-12-16T01:20:12.612345Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "cb6dffd2588c2373e579b4f9fb0cb1205f60c758988c4be6c8b0fa4c612b35d0"
+      "sha256": "f5ee360b82a256157a2a2d2e0a27e96177706445a2bd92f9f2b0ae17f6906867"
     },
     "epa_100_1602": {
       "status": "matched",
-      "date": "2026-12-14T22:51:51.199709Z",
+      "date": "2026-12-16T01:20:10.762878Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c4e5f17d12f615d061474eb5832f22024a6878332dceca7a244091ab5084f1ca"
     },
     "epa_228_721": {
       "status": "matched",
-      "date": "2026-12-14T22:51:51.281358Z",
+      "date": "2026-12-16T01:20:11.019726Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "95ea887ae444170b8ba1a73cdb619bbdcbc8683ed17faa84aa3e7fb3375a37d1"
     },
     "oxidate": {
       "status": "matched",
-      "date": "2026-12-14T22:51:51.510895Z",
+      "date": "2026-12-16T01:20:11.084983Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a64eee3c267682552a716e0fa61c4edcb29aa1247b2ed0dea87c0164d803f804"
     },
     "epa_73806_3": {
       "status": "matched",
-      "date": "2026-12-14T22:51:51.618373Z",
+      "date": "2026-12-16T01:20:12.641695Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9717c8b46e2b0dde37d0a04ed567ce384ffa639aff932daa76e1fd3c7b871b95"
     },
     "epa_73806_1": {
       "status": "matched",
-      "date": "2026-12-14T22:51:51.589993Z",
+      "date": "2026-12-16T01:20:12.330721Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0e236cef23cdf9f67ae32afe46e415d01b2ab473a4b20ddbaee5dc62605fc995"
     },
     "epa_73806_5": {
       "status": "matched",
-      "date": "2026-12-14T22:51:51.962873Z",
+      "date": "2026-12-16T01:20:13.046143Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d3e9006847509609d7f51d1946b7f051018aceecc264b1db6fdd05ef8d34b563"
     },
     "epa_71771_14": {
       "status": "matched",
-      "date": "2026-12-14T22:51:51.942879Z",
+      "date": "2026-12-16T01:20:14.144783Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b771a0f9a79c33b29ae71e96a8cc8a2762abc036386e8b99b33c24f54f1cd064"
     },
     "phobos": {
       "status": "matched",
-      "date": "2026-12-14T22:51:51.948202Z",
+      "date": "2026-12-16T01:20:13.304348Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "bba2560a91a27f36eed8a89d497099b4924015fcd0c3fe4afae0cf3a5f99236d"
     },
     "polyversum": {
       "status": "matched",
-      "date": "2026-12-14T22:51:52.481435Z",
+      "date": "2026-12-16T01:20:15.337581Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ccbe5a4bd56b009ba6f40f500f2695bd6399b27ffbd94015966731204831cb0f"
     },
     "prabha": {
       "status": "matched",
-      "date": "2026-12-14T22:51:52.168826Z",
+      "date": "2026-12-16T01:20:13.715926Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "697e32789790b51a3ad450957c7bf4c593e68c32e4ce51fdcb267fc432d0901a"
     },
     "epa_64137_13": {
       "status": "matched",
-      "date": "2026-12-14T22:51:52.199522Z",
+      "date": "2026-12-16T01:20:15.889743Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "310eaadb8fd26d91145f5fb5e33e24ac43c8ea83e7346f162abf4412f315ac82"
     },
     "priaxor": {
       "status": "matched",
-      "date": "2026-12-14T22:51:52.588670Z",
+      "date": "2026-12-16T01:20:14.205894Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d97571413b86fc0097327925e85d9bbdb71e6838cf0f5cf124cecdc2a55b51ce"
     },
     "proline": {
       "status": "matched",
-      "date": "2026-12-14T22:51:52.487553Z",
+      "date": "2026-12-16T01:20:14.794523Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "15ab1bfd06f03564c0b6b6035a657a44cfe1ab41eb15de9ee7a2c8f37a17d63a"
     },
     "propulse_epa": {
       "status": "matched",
-      "date": "2026-12-14T22:51:52.628383Z",
+      "date": "2026-12-16T01:20:14.868837Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "00d092195573a8baa8ebbd9064294f7ecb953a9f1c02ceefbb2fd8428a13a76f"
     },
     "epa_95783_2": {
       "status": "matched",
-      "date": "2026-12-14T22:51:52.892820Z",
+      "date": "2026-12-16T01:20:15.817583Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b937cb339bdca07bff3d787a8a97f93409b95ad254304d930d5706797307fc37"
     },
     "epa_2749_652": {
       "status": "matched",
-      "date": "2026-12-14T22:51:52.882282Z",
+      "date": "2026-12-16T01:20:16.235827Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b59f2298e6c7f1e7df6ffac48503f57337a5ae22d91903e70aa4b82b28dff86e"
     },
     "epa_91234_345": {
       "status": "matched",
-      "date": "2026-12-14T22:51:53.026847Z",
+      "date": "2026-12-16T01:20:16.266939Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "93065f2bef8c000335d5e58399eb789b7b4dda539a141638d1e01def50964641"
     },
     "prozio_sc": {
       "status": "matched",
-      "date": "2026-12-14T22:51:53.410781Z",
+      "date": "2026-12-16T01:20:16.056773Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "bb4b67a1c97b28750988dde38a47ab6249ac1fa8b75cfc1420af84d9af0fa88c"
     },
     "quadris": {
       "status": "matched",
-      "date": "2026-12-14T22:51:55.617088Z",
+      "date": "2026-12-16T01:20:20.103507Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "e6f13bc1ea0e1abea5580a3d5e137b4e9fe73d5a117ab1d250043a481d67a54b"
+      "sha256": "51feae80ec8c487c64d11580c7086e93b9c10bdaccfeba361e2a0fc4db619bcb"
     },
     "epa_59639_227": {
       "status": "matched",
-      "date": "2026-12-14T22:51:53.197359Z",
+      "date": "2026-12-16T01:20:17.333148Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a25c6c4c002550855602ba889e3aebcd6d2890bafe1489c5e12fd38536776247"
     },
     "quash": {
       "status": "matched",
-      "date": "2026-12-14T22:51:53.892483Z",
+      "date": "2026-12-16T01:20:16.526688Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "071adb2416de9ebcb0dce78e585802b79fbd464d3bd3e51b9e0f25e21420713f"
     },
     "epa_84059_22": {
       "status": "matched",
-      "date": "2026-12-14T22:51:57.972215Z",
+      "date": "2026-12-16T01:20:42.331434Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c74dc72288cbb5e7bcde4c649d961d1a912cba9de28f91559bae66ec2bc9bf85"
     },
     "regalia": {
       "status": "matched",
-      "date": "2026-12-14T22:51:53.983040Z",
+      "date": "2026-12-16T01:20:16.759416Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cd1040c30213948f5a3d6b448294981ab3044bd1a9fd5fc76b8e8ef0977f9ea1"
     },
     "regalia_rx": {
       "status": "matched",
-      "date": "2026-12-14T22:51:54.206295Z",
+      "date": "2026-12-16T01:20:17.611719Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "983bea74c3ddd7d7db5b98f422f463f39d67452690517180efec1a2ac4d2e0f3"
     },
     "republic": {
       "status": "matched",
-      "date": "2026-12-14T22:51:54.168544Z",
+      "date": "2026-12-16T01:20:17.611228Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cd59959fa9dd71b432e14e3b673760de9a8f4c8cace97166074f5f9b6e386da4"
     },
     "revytek_gb0": {
       "status": "matched",
-      "date": "2026-12-14T22:51:54.536479Z",
+      "date": "2026-12-16T01:20:18.145867Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9c09d57ee85884b46d1ab9d5b5be361b1d40f4c4cb4bb9e4e5301707033f1cbb"
     },
     "epa_93051_4": {
       "status": "matched",
-      "date": "2026-12-14T22:51:54.582378Z",
+      "date": "2026-12-16T01:20:19.814095Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "50f6582f67c9846cc789b968d5f56008fc5f1a0f9bc330d264b97879753dbca9"
     },
     "epa_103591_5": {
       "status": "matched",
-      "date": "2026-12-14T22:51:55.008209Z",
+      "date": "2026-12-16T01:20:20.719734Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0db3b895596846b56fa7bc19152d81fb42472e8c8714d3b7b9cfdc3d3899d9b1"
     },
     "satori": {
       "status": "matched",
-      "date": "2026-12-14T22:51:54.691043Z",
+      "date": "2026-12-16T01:20:20.614789Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "de65b169069da9025e7d5712a2347fd4dfe45b577df2566ee57c50fed9b2072e"
     },
     "epa_7969_309": {
       "status": "matched",
-      "date": "2026-12-14T22:51:55.023588Z",
+      "date": "2026-12-16T01:20:21.576530Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "75089d429a2e3bfd42e6d6b837a6bcf248f4846401adb7b892dd139ee467afa7"
     },
     "serenade_aso": {
       "status": "matched",
-      "date": "2026-12-14T22:51:55.421257Z",
+      "date": "2026-12-16T01:20:22.908295Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "37638ba15a3a2203c9ef75dbc48c94e2cad04b7a59e11250fb845f3c02578ddb"
     },
     "epa_264_1151": {
       "status": "matched",
-      "date": "2026-12-14T22:51:56.715056Z",
+      "date": "2026-12-16T01:20:31.626872Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f7c47e4627ffd70f8cf182988a0fd67fbd1551db292f2d51ae55fd17f6b00cc7"
     },
     "serenade_opti": {
       "status": "matched",
-      "date": "2026-12-14T22:51:55.908835Z",
+      "date": "2026-12-16T01:20:22.359497Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b501669187a24d3170fbc4c9652cdc90912f70a3d45bbe8e069f09c242013c1f"
     },
     "epa_71840_18": {
       "status": "matched",
-      "date": "2026-12-14T22:51:56.287254Z",
+      "date": "2026-12-16T01:20:26.196198Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "91cf4b149219309323676ef82104cd3e3eb9a3317986f01ecbedabcc2825c839"
     },
     "epa_72662_11": {
       "status": "matched",
-      "date": "2026-12-14T22:51:56.427513Z",
+      "date": "2026-12-16T01:20:24.176767Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e57cea1d94912ecdc5a57cd896d8cb596cc21f4c3b6f00aa8302bfb8945a5e46"
     },
     "sonata_current": {
       "status": "matched",
-      "date": "2026-12-14T22:51:56.364682Z",
+      "date": "2026-12-16T01:20:24.850884Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a36486e19f016e3d349dea5e519fed05b9a9cbed86d8d3d98ccf562e09099a19"
     },
     "stargus": {
       "status": "matched",
-      "date": "2026-12-14T22:51:56.535425Z",
+      "date": "2026-12-16T01:20:25.029139Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "defd24cf998f86be9291cdfd76f9bf9717a6eaf2a478133382b923a0c4f5a23e"
     },
     "epa_100_1770": {
       "status": "matched",
-      "date": "2026-12-14T22:51:56.590661Z",
+      "date": "2026-12-16T01:20:25.734745Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0d1dab2bb0512dd3addcb95b261697af81bd0c558ebbda5ce0410448d2d14694"
     },
     "epa_70506_440": {
       "status": "matched",
-      "date": "2026-12-14T22:51:56.954997Z",
+      "date": "2026-12-16T01:20:27.597070Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f682d9bc7025610ea4c8b3b77ea75c0474a6fd44dd0297618f089edcdf8e6365"
     },
     "epa_70506_508": {
       "status": "matched",
-      "date": "2026-12-14T22:51:56.766771Z",
+      "date": "2026-12-16T01:20:26.903282Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f8ab959cdd656be50e238f0c4f00da6838517f16d29ede4ad824e4464d3e03d5"
     },
     "tetraban": {
       "status": "matched",
-      "date": "2026-12-14T22:51:57.113196Z",
+      "date": "2026-12-16T01:20:27.457116Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5cf5205cf6f53ceabe9a355ec4625cb80416a2ceea8aa34fdf84f438d2b96c82"
     },
     "epa_33270_32": {
       "status": "matched",
-      "date": "2026-12-14T22:51:57.127382Z",
+      "date": "2026-12-16T01:20:28.237215Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "11186dc9225211a5e2a725367d4c13f4276c4660bfbc8a0fd57ad4e8f307189c"
     },
     "epa_84229_47": {
       "status": "matched",
-      "date": "2026-12-14T22:51:57.157664Z",
+      "date": "2026-12-16T01:20:29.569336Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "821c972bfb7f26e06344151e8ca957b8a68d81e4ed1cfb0c88337218e50540e5"
     },
     "epa_92647_2": {
       "status": "matched",
-      "date": "2026-12-14T22:51:58.199369Z",
+      "date": "2026-12-16T01:20:34.571141Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b9c39c63036dc6143b5b32956aeeb2c6fcbcbc0196d1bd06b7bb5549fb67572f"
     },
     "epa_60063_86": {
       "status": "matched",
-      "date": "2026-12-14T22:51:57.409068Z",
+      "date": "2026-12-16T01:20:30.473979Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1fd34feacaa9ea9a6e85dd4d4771eebde7dbed077ec6cc9dc98bee582748b980"
     },
     "vacciplant": {
       "status": "matched",
-      "date": "2026-12-14T22:51:57.623929Z",
+      "date": "2026-12-16T01:20:33.237190Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9eff80253bc4b80fd8b214087ef9c654c0576ad64418e705ce005d3ce28e65d2"
     },
     "epa_62719_788": {
       "status": "matched",
-      "date": "2026-12-14T22:51:57.591148Z",
+      "date": "2026-12-16T01:20:32.909917Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d8eb4688cbf0eb0fb97a5eae938be6abe12264752012f308fc2eef2a4880b89d"
     },
     "vertisan": {
       "status": "matched",
-      "date": "2026-12-14T22:52:00.863709Z",
+      "date": "2026-12-16T01:20:52.948507Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "067c548d29a2e01f5a26e26a55ee4105d35c84b2f37a15c48cc3be3e58788221"
     },
     "viatude": {
       "status": "matched",
-      "date": "2026-12-14T22:51:58.486253Z",
+      "date": "2026-12-16T01:20:33.664512Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "67ccf40ac5102cab98171532a00e202d6d3fcac2f5bef14bc6f925ebb70e6d25"
     },
     "epa_10163_405": {
       "status": "matched",
-      "date": "2026-12-14T22:51:58.232170Z",
+      "date": "2026-12-16T01:20:34.266335Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "db4f8e37bda74365a3006bdc77a3c6752b408782246db698b990ee408d5b109a"
     },
     "zolera_fx": {
       "status": "matched",
-      "date": "2026-12-14T22:51:58.463059Z",
+      "date": "2026-12-16T01:20:34.856568Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e5605d2720c37bc9be93ddee9c47ffd1a8455c1b87b3971ad8147dafda4f50fc"
     },
     "epa_70506_443": {
       "status": "matched",
-      "date": "2026-12-14T22:51:58.518515Z",
+      "date": "2026-12-16T01:20:36.114477Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7bfb7d43fefd6bf28aa061d6dfdba713524a21ddf9d157ac9dca8bc54efeae2c"
     },
     "zorina": {
       "status": "matched",
-      "date": "2026-12-14T22:51:58.719211Z",
+      "date": "2026-12-16T01:20:35.021825Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ce8a647c3988510c62f50b0d5dcffee2789fb35667b25ce3d2b11f174675281d"
     }
@@ -1723,7 +1723,7 @@
   "feedChecks": {
     "uk": {
       "status": "matched",
-      "date": "2026-12-14T22:52:02.077953Z",
+      "date": "2026-12-16T01:20:54.237469Z",
       "url": "https://kentuckypestnews.wordpress.com/2026/03/24/consider-a-foliar-fungicide-application-on-canola-for-management-of-white-mold-2/",
       "modified": "2026-03-24T14:17:31-04:00",
       "title": "Consider a Foliar Fungicide Application on Canola for Management of White Mold",
@@ -1731,7 +1731,7 @@
     },
     "ut": {
       "status": "matched",
-      "date": "2026-12-14T22:52:02.613200Z",
+      "date": "2026-12-16T01:20:54.740817Z",
       "url": "https://news.utcrops.com/2026/02/white-mold-sclerotinia-stem-rot-in-tennessee-winter-canola/",
       "modified": "2026-06-22T09:33:06",
       "title": "White Mold (Sclerotinia Stem Rot) in Tennessee Winter Canola",
@@ -2104,10 +2104,10 @@
         }
       ],
       "aliases": [
-        "TOP MP",
         "INSPIRE MP",
         "INSPIRE SB",
-        "INSPIRE SUPER MP"
+        "INSPIRE SUPER MP",
+        "TOP MP"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/000100-01262-20200320.pdf",
@@ -2184,7 +2184,7 @@
           "pdffile_accepted_date": "January 16, 2008"
         }
       ],
-      "checked": "2026-12-14T22:51:39.958493Z"
+      "checked": "2026-12-16T01:19:23.261832Z"
     },
     "100-1312": {
       "reg": "100-1312",
@@ -2253,7 +2253,7 @@
           "pdffile_accepted_date": "April 21, 2010"
         }
       ],
-      "checked": "2026-12-08T05:42:15.510622Z"
+      "checked": "2026-12-16T01:19:23.182224Z"
     },
     "100-1471": {
       "reg": "100-1471",
@@ -2271,8 +2271,8 @@
         }
       ],
       "aliases": [
-        "APROVIA ABN FUNGICIDE",
-        "TRIVAPRO A"
+        "TRIVAPRO A",
+        "APROVIA ABN FUNGICIDE"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/000100-01471-20241030.pdf",
@@ -2329,7 +2329,7 @@
           "pdffile_accepted_date": "August 28, 2015"
         }
       ],
-      "checked": "2026-12-14T22:51:39.866780Z"
+      "checked": "2026-12-16T01:19:23.769054Z"
     },
     "100-1475": {
       "reg": "100-1475",
@@ -2885,7 +2885,7 @@
           "pdffile_accepted_date": "August 22, 2025"
         }
       ],
-      "checked": "2026-12-09T02:43:36.585996Z"
+      "checked": "2026-12-16T01:19:24.378606Z"
     },
     "100-617": {
       "reg": "100-617",
@@ -3125,7 +3125,7 @@
           "pdffile_accepted_date": "July 13, 1987"
         }
       ],
-      "checked": "2026-12-08T05:42:16.416341Z"
+      "checked": "2026-12-16T01:19:24.467449Z"
     },
     "101458-5": {
       "reg": "101458-5",
@@ -3176,8 +3176,8 @@
         }
       ],
       "aliases": [
-        "M-PEDE INSECTICIDE/MITICIDE/FUNGICIDE",
-        "M-PEDE INSECTICIDE/FUNGICIDE"
+        "M-PEDE INSECTICIDE/FUNGICIDE",
+        "M-PEDE INSECTICIDE/MITICIDE/FUNGICIDE"
       ],
       "transfers": [
         {
@@ -3305,7 +3305,7 @@
           "pdffile_accepted_date": "May 9, 1991"
         }
       ],
-      "checked": "2026-12-09T02:43:51.226108Z"
+      "checked": "2026-12-16T01:19:24.492366Z"
     },
     "10163-332": {
       "reg": "10163-332",
@@ -3464,7 +3464,7 @@
           "pdffile_accepted_date": "April 4, 2007"
         }
       ],
-      "checked": "2026-12-14T22:51:40.321648Z"
+      "checked": "2026-12-16T01:19:24.563121Z"
     },
     "10163-405": {
       "reg": "10163-405",
@@ -3510,7 +3510,7 @@
           "pdffile_accepted_date": "January 28, 2015"
         }
       ],
-      "checked": "2026-12-14T22:51:40.490095Z"
+      "checked": "2026-12-16T01:19:24.937625Z"
     },
     "101986-4": {
       "reg": "101986-4",
@@ -3578,7 +3578,7 @@
           "pdffile_accepted_date": "August 18, 2020"
         }
       ],
-      "checked": "2026-12-09T02:44:11.061736Z"
+      "checked": "2026-12-16T01:19:25.283892Z"
     },
     "103591-5": {
       "reg": "103591-5",
@@ -3648,7 +3648,7 @@
           "pdffile_accepted_date": "August 23, 2024"
         }
       ],
-      "checked": "2026-12-09T02:44:20.416352Z"
+      "checked": "2026-12-16T01:19:25.254497Z"
     },
     "105211-92": {
       "reg": "105211-92",
@@ -3666,9 +3666,9 @@
         }
       ],
       "aliases": [
+        "HONCHO K6 HERBICIDE",
         "RT MASTER II HERBICIDE",
-        "ROUNDUP ORIGINAL MAX HERBICIDE",
-        "HONCHO K6 HERBICIDE"
+        "ROUNDUP ORIGINAL MAX HERBICIDE"
       ],
       "transfers": [
         {
@@ -3816,7 +3816,7 @@
           "pdffile_accepted_date": "May 7, 2002"
         }
       ],
-      "checked": "2026-12-14T22:51:40.958651Z"
+      "checked": "2026-12-16T01:19:25.277650Z"
     },
     "1381-244": {
       "reg": "1381-244",
@@ -3902,7 +3902,7 @@
           "pdffile_accepted_date": "December 7, 2018"
         }
       ],
-      "checked": "2026-12-09T02:44:30.514880Z"
+      "checked": "2026-12-16T01:19:25.701773Z"
     },
     "19713-715": {
       "reg": "19713-715",
@@ -3935,7 +3935,7 @@
           "pdffile_accepted_date": "September 2, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:17.566130Z"
+      "checked": "2026-12-16T01:19:26.264718Z"
     },
     "228-720": {
       "reg": "228-720",
@@ -4281,7 +4281,7 @@
           "pdffile_accepted_date": "September 9, 2004"
         }
       ],
-      "checked": "2026-12-08T05:42:17.834115Z"
+      "checked": "2026-12-16T01:19:26.137269Z"
     },
     "264-1152": {
       "reg": "264-1152",
@@ -4434,9 +4434,9 @@
         }
       ],
       "aliases": [
+        "BAY2100",
         "SONATA",
-        "BALLAD PLUS",
-        "BAY2100"
+        "BALLAD PLUS"
       ],
       "transfers": [
         {
@@ -4509,7 +4509,7 @@
           "pdffile_accepted_date": "October 14, 2004"
         }
       ],
-      "checked": "2026-12-14T22:51:41.040210Z"
+      "checked": "2026-12-16T01:19:26.146645Z"
     },
     "264-1160": {
       "reg": "264-1160",
@@ -4586,9 +4586,9 @@
         }
       ],
       "aliases": [
+        "Acceleron D-342 Fungicide Seed Treatment",
         "REDIGO 480",
-        "PTZ 480 ST",
-        "Acceleron D-342 Fungicide Seed Treatment"
+        "PTZ 480 ST"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00825-20260430.pdf",
@@ -4695,7 +4695,7 @@
           "pdffile_accepted_date": "March 27, 2007"
         }
       ],
-      "checked": "2026-12-14T22:51:41.162219Z"
+      "checked": "2026-12-16T01:19:26.304332Z"
     },
     "2686-22": {
       "reg": "2686-22",
@@ -4847,9 +4847,9 @@
         }
       ],
       "aliases": [
-        "EQUATION SC FUNGICIDE",
         "AZAKA FUNGICIDE",
-        "EQUATION FUNGICIDE"
+        "EQUATION FUNGICIDE",
+        "EQUATION SC FUNGICIDE"
       ],
       "transfers": [
         {
@@ -4872,7 +4872,7 @@
           "pdffile_accepted_date": "April 23, 2014"
         }
       ],
-      "checked": "2026-12-09T02:45:29.786037Z"
+      "checked": "2026-12-16T01:19:27.005018Z"
     },
     "2935-560": {
       "reg": "2935-560",
@@ -5152,7 +5152,7 @@
           "pdffile_accepted_date": "April 25, 2006"
         }
       ],
-      "checked": "2026-12-14T22:51:41.363820Z"
+      "checked": "2026-12-16T01:19:27.106448Z"
     },
     "352-834": {
       "reg": "352-834",
@@ -5339,7 +5339,7 @@
           "pdffile_accepted_date": "November 30, 2012"
         }
       ],
-      "checked": "2026-12-08T05:42:19.199405Z"
+      "checked": "2026-12-16T01:19:27.072003Z"
     },
     "352-942": {
       "reg": "352-942",
@@ -5489,7 +5489,7 @@
           "pdffile_accepted_date": "June 12, 2015"
         }
       ],
-      "checked": "2026-12-08T05:42:19.410240Z"
+      "checked": "2026-12-16T01:19:27.256778Z"
     },
     "44956-6": {
       "reg": "44956-6",
@@ -5596,8 +5596,8 @@
         }
       ],
       "aliases": [
-        "OUTRO SC",
-        "PROZIO SC"
+        "PROZIO SC",
+        "OUTRO SC"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/045002-00056-20221221.pdf",
@@ -5609,7 +5609,7 @@
           "pdffile_accepted_date": "December 21, 2022"
         }
       ],
-      "checked": "2026-12-08T05:42:19.659006Z"
+      "checked": "2026-12-16T01:19:27.599310Z"
     },
     "51517-11": {
       "reg": "51517-11",
@@ -5666,7 +5666,7 @@
           "pdffile_accepted_date": "February 25, 2019"
         }
       ],
-      "checked": "2026-12-08T05:42:19.632008Z"
+      "checked": "2026-12-16T01:19:27.602944Z"
     },
     "52287-25": {
       "reg": "52287-25",
@@ -5684,11 +5684,11 @@
         }
       ],
       "aliases": [
+        "HARRELL'S PROTECTMAX PHOSPHITE FUNGICIDE",
         "HARRELL'S PROTECTMAX(R) TITLE PHYTE SYSTEMIC FUNGICIDE",
         "TITLE PHYTE SYSTEMIC FUNGICIDE",
         "TITLE PHYTE FUNGICIDE",
-        "TITLE PHYTE",
-        "HARRELL'S PROTECTMAX PHOSPHITE FUNGICIDE"
+        "TITLE PHYTE"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/052287-00025-20220307.pdf",
@@ -5710,7 +5710,7 @@
           "pdffile_accepted_date": "December 18, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:19.785115Z"
+      "checked": "2026-12-16T01:19:27.811123Z"
     },
     "58866-12": {
       "reg": "58866-12",
@@ -5853,7 +5853,7 @@
           "pdffile_accepted_date": "May 6, 2008"
         }
       ],
-      "checked": "2026-12-14T22:51:41.557517Z"
+      "checked": "2026-12-16T01:19:27.887819Z"
     },
     "59639-198": {
       "reg": "59639-198",
@@ -5908,7 +5908,7 @@
           "pdffile_accepted_date": "September 30, 2016"
         }
       ],
-      "checked": "2026-12-08T05:42:19.924166Z"
+      "checked": "2026-12-16T01:19:28.159320Z"
     },
     "59639-227": {
       "reg": "59639-227",
@@ -6152,7 +6152,7 @@
           "pdffile_accepted_date": "August 23, 2016"
         }
       ],
-      "checked": "2026-12-09T02:47:01.768392Z"
+      "checked": "2026-12-16T01:19:28.403433Z"
     },
     "60063-81": {
       "reg": "60063-81",
@@ -6350,7 +6350,7 @@
           "pdffile_accepted_date": "August 27, 2024"
         }
       ],
-      "checked": "2026-12-08T05:42:20.520833Z"
+      "checked": "2026-12-16T01:19:28.458731Z"
     },
     "61842-16": {
       "reg": "61842-16",
@@ -6414,7 +6414,7 @@
           "pdffile_accepted_date": "May 13, 1999"
         }
       ],
-      "checked": "2026-12-08T05:42:20.511970Z"
+      "checked": "2026-12-16T01:19:28.786829Z"
     },
     "61842-18": {
       "reg": "61842-18",
@@ -6493,7 +6493,7 @@
           "pdffile_accepted_date": "October 7, 1999"
         }
       ],
-      "checked": "2026-12-08T05:42:20.510155Z"
+      "checked": "2026-12-16T01:19:28.676494Z"
     },
     "62719-754": {
       "reg": "62719-754",
@@ -6609,7 +6609,7 @@
           "pdffile_accepted_date": "September 8, 2016"
         }
       ],
-      "checked": "2026-12-08T05:42:20.768699Z"
+      "checked": "2026-12-16T01:19:29.128267Z"
     },
     "66222-145": {
       "reg": "66222-145",
@@ -6627,9 +6627,9 @@
         }
       ],
       "aliases": [
+        "THIOPHANATE METHYL 85 WDG",
         "INCOGNITO 85 WDG",
-        "QUALI-PRO TM 85 WDG",
-        "THIOPHANATE METHYL 85 WDG"
+        "QUALI-PRO TM 85 WDG"
       ],
       "transfers": [
         {
@@ -6702,7 +6702,7 @@
           "pdffile_accepted_date": "November 14, 2001"
         }
       ],
-      "checked": "2026-12-09T02:47:48.807295Z"
+      "checked": "2026-12-16T01:19:29.196165Z"
     },
     "66222-307": {
       "reg": "66222-307",
@@ -6738,7 +6738,7 @@
           "pdffile_accepted_date": "August 7, 2024"
         }
       ],
-      "checked": "2026-12-09T02:47:36.186741Z"
+      "checked": "2026-12-16T01:19:29.213571Z"
     },
     "67690-109": {
       "reg": "67690-109",
@@ -6883,7 +6883,7 @@
           "pdffile_accepted_date": "June 29, 1997"
         }
       ],
-      "checked": "2026-12-08T05:42:21.044281Z"
+      "checked": "2026-12-16T01:19:29.521185Z"
     },
     "67702-22": {
       "reg": "67702-22",
@@ -6961,7 +6961,7 @@
           "pdffile_accepted_date": "May 6, 2005"
         }
       ],
-      "checked": "2026-12-08T05:42:21.036465Z"
+      "checked": "2026-12-16T01:19:29.632631Z"
     },
     "68573-2": {
       "reg": "68573-2",
@@ -7516,7 +7516,7 @@
           "pdffile_accepted_date": "November 4, 2011"
         }
       ],
-      "checked": "2026-12-08T05:42:21.501953Z"
+      "checked": "2026-12-16T01:19:29.964647Z"
     },
     "70506-351": {
       "reg": "70506-351",
@@ -7609,7 +7609,7 @@
           "pdffile_accepted_date": "May 5, 2015"
         }
       ],
-      "checked": "2026-12-09T02:48:35.964565Z"
+      "checked": "2026-12-16T01:19:29.958562Z"
     },
     "70506-440": {
       "reg": "70506-440",
@@ -7700,7 +7700,7 @@
           "pdffile_accepted_date": "January 16, 2020"
         }
       ],
-      "checked": "2026-12-09T02:48:44.745788Z"
+      "checked": "2026-12-16T01:19:30.094605Z"
     },
     "70506-443": {
       "reg": "70506-443",
@@ -7745,7 +7745,7 @@
           "pdffile_accepted_date": "January 21, 2020"
         }
       ],
-      "checked": "2026-12-09T02:48:29.698212Z"
+      "checked": "2026-12-16T01:19:30.135252Z"
     },
     "70506-444": {
       "reg": "70506-444",
@@ -7795,7 +7795,7 @@
           "pdffile_accepted_date": "November 13, 2020"
         }
       ],
-      "checked": "2026-12-09T02:48:49.794329Z"
+      "checked": "2026-12-16T01:19:30.465061Z"
     },
     "70506-508": {
       "reg": "70506-508",
@@ -7906,7 +7906,7 @@
           "pdffile_accepted_date": "February 15, 2010"
         }
       ],
-      "checked": "2026-12-09T02:48:57.628082Z"
+      "checked": "2026-12-16T01:19:30.662611Z"
     },
     "71512-22": {
       "reg": "71512-22",
@@ -8258,7 +8258,7 @@
           "pdffile_accepted_date": "February 10, 2015"
         }
       ],
-      "checked": "2026-12-09T02:49:18.033551Z"
+      "checked": "2026-12-16T01:19:30.817894Z"
     },
     "72431-1": {
       "reg": "72431-1",
@@ -8328,7 +8328,7 @@
           "pdffile_accepted_date": "March 23, 2004"
         }
       ],
-      "checked": "2026-12-09T02:49:18.083863Z"
+      "checked": "2026-12-16T01:19:30.975898Z"
     },
     "72662-10": {
       "reg": "72662-10",
@@ -8427,7 +8427,7 @@
           "pdffile_accepted_date": "July 30, 2021"
         }
       ],
-      "checked": "2026-12-08T05:42:22.758673Z"
+      "checked": "2026-12-16T01:19:31.211332Z"
     },
     "72662-12": {
       "reg": "72662-12",
@@ -8517,7 +8517,7 @@
           "pdffile_accepted_date": "March 21, 2014"
         }
       ],
-      "checked": "2026-12-08T05:42:22.800822Z"
+      "checked": "2026-12-16T01:19:31.414004Z"
     },
     "72662-17": {
       "reg": "72662-17",
@@ -8623,13 +8623,13 @@
         }
       ],
       "aliases": [
+        "AMYLOSHIELD BIOLOGICAL FUNGICIDE",
         "MAGIC GARDENER BIOFUNGICIDE",
         "MAGIC GARDENER BIOLOGICAL DISEASE CONTROL",
         "MAGIC GARDENER DISEASE CONTROL",
         "AMYLOSHIELD",
         "FOLIFENCE",
-        "ZORDA BIOLOGICAL FUNGICIDE/ BACTERICIDE",
-        "AMYLOSHIELD BIOLOGICAL FUNGICIDE"
+        "ZORDA BIOLOGICAL FUNGICIDE/ BACTERICIDE"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/073049-00522-20250519.pdf",
@@ -8661,7 +8661,7 @@
           "pdffile_accepted_date": "December 17, 2021"
         }
       ],
-      "checked": "2026-12-09T02:49:54.287196Z"
+      "checked": "2026-12-16T01:19:31.795731Z"
     },
     "73049-557": {
       "reg": "73049-557",
@@ -8926,7 +8926,7 @@
           "pdffile_accepted_date": "January 21, 2016"
         }
       ],
-      "checked": "2026-12-09T02:50:07.713491Z"
+      "checked": "2026-12-16T01:19:31.810664Z"
     },
     "73049-560": {
       "reg": "73049-560",
@@ -9187,7 +9187,7 @@
           "pdffile_accepted_date": "January 26, 2018"
         }
       ],
-      "checked": "2026-12-09T02:50:23.436530Z"
+      "checked": "2026-12-16T01:19:32.440264Z"
     },
     "73771-5": {
       "reg": "73771-5",
@@ -9206,9 +9206,9 @@
       ],
       "aliases": [
         "FUNGI-PHITE CEREALS",
-        "FRESH-PHITE",
+        "FUNGI-PHITE PH ",
         "FUNGI-PHITE T&O ",
-        "FUNGI-PHITE PH "
+        "FRESH-PHITE"
       ],
       "transfers": [
         {
@@ -9326,7 +9326,7 @@
           "pdffile_accepted_date": "October 21, 2005"
         }
       ],
-      "checked": "2026-12-14T22:51:42.523876Z"
+      "checked": "2026-12-16T01:19:32.338804Z"
     },
     "73806-1": {
       "reg": "73806-1",
@@ -9447,8 +9447,8 @@
         }
       ],
       "aliases": [
-        "DUAL PHOS",
-        "BIOPHOS FUNGICIDE"
+        "BIOPHOS FUNGICIDE",
+        "DUAL PHOS"
       ],
       "transfers": [
         {
@@ -9501,7 +9501,7 @@
           "pdffile_accepted_date": "September 16, 2002"
         }
       ],
-      "checked": "2026-12-09T02:50:28.015113Z"
+      "checked": "2026-12-16T01:19:32.456179Z"
     },
     "73806-3": {
       "reg": "73806-3",
@@ -9525,15 +9525,15 @@
         }
       ],
       "aliases": [
+        "RENEW SYSTEMIC FUNGICIDE BACTERICIDE",
+        "BULLET SYSTEMIC FUNGICIDE BACTERICIDE",
         "RENEW PLUS SYSTEMIC FUNGICIDE BACTERICIDE",
         "PHLOEM PLUS SYSTEMIC FUNGICIDE BACTERICIDE",
         "SILVER BULLET SYSTEMIC FUNGICIDE BACTERICIDE",
         "XYLEM PK SYSTEMIC FUNGICIDE BACTERICIDE",
         "HLB Bullet Systemic Fungicide Bactericide",
         "Bullet HLB Systemic Fungicide Bactericide",
-        "Renew HLB Systemic Fungicide Bactericide",
-        "RENEW SYSTEMIC FUNGICIDE BACTERICIDE",
-        "BULLET SYSTEMIC FUNGICIDE BACTERICIDE"
+        "Renew HLB Systemic Fungicide Bactericide"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/073806-00003-20230330.pdf",
@@ -9560,7 +9560,7 @@
           "pdffile_accepted_date": "March 2, 2018"
         }
       ],
-      "checked": "2026-12-09T02:50:43.579706Z"
+      "checked": "2026-12-16T01:19:32.618726Z"
     },
     "73806-5": {
       "reg": "73806-5",
@@ -9623,7 +9623,7 @@
           "pdffile_accepted_date": "January 12, 2015"
         }
       ],
-      "checked": "2026-12-08T05:42:24.116733Z"
+      "checked": "2026-12-16T01:19:33.139355Z"
     },
     "75747-5": {
       "reg": "75747-5",
@@ -9653,7 +9653,7 @@
           "pdffile_accepted_date": "January 16, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:24.246407Z"
+      "checked": "2026-12-16T01:19:33.097467Z"
     },
     "7969-186": {
       "reg": "7969-186",
@@ -9836,7 +9836,7 @@
           "pdffile_accepted_date": "September 30, 2002"
         }
       ],
-      "checked": "2026-12-08T05:42:24.346463Z"
+      "checked": "2026-12-16T01:19:32.955188Z"
     },
     "7969-197": {
       "reg": "7969-197",
@@ -10216,7 +10216,7 @@
           "pdffile_accepted_date": "May 2, 2012"
         }
       ],
-      "checked": "2026-12-09T02:51:20.852294Z"
+      "checked": "2026-12-16T01:19:33.382610Z"
     },
     "7969-311": {
       "reg": "7969-311",
@@ -10370,7 +10370,7 @@
           "pdffile_accepted_date": "June 26, 2019"
         }
       ],
-      "checked": "2026-12-08T05:42:24.697564Z"
+      "checked": "2026-12-16T01:19:33.581885Z"
     },
     "7969-408": {
       "reg": "7969-408",
@@ -10500,7 +10500,7 @@
           "pdffile_accepted_date": "June 26, 2019"
         }
       ],
-      "checked": "2026-12-08T05:42:24.996840Z"
+      "checked": "2026-12-16T01:19:33.862275Z"
     },
     "7969-486": {
       "reg": "7969-486",
@@ -10536,7 +10536,7 @@
           "pdffile_accepted_date": "October 3, 2023"
         }
       ],
-      "checked": "2026-12-14T22:51:42.464057Z"
+      "checked": "2026-12-16T01:19:33.930227Z"
     },
     "7969-508": {
       "reg": "7969-508",
@@ -11297,7 +11297,7 @@
           "pdffile_accepted_date": "November 19, 2025"
         }
       ],
-      "checked": "2026-12-09T02:52:08.656536Z"
+      "checked": "2026-12-16T01:19:34.389597Z"
     },
     "83529-124": {
       "reg": "83529-124",
@@ -11368,7 +11368,7 @@
           "pdffile_accepted_date": "January 20, 2022"
         }
       ],
-      "checked": "2026-12-09T02:52:21.208275Z"
+      "checked": "2026-12-16T01:19:34.343673Z"
     },
     "83529-284": {
       "reg": "83529-284",
@@ -12131,7 +12131,7 @@
           "pdffile_accepted_date": "August 5, 2004"
         }
       ],
-      "checked": "2026-12-09T02:52:59.171904Z"
+      "checked": "2026-12-16T01:19:34.993410Z"
     },
     "87373-6": {
       "reg": "87373-6",
@@ -12149,8 +12149,8 @@
         }
       ],
       "aliases": [
-        "TALARIS 70 WSP FUNGICIDE",
         "T-METHYL 70 W WSB ",
+        "TALARIS 70 WSP FUNGICIDE",
         "TALARIS 70 WSB FUNGICIDE"
       ],
       "transfers": [
@@ -12224,7 +12224,7 @@
           "pdffile_accepted_date": "September 6, 2001"
         }
       ],
-      "checked": "2026-12-09T02:53:02.897130Z"
+      "checked": "2026-12-16T01:19:34.932641Z"
     },
     "87749-1": {
       "reg": "87749-1",
@@ -12268,7 +12268,7 @@
           "pdffile_accepted_date": "September 18, 2012"
         }
       ],
-      "checked": "2026-12-09T02:53:10.158419Z"
+      "checked": "2026-12-16T01:19:35.050055Z"
     },
     "88760-10": {
       "reg": "88760-10",
@@ -12287,9 +12287,9 @@
       ],
       "aliases": [
         "PROOF COLD-PRESSED NEEM OIL CONCENTRATE",
-        "RANGO",
+        "SOCORO",
         "PROOF NEEM OIL BIOPESTICIDE",
-        "SOCORO"
+        "RANGO"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/088760-00010-20230302.pdf",
@@ -12331,7 +12331,7 @@
           "pdffile_accepted_date": "October 16, 2018"
         }
       ],
-      "checked": "2026-12-09T02:52:57.785203Z"
+      "checked": "2026-12-16T01:19:35.178406Z"
     },
     "88760-11": {
       "reg": "88760-11",
@@ -12433,7 +12433,7 @@
           "pdffile_accepted_date": "January 29, 2019"
         }
       ],
-      "checked": "2026-12-09T02:52:59.907695Z"
+      "checked": "2026-12-16T01:19:35.685170Z"
     },
     "89118-14": {
       "reg": "89118-14",
@@ -12518,7 +12518,7 @@
           "pdffile_accepted_date": "December 21, 2023"
         }
       ],
-      "checked": "2026-12-09T02:53:23.017533Z"
+      "checked": "2026-12-16T01:19:35.604651Z"
     },
     "89118-18": {
       "reg": "89118-18",
@@ -12549,7 +12549,7 @@
           "pdffile_accepted_date": "September 23, 2025"
         }
       ],
-      "checked": "2026-12-09T02:53:29.799297Z"
+      "checked": "2026-12-16T01:19:35.844943Z"
     },
     "89152-4": {
       "reg": "89152-4",
@@ -12567,10 +12567,10 @@
         }
       ],
       "aliases": [
+        "NEEMWORKS EC",
         "ECOMAXIMA EC",
         "NEEM WORKS EC",
-        "ECOHALT EC",
-        "NEEMWORKS EC"
+        "ECOHALT EC"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/089152-00004-20241223.pdf",
@@ -12627,7 +12627,7 @@
           "pdffile_accepted_date": "July 14, 2017"
         }
       ],
-      "checked": "2026-12-14T22:51:43.136579Z"
+      "checked": "2026-12-16T01:19:36.081650Z"
     },
     "89167-39": {
       "reg": "89167-39",
@@ -12665,7 +12665,7 @@
           "pdffile_accepted_date": "April 2, 2014"
         }
       ],
-      "checked": "2026-12-08T05:42:27.750118Z"
+      "checked": "2026-12-16T01:19:36.294187Z"
     },
     "89167-83": {
       "reg": "89167-83",
@@ -12684,9 +12684,14 @@
       ],
       "aliases": [],
       "transfers": [],
-      "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/089167-00083-20261130.pdf",
-      "latestAccepted": "November 30, 2026",
+      "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/089167-00083-20261211.pdf",
+      "latestAccepted": "December 11, 2026",
       "documentHistory": [
+        {
+          "epa_reg_num": "89167-83",
+          "pdffile": "089167-00083-20261211.pdf",
+          "pdffile_accepted_date": "December 11, 2026"
+        },
         {
           "epa_reg_num": "89167-83",
           "pdffile": "089167-00083-20261130.pdf",
@@ -12708,7 +12713,7 @@
           "pdffile_accepted_date": "August 24, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:27.781467Z"
+      "checked": "2026-12-16T01:19:36.167063Z"
     },
     "89168-114": {
       "reg": "89168-114",
@@ -12741,7 +12746,7 @@
           "pdffile_accepted_date": "September 24, 2021"
         }
       ],
-      "checked": "2026-12-08T05:42:27.955105Z"
+      "checked": "2026-12-16T01:19:36.325706Z"
     },
     "89168-41": {
       "reg": "89168-41",
@@ -12807,7 +12812,7 @@
           "pdffile_accepted_date": "February 5, 2015"
         }
       ],
-      "checked": "2026-12-14T22:51:43.142367Z"
+      "checked": "2026-12-16T01:19:36.795990Z"
     },
     "89615-3": {
       "reg": "89615-3",
@@ -12884,7 +12889,7 @@
           "pdffile_accepted_date": "January 30, 2015"
         }
       ],
-      "checked": "2026-12-14T22:51:43.086633Z"
+      "checked": "2026-12-16T01:19:36.857090Z"
     },
     "91234-210": {
       "reg": "91234-210",
@@ -12920,7 +12925,7 @@
           "pdffile_accepted_date": "December 15, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:28.387814Z"
+      "checked": "2026-12-16T01:19:36.849873Z"
     },
     "91234-248": {
       "reg": "91234-248",
@@ -12950,7 +12955,7 @@
           "pdffile_accepted_date": "February 4, 2022"
         }
       ],
-      "checked": "2026-12-08T05:42:28.550613Z"
+      "checked": "2026-12-16T01:19:37.226317Z"
     },
     "91234-268": {
       "reg": "91234-268",
@@ -12980,7 +12985,7 @@
           "pdffile_accepted_date": "August 11, 2025"
         }
       ],
-      "checked": "2026-12-08T05:42:28.490007Z"
+      "checked": "2026-12-16T01:19:37.369076Z"
     },
     "91234-345": {
       "reg": "91234-345",
@@ -13039,7 +13044,7 @@
           "pdffile_accepted_date": "November 13, 2025"
         }
       ],
-      "checked": "2026-12-08T05:42:28.696557Z"
+      "checked": "2026-12-16T01:19:37.470053Z"
     },
     "91234-74": {
       "reg": "91234-74",
@@ -13084,7 +13089,7 @@
           "pdffile_accepted_date": "June 9, 2018"
         }
       ],
-      "checked": "2026-12-08T05:42:28.794659Z"
+      "checked": "2026-12-16T01:19:37.730354Z"
     },
     "91473-1": {
       "reg": "91473-1",
@@ -13216,7 +13221,7 @@
           "pdffile_accepted_date": "April 8, 2016"
         }
       ],
-      "checked": "2026-12-08T05:42:28.805663Z"
+      "checked": "2026-12-16T01:19:37.845604Z"
     },
     "92032-1": {
       "reg": "92032-1",
@@ -13240,7 +13245,6 @@
         }
       ],
       "aliases": [
-        "CHITOPRO-F",
         "AVANT",
         "DOMO",
         "CHITPRO",
@@ -13263,7 +13267,8 @@
         "OMNICOAT",
         "OMNIKOTE",
         "TRIKOAT",
-        "TRIKOTE"
+        "TRIKOTE",
+        "CHITOPRO-F"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/092032-00001-20240610.pdf",
@@ -13300,7 +13305,7 @@
           "pdffile_accepted_date": "December 2, 2016"
         }
       ],
-      "checked": "2026-12-14T22:51:43.335400Z"
+      "checked": "2026-12-16T01:19:38.206683Z"
     },
     "92144-2": {
       "reg": "92144-2",
@@ -13346,7 +13351,7 @@
           "pdffile_accepted_date": "June 18, 2020"
         }
       ],
-      "checked": "2026-12-09T02:54:57.442644Z"
+      "checked": "2026-12-16T01:19:38.114618Z"
     },
     "92144-3": {
       "reg": "92144-3",
@@ -13382,7 +13387,7 @@
           "pdffile_accepted_date": "June 18, 2020"
         }
       ],
-      "checked": "2026-12-14T22:51:43.450481Z"
+      "checked": "2026-12-16T01:19:38.439824Z"
     },
     "92144-4": {
       "reg": "92144-4",
@@ -13415,7 +13420,7 @@
           "pdffile_accepted_date": "June 18, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:29.160101Z"
+      "checked": "2026-12-16T01:19:38.576586Z"
     },
     "92647-2": {
       "reg": "92647-2",
@@ -13486,7 +13491,7 @@
           "pdffile_accepted_date": "July 30, 2021"
         }
       ],
-      "checked": "2026-12-08T05:42:29.467197Z"
+      "checked": "2026-12-16T01:19:39.087342Z"
     },
     "93505-1": {
       "reg": "93505-1",
@@ -13549,7 +13554,7 @@
           "pdffile_accepted_date": "October 18, 2018"
         }
       ],
-      "checked": "2026-12-09T02:55:16.993758Z"
+      "checked": "2026-12-16T01:19:38.981596Z"
     },
     "93809-9": {
       "reg": "93809-9",
@@ -13614,7 +13619,7 @@
           "pdffile_accepted_date": "March 5, 2019"
         }
       ],
-      "checked": "2026-12-09T02:55:28.919015Z"
+      "checked": "2026-12-16T01:19:39.394632Z"
     },
     "93930-78": {
       "reg": "93930-78",
@@ -13644,7 +13649,7 @@
           "pdffile_accepted_date": "October 26, 2021"
         }
       ],
-      "checked": "2026-12-09T02:55:35.347519Z"
+      "checked": "2026-12-16T01:19:39.127715Z"
     },
     "94614-9": {
       "reg": "94614-9",
@@ -13683,7 +13688,7 @@
           "pdffile_accepted_date": "August 27, 2019"
         }
       ],
-      "checked": "2026-12-08T05:42:29.742271Z"
+      "checked": "2026-12-16T01:19:39.547601Z"
     },
     "94730-6": {
       "reg": "94730-6",
@@ -13701,9 +13706,9 @@
         }
       ],
       "aliases": [
-        "GCS AZOXY 2SC",
         "FARMERS FIRST AZOXYSTROBIN 2SC",
-        "WILLOWOOD AZOXY 2SC"
+        "WILLOWOOD AZOXY 2SC",
+        "GCS AZOXY 2SC"
       ],
       "transfers": [],
       "latestDocument": "https://www3.epa.gov/pesticides/chem_search/ppls/094730-00006-20230830.pdf",
@@ -13720,7 +13725,7 @@
           "pdffile_accepted_date": "August 6, 2020"
         }
       ],
-      "checked": "2026-12-14T22:51:43.543608Z"
+      "checked": "2026-12-16T01:19:39.831465Z"
     },
     "95653-1": {
       "reg": "95653-1",
@@ -13748,7 +13753,7 @@
           "pdffile_accepted_date": "June 10, 2020"
         }
       ],
-      "checked": "2026-12-08T05:42:30.160019Z"
+      "checked": "2026-12-16T01:19:40.277457Z"
     },
     "95783-2": {
       "reg": "95783-2",
@@ -13854,8 +13859,9 @@
   "scope": "Tracked EPA records, reviewed primary PDFs and two Extension feeds. No automatic approval of changed use directions.",
   "summary": {
     "epaChecks": {
-      "unavailable": 160,
-      "matched": 36
+      "unavailable": 107,
+      "matched": 87,
+      "changed": 2
     },
     "checks": {
       "matched": 121,
