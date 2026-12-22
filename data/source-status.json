@@ -1,1721 +1,1721 @@
 {
   "schema": 1,
   "reviewedHash": "400edb4e6323989c0c80b081544d08781316fb5392e12a108583d1c64997ef63",
-  "startedAt": "2026-12-21T23:37:57.678843Z",
-  "generatedAt": "2026-12-21T23:39:09.382492Z",
+  "startedAt": "2026-12-22T12:47:08.132035Z",
+  "generatedAt": "2026-12-22T12:48:20.750643Z",
   "requestTimeoutSeconds": 20,
   "epaChecks": {
     "100-1093": {
       "status": "matched",
-      "date": "2026-12-21T23:37:58.137434Z",
+      "date": "2026-12-22T12:47:08.779409Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1098": {
       "status": "matched",
-      "date": "2026-12-21T23:37:58.179197Z",
+      "date": "2026-12-22T12:47:08.729335Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1262": {
       "status": "matched",
-      "date": "2026-12-21T23:37:58.138512Z",
+      "date": "2026-12-22T12:47:08.687883Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1312": {
       "status": "matched",
-      "date": "2026-12-21T23:37:58.153483Z",
+      "date": "2026-12-22T12:47:08.580120Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1471": {
       "status": "matched",
-      "date": "2026-12-21T23:37:58.579409Z",
+      "date": "2026-12-22T12:47:09.096718Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1475": {
       "status": "matched",
-      "date": "2026-12-21T23:37:58.527047Z",
+      "date": "2026-12-22T12:47:09.088032Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1476": {
       "status": "matched",
-      "date": "2026-12-21T23:37:58.580493Z",
+      "date": "2026-12-22T12:47:09.461528Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1480": {
       "status": "matched",
-      "date": "2026-12-21T23:37:58.666582Z",
+      "date": "2026-12-22T12:47:09.178761Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1601": {
       "status": "matched",
-      "date": "2026-12-21T23:37:59.030063Z",
+      "date": "2026-12-22T12:47:09.578661Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1602": {
       "status": "matched",
-      "date": "2026-12-21T23:37:59.059530Z",
+      "date": "2026-12-22T12:47:09.537194Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1605": {
       "status": "matched",
-      "date": "2026-12-21T23:37:58.951468Z",
+      "date": "2026-12-22T12:47:09.538314Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1613": {
       "status": "matched",
-      "date": "2026-12-21T23:37:59.005618Z",
+      "date": "2026-12-22T12:47:09.804080Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1716": {
       "status": "matched",
-      "date": "2026-12-21T23:37:59.282845Z",
+      "date": "2026-12-22T12:47:09.880785Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-1770": {
       "status": "matched",
-      "date": "2026-12-21T23:37:59.510961Z",
+      "date": "2026-12-22T12:47:10.058016Z",
       "result": "Federal record matches reviewed baseline"
     },
     "100-617": {
       "status": "matched",
-      "date": "2026-12-21T23:37:59.417935Z",
+      "date": "2026-12-22T12:47:10.005366Z",
       "result": "Federal record matches reviewed baseline"
     },
     "101458-5": {
       "status": "matched",
-      "date": "2026-12-21T23:37:59.762576Z",
+      "date": "2026-12-22T12:47:10.429699Z",
       "result": "Federal record matches reviewed baseline"
     },
     "10163-324": {
       "status": "matched",
-      "date": "2026-12-21T23:37:59.643751Z",
+      "date": "2026-12-22T12:47:10.235144Z",
       "result": "Federal record matches reviewed baseline"
     },
     "10163-332": {
       "status": "matched",
-      "date": "2026-12-21T23:37:59.744261Z",
+      "date": "2026-12-22T12:47:10.379099Z",
       "result": "Federal record matches reviewed baseline"
     },
     "10163-397": {
       "status": "matched",
-      "date": "2026-12-21T23:37:59.897898Z",
+      "date": "2026-12-22T12:47:10.406876Z",
       "result": "Federal record matches reviewed baseline"
     },
     "10163-405": {
       "status": "matched",
-      "date": "2026-12-21T23:38:00.013585Z",
+      "date": "2026-12-22T12:47:10.602993Z",
       "result": "Federal record matches reviewed baseline"
     },
     "101986-4": {
       "status": "matched",
-      "date": "2026-12-21T23:38:00.179798Z",
+      "date": "2026-12-22T12:47:10.701979Z",
       "result": "Federal record matches reviewed baseline"
     },
     "103591-138": {
       "status": "matched",
-      "date": "2026-12-21T23:38:00.380242Z",
+      "date": "2026-12-22T12:47:10.866686Z",
       "result": "Federal record matches reviewed baseline"
     },
     "103591-5": {
       "status": "matched",
-      "date": "2026-12-21T23:38:00.543765Z",
+      "date": "2026-12-22T12:47:10.973220Z",
       "result": "Federal record matches reviewed baseline"
     },
     "104810-3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:00.497313Z",
+      "date": "2026-12-22T12:47:10.973757Z",
       "result": "Federal record matches reviewed baseline"
     },
     "105211-92": {
       "status": "matched",
-      "date": "2026-12-21T23:38:00.643135Z",
+      "date": "2026-12-22T12:47:11.123345Z",
       "result": "Federal record matches reviewed baseline"
     },
     "1381-244": {
       "status": "matched",
-      "date": "2026-12-21T23:38:00.765643Z",
+      "date": "2026-12-22T12:47:11.273255Z",
       "result": "Federal record matches reviewed baseline"
     },
     "1381-267": {
       "status": "matched",
-      "date": "2026-12-21T23:38:01.045242Z",
+      "date": "2026-12-22T12:47:11.413673Z",
       "result": "Federal record matches reviewed baseline"
     },
     "19713-715": {
       "status": "matched",
-      "date": "2026-12-21T23:38:01.305523Z",
+      "date": "2026-12-22T12:47:11.561860Z",
       "result": "Federal record matches reviewed baseline"
     },
     "228-720": {
       "status": "matched",
-      "date": "2026-12-21T23:38:01.059385Z",
+      "date": "2026-12-22T12:47:11.528994Z",
       "result": "Federal record matches reviewed baseline"
     },
     "228-721": {
       "status": "matched",
-      "date": "2026-12-21T23:38:01.464709Z",
+      "date": "2026-12-22T12:47:11.827955Z",
       "result": "Federal record matches reviewed baseline"
     },
     "264-1078": {
       "status": "matched",
-      "date": "2026-12-21T23:38:01.512236Z",
+      "date": "2026-12-22T12:47:11.932747Z",
       "result": "Federal record matches reviewed baseline"
     },
     "264-1084": {
-      "status": "unavailable",
-      "date": "2026-12-21T23:38:01.334194Z",
-      "result": "Not verified: Remote end closed connection without response"
+      "status": "matched",
+      "date": "2026-12-22T12:47:11.889789Z",
+      "result": "Federal record matches reviewed baseline"
     },
     "264-1151": {
       "status": "matched",
-      "date": "2026-12-21T23:38:01.723295Z",
+      "date": "2026-12-22T12:47:11.996979Z",
       "result": "Federal record matches reviewed baseline"
     },
     "264-1152": {
       "status": "matched",
-      "date": "2026-12-21T23:38:01.932018Z",
+      "date": "2026-12-22T12:47:12.285032Z",
       "result": "Federal record matches reviewed baseline"
     },
     "264-1153": {
       "status": "matched",
-      "date": "2026-12-21T23:38:01.891057Z",
+      "date": "2026-12-22T12:47:12.297005Z",
       "result": "Federal record matches reviewed baseline"
     },
     "264-1160": {
       "status": "matched",
-      "date": "2026-12-21T23:38:01.920766Z",
+      "date": "2026-12-22T12:47:12.373088Z",
       "result": "Federal record matches reviewed baseline"
     },
     "264-825": {
       "status": "matched",
-      "date": "2026-12-21T23:38:02.060016Z",
+      "date": "2026-12-22T12:47:12.366133Z",
       "result": "Federal record matches reviewed baseline"
     },
     "2686-22": {
       "status": "matched",
-      "date": "2026-12-21T23:38:02.291917Z",
+      "date": "2026-12-22T12:47:12.684030Z",
       "result": "Federal record matches reviewed baseline"
     },
     "2749-649": {
       "status": "matched",
-      "date": "2026-12-21T23:38:02.325445Z",
+      "date": "2026-12-22T12:47:12.786572Z",
       "result": "Federal record matches reviewed baseline"
     },
     "2749-652": {
       "status": "matched",
-      "date": "2026-12-21T23:38:02.293781Z",
+      "date": "2026-12-22T12:47:12.772614Z",
       "result": "Federal record matches reviewed baseline"
     },
     "2749-655": {
       "status": "matched",
-      "date": "2026-12-21T23:38:02.586862Z",
+      "date": "2026-12-22T12:47:12.841906Z",
       "result": "Federal record matches reviewed baseline"
     },
     "279-3592": {
       "status": "matched",
-      "date": "2026-12-21T23:38:02.787477Z",
+      "date": "2026-12-22T12:47:13.200315Z",
       "result": "Federal record matches reviewed baseline"
     },
     "2935-560": {
       "status": "matched",
-      "date": "2026-12-21T23:38:02.818039Z",
+      "date": "2026-12-22T12:47:13.372559Z",
       "result": "Federal record matches reviewed baseline"
     },
     "33270-32": {
       "status": "matched",
-      "date": "2026-12-21T23:38:02.735540Z",
+      "date": "2026-12-22T12:47:13.219821Z",
       "result": "Federal record matches reviewed baseline"
     },
     "34704-1068": {
       "status": "matched",
-      "date": "2026-12-21T23:38:03.061042Z",
+      "date": "2026-12-22T12:47:13.355591Z",
       "result": "Federal record matches reviewed baseline"
     },
     "34704-1141": {
       "status": "matched",
-      "date": "2026-12-21T23:38:03.076218Z",
+      "date": "2026-12-22T12:47:13.542425Z",
       "result": "Federal record matches reviewed baseline"
     },
     "34704-1163": {
       "status": "matched",
-      "date": "2026-12-21T23:38:03.287388Z",
+      "date": "2026-12-22T12:47:13.774110Z",
       "result": "Federal record matches reviewed baseline"
     },
     "34704-924": {
       "status": "matched",
-      "date": "2026-12-21T23:38:03.243951Z",
+      "date": "2026-12-22T12:47:13.740217Z",
       "result": "Federal record matches reviewed baseline"
     },
     "352-834": {
       "status": "matched",
-      "date": "2026-12-21T23:38:03.543312Z",
+      "date": "2026-12-22T12:47:13.765094Z",
       "result": "Federal record matches reviewed baseline"
     },
     "352-836": {
       "status": "matched",
-      "date": "2026-12-21T23:38:03.454084Z",
+      "date": "2026-12-22T12:47:13.946996Z",
       "result": "Federal record matches reviewed baseline"
     },
     "352-840": {
       "status": "matched",
-      "date": "2026-12-21T23:38:03.697179Z",
+      "date": "2026-12-22T12:47:14.108422Z",
       "result": "Federal record matches reviewed baseline"
     },
     "352-942": {
       "status": "matched",
-      "date": "2026-12-21T23:38:03.670713Z",
+      "date": "2026-12-22T12:47:14.096539Z",
       "result": "Federal record matches reviewed baseline"
     },
     "42750-261": {
       "status": "matched",
-      "date": "2026-12-21T23:38:03.919694Z",
+      "date": "2026-12-22T12:47:14.337993Z",
       "result": "Federal record matches reviewed baseline"
     },
     "42750-289": {
       "status": "matched",
-      "date": "2026-12-21T23:38:03.962661Z",
+      "date": "2026-12-22T12:47:14.279777Z",
       "result": "Federal record matches reviewed baseline"
     },
     "44956-6": {
       "status": "matched",
-      "date": "2026-12-21T23:38:04.140391Z",
+      "date": "2026-12-22T12:47:14.535669Z",
       "result": "Federal record matches reviewed baseline"
     },
     "45002-24": {
       "status": "matched",
-      "date": "2026-12-21T23:38:04.032527Z",
+      "date": "2026-12-22T12:47:14.495230Z",
       "result": "Federal record matches reviewed baseline"
     },
     "45002-56": {
       "status": "matched",
-      "date": "2026-12-21T23:38:04.262518Z",
+      "date": "2026-12-22T12:47:14.676385Z",
       "result": "Federal record matches reviewed baseline"
     },
     "51517-11": {
       "status": "matched",
-      "date": "2026-12-21T23:38:04.255920Z",
+      "date": "2026-12-22T12:47:14.652119Z",
       "result": "Federal record matches reviewed baseline"
     },
     "52287-25": {
       "status": "matched",
-      "date": "2026-12-21T23:38:04.455609Z",
+      "date": "2026-12-22T12:47:14.953653Z",
       "result": "Federal record matches reviewed baseline"
     },
     "58866-12": {
       "status": "matched",
-      "date": "2026-12-21T23:38:04.487502Z",
+      "date": "2026-12-22T12:47:14.878914Z",
       "result": "Federal record matches reviewed baseline"
     },
     "59639-147": {
       "status": "matched",
-      "date": "2026-12-21T23:38:04.626444Z",
+      "date": "2026-12-22T12:47:15.023678Z",
       "result": "Federal record matches reviewed baseline"
     },
     "59639-198": {
       "status": "matched",
-      "date": "2026-12-21T23:38:04.600476Z",
+      "date": "2026-12-22T12:47:14.996082Z",
       "result": "Federal record matches reviewed baseline"
     },
     "59639-227": {
       "status": "matched",
-      "date": "2026-12-21T23:38:04.786460Z",
+      "date": "2026-12-22T12:47:15.301318Z",
       "result": "Federal record matches reviewed baseline"
     },
     "60063-12": {
       "status": "matched",
-      "date": "2026-12-21T23:38:05.056190Z",
+      "date": "2026-12-22T12:47:15.295663Z",
       "result": "Federal record matches reviewed baseline"
     },
     "60063-59": {
       "status": "matched",
-      "date": "2026-12-21T23:38:05.167533Z",
+      "date": "2026-12-22T12:47:15.560369Z",
       "result": "Federal record matches reviewed baseline"
     },
     "60063-80": {
       "status": "matched",
-      "date": "2026-12-21T23:38:05.009656Z",
+      "date": "2026-12-22T12:47:15.450569Z",
       "result": "Federal record matches reviewed baseline"
     },
     "60063-81": {
       "status": "matched",
-      "date": "2026-12-21T23:38:05.130712Z",
+      "date": "2026-12-22T12:47:15.640404Z",
       "result": "Federal record matches reviewed baseline"
     },
     "60063-83": {
       "status": "matched",
-      "date": "2026-12-21T23:38:05.304086Z",
+      "date": "2026-12-22T12:47:15.658030Z",
       "result": "Federal record matches reviewed baseline"
     },
     "60063-86": {
       "status": "matched",
-      "date": "2026-12-21T23:38:05.389905Z",
+      "date": "2026-12-22T12:47:15.845265Z",
       "result": "Federal record matches reviewed baseline"
     },
     "60063-93": {
       "status": "matched",
-      "date": "2026-12-21T23:38:05.601761Z",
+      "date": "2026-12-22T12:47:15.940632Z",
       "result": "Federal record matches reviewed baseline"
     },
     "61842-16": {
       "status": "matched",
-      "date": "2026-12-21T23:38:05.599934Z",
+      "date": "2026-12-22T12:47:16.119153Z",
       "result": "Federal record matches reviewed baseline"
     },
     "61842-18": {
       "status": "matched",
-      "date": "2026-12-21T23:38:05.803842Z",
+      "date": "2026-12-22T12:47:16.044441Z",
       "result": "Federal record matches reviewed baseline"
     },
     "62719-754": {
       "status": "matched",
-      "date": "2026-12-21T23:38:05.896322Z",
+      "date": "2026-12-22T12:47:16.218894Z",
       "result": "Federal record matches reviewed baseline"
     },
     "62719-788": {
       "status": "matched",
-      "date": "2026-12-21T23:38:06.079659Z",
+      "date": "2026-12-22T12:47:16.255187Z",
       "result": "Federal record matches reviewed baseline"
     },
     "64137-13": {
       "status": "matched",
-      "date": "2026-12-21T23:38:06.385917Z",
+      "date": "2026-12-22T12:47:16.459595Z",
       "result": "Federal record matches reviewed baseline"
     },
     "66222-145": {
       "status": "matched",
-      "date": "2026-12-21T23:38:06.334086Z",
+      "date": "2026-12-22T12:47:16.504653Z",
       "result": "Federal record matches reviewed baseline"
     },
     "66222-307": {
       "status": "matched",
-      "date": "2026-12-21T23:38:06.337574Z",
+      "date": "2026-12-22T12:47:16.570405Z",
       "result": "Federal record matches reviewed baseline"
     },
     "67690-109": {
       "status": "matched",
-      "date": "2026-12-21T23:38:06.513427Z",
+      "date": "2026-12-22T12:47:16.719327Z",
       "result": "Federal record matches reviewed baseline"
     },
     "67702-2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:06.780715Z",
+      "date": "2026-12-22T12:47:16.826530Z",
       "result": "Federal record matches reviewed baseline"
     },
     "67702-22": {
       "status": "matched",
-      "date": "2026-12-21T23:38:06.732703Z",
+      "date": "2026-12-22T12:47:16.876862Z",
       "result": "Federal record matches reviewed baseline"
     },
     "68573-2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:07.097228Z",
+      "date": "2026-12-22T12:47:17.101675Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70051-107": {
       "status": "matched",
-      "date": "2026-12-21T23:38:07.008545Z",
+      "date": "2026-12-22T12:47:17.212054Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70051-2": {
       "status": "changed",
-      "date": "2026-12-21T23:38:07.176685Z",
+      "date": "2026-12-22T12:47:17.206016Z",
       "result": "Latest EPA document changed"
     },
     "70299-28": {
       "status": "matched",
-      "date": "2026-12-21T23:38:07.177174Z",
+      "date": "2026-12-22T12:47:17.235929Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-243": {
       "status": "matched",
-      "date": "2026-12-21T23:38:07.357304Z",
+      "date": "2026-12-22T12:47:17.438443Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-351": {
       "status": "matched",
-      "date": "2026-12-21T23:38:07.694716Z",
+      "date": "2026-12-22T12:47:17.941234Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-438": {
       "status": "matched",
-      "date": "2026-12-21T23:38:07.479855Z",
+      "date": "2026-12-22T12:47:17.491940Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-440": {
       "status": "matched",
-      "date": "2026-12-21T23:38:07.564984Z",
+      "date": "2026-12-22T12:47:17.587984Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-442": {
       "status": "matched",
-      "date": "2026-12-21T23:38:07.673763Z",
+      "date": "2026-12-22T12:47:17.812167Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-443": {
       "status": "matched",
-      "date": "2026-12-21T23:38:07.850884Z",
+      "date": "2026-12-22T12:47:17.822946Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-444": {
       "status": "matched",
-      "date": "2026-12-21T23:38:07.948461Z",
+      "date": "2026-12-22T12:47:17.935705Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-508": {
       "status": "matched",
-      "date": "2026-12-21T23:38:08.076675Z",
+      "date": "2026-12-22T12:47:18.249723Z",
       "result": "Federal record matches reviewed baseline"
     },
     "70506-608": {
       "status": "matched",
-      "date": "2026-12-21T23:38:08.142699Z",
+      "date": "2026-12-22T12:47:18.235159Z",
       "result": "Federal record matches reviewed baseline"
     },
     "71512-22": {
       "status": "matched",
-      "date": "2026-12-21T23:38:08.194557Z",
+      "date": "2026-12-22T12:47:18.317236Z",
       "result": "Federal record matches reviewed baseline"
     },
     "71532-35": {
       "status": "matched",
-      "date": "2026-12-21T23:38:08.493820Z",
+      "date": "2026-12-22T12:47:18.418741Z",
       "result": "Federal record matches reviewed baseline"
     },
     "71771-14": {
       "status": "matched",
-      "date": "2026-12-21T23:38:08.388491Z",
+      "date": "2026-12-22T12:47:18.556018Z",
       "result": "Federal record matches reviewed baseline"
     },
     "71840-18": {
       "status": "changed",
-      "date": "2026-12-21T23:38:08.566511Z",
+      "date": "2026-12-22T12:47:18.684916Z",
       "result": "Latest EPA document changed"
     },
     "71962-1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:08.710726Z",
+      "date": "2026-12-22T12:47:18.815831Z",
       "result": "Federal record matches reviewed baseline"
     },
     "71962-2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:08.765976Z",
+      "date": "2026-12-22T12:47:18.831180Z",
       "result": "Federal record matches reviewed baseline"
     },
     "72431-1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:08.892092Z",
+      "date": "2026-12-22T12:47:18.975874Z",
       "result": "Federal record matches reviewed baseline"
     },
     "72662-10": {
       "status": "matched",
-      "date": "2026-12-21T23:38:09.001812Z",
+      "date": "2026-12-22T12:47:19.054560Z",
       "result": "Federal record matches reviewed baseline"
     },
     "72662-11": {
       "status": "matched",
-      "date": "2026-12-21T23:38:09.323632Z",
+      "date": "2026-12-22T12:47:19.255832Z",
       "result": "Federal record matches reviewed baseline"
     },
     "72662-12": {
       "status": "matched",
-      "date": "2026-12-21T23:38:09.231010Z",
+      "date": "2026-12-22T12:47:19.217083Z",
       "result": "Federal record matches reviewed baseline"
     },
     "72662-15": {
       "status": "matched",
-      "date": "2026-12-21T23:38:09.444550Z",
+      "date": "2026-12-22T12:47:19.399944Z",
       "result": "Federal record matches reviewed baseline"
     },
     "72662-17": {
       "status": "matched",
-      "date": "2026-12-21T23:38:09.516034Z",
+      "date": "2026-12-22T12:47:19.550285Z",
       "result": "Federal record matches reviewed baseline"
     },
     "72662-19": {
       "status": "matched",
-      "date": "2026-12-21T23:38:09.930852Z",
+      "date": "2026-12-22T12:47:19.887663Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73049-522": {
       "status": "matched",
-      "date": "2026-12-21T23:38:09.866668Z",
+      "date": "2026-12-22T12:47:19.691545Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73049-557": {
       "status": "matched",
-      "date": "2026-12-21T23:38:09.808123Z",
+      "date": "2026-12-22T12:47:19.797615Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73049-558": {
       "status": "matched",
-      "date": "2026-12-21T23:38:09.914913Z",
+      "date": "2026-12-22T12:47:19.889237Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73049-559": {
       "status": "matched",
-      "date": "2026-12-21T23:38:10.429260Z",
+      "date": "2026-12-22T12:47:20.191954Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73049-560": {
       "status": "matched",
-      "date": "2026-12-21T23:38:10.378084Z",
+      "date": "2026-12-22T12:47:20.184159Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73314-20": {
       "status": "matched",
-      "date": "2026-12-21T23:38:10.387396Z",
+      "date": "2026-12-22T12:47:20.273188Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73771-11": {
       "status": "changed",
-      "date": "2026-12-21T23:38:10.790263Z",
+      "date": "2026-12-22T12:47:20.565158Z",
       "result": "Federal status changed"
     },
     "73771-5": {
       "status": "matched",
-      "date": "2026-12-21T23:38:11.305496Z",
+      "date": "2026-12-22T12:47:20.980135Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73806-1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:10.918609Z",
+      "date": "2026-12-22T12:47:20.604156Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73806-2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:10.817865Z",
+      "date": "2026-12-22T12:47:20.638166Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73806-3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:11.358681Z",
+      "date": "2026-12-22T12:47:21.129529Z",
       "result": "Federal record matches reviewed baseline"
     },
     "73806-5": {
       "status": "matched",
-      "date": "2026-12-21T23:38:11.374421Z",
+      "date": "2026-12-22T12:47:21.251235Z",
       "result": "Federal record matches reviewed baseline"
     },
     "75747-3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:11.427410Z",
+      "date": "2026-12-22T12:47:21.035727Z",
       "result": "Federal record matches reviewed baseline"
     },
     "75747-5": {
       "status": "matched",
-      "date": "2026-12-21T23:38:11.752672Z",
+      "date": "2026-12-22T12:47:21.477166Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-186": {
       "status": "matched",
-      "date": "2026-12-21T23:38:11.733751Z",
+      "date": "2026-12-22T12:47:21.449806Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-197": {
       "status": "matched",
-      "date": "2026-12-21T23:38:11.775410Z",
+      "date": "2026-12-22T12:47:21.481622Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-289": {
       "status": "matched",
-      "date": "2026-12-21T23:38:11.785064Z",
+      "date": "2026-12-22T12:47:21.668222Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-309": {
       "status": "matched",
-      "date": "2026-12-21T23:38:12.046745Z",
+      "date": "2026-12-22T12:47:21.843803Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-310": {
       "status": "matched",
-      "date": "2026-12-21T23:38:12.122709Z",
+      "date": "2026-12-22T12:47:21.843467Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-311": {
       "status": "matched",
-      "date": "2026-12-21T23:38:12.185521Z",
+      "date": "2026-12-22T12:47:21.830571Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-406": {
       "status": "matched",
-      "date": "2026-12-21T23:38:12.197994Z",
+      "date": "2026-12-22T12:47:22.035286Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-408": {
       "status": "matched",
-      "date": "2026-12-21T23:38:12.412201Z",
+      "date": "2026-12-22T12:47:22.186843Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-409": {
       "status": "matched",
-      "date": "2026-12-21T23:38:12.497190Z",
+      "date": "2026-12-22T12:47:22.188623Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-411": {
       "status": "matched",
-      "date": "2026-12-21T23:38:12.639056Z",
+      "date": "2026-12-22T12:47:22.237637Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-486": {
       "status": "matched",
-      "date": "2026-12-21T23:38:12.587660Z",
+      "date": "2026-12-22T12:47:22.356108Z",
       "result": "Federal record matches reviewed baseline"
     },
     "7969-508": {
       "status": "matched",
-      "date": "2026-12-21T23:38:12.777135Z",
+      "date": "2026-12-22T12:47:22.525149Z",
       "result": "Federal record matches reviewed baseline"
     },
     "8033-122": {
       "status": "matched",
-      "date": "2026-12-21T23:38:12.978941Z",
+      "date": "2026-12-22T12:47:22.534962Z",
       "result": "Federal record matches reviewed baseline"
     },
     "8033-124": {
       "status": "matched",
-      "date": "2026-12-21T23:38:12.944104Z",
+      "date": "2026-12-22T12:47:22.581199Z",
       "result": "Federal record matches reviewed baseline"
     },
     "8033-125": {
       "status": "matched",
-      "date": "2026-12-21T23:38:13.017450Z",
+      "date": "2026-12-22T12:47:22.675388Z",
       "result": "Federal record matches reviewed baseline"
     },
     "8033-126": {
       "status": "matched",
-      "date": "2026-12-21T23:38:13.244171Z",
+      "date": "2026-12-22T12:47:22.922113Z",
       "result": "Federal record matches reviewed baseline"
     },
     "81606-1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:13.373628Z",
+      "date": "2026-12-22T12:47:22.935510Z",
       "result": "Federal record matches reviewed baseline"
     },
     "82940-1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:13.472562Z",
+      "date": "2026-12-22T12:47:23.026261Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83070-14": {
       "status": "matched",
-      "date": "2026-12-21T23:38:13.514948Z",
+      "date": "2026-12-22T12:47:23.067141Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83100-82": {
       "status": "matched",
-      "date": "2026-12-21T23:38:13.647341Z",
+      "date": "2026-12-22T12:47:23.335321Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83529-124": {
       "status": "matched",
-      "date": "2026-12-21T23:38:13.700028Z",
+      "date": "2026-12-22T12:47:23.342754Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83529-161": {
       "status": "matched",
-      "date": "2026-12-21T23:38:13.937951Z",
+      "date": "2026-12-22T12:47:23.341555Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83529-284": {
       "status": "matched",
-      "date": "2026-12-21T23:38:13.835569Z",
+      "date": "2026-12-22T12:47:23.405256Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83529-368": {
       "status": "matched",
-      "date": "2026-12-21T23:38:13.999179Z",
+      "date": "2026-12-22T12:47:23.668066Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83529-64": {
       "status": "matched",
-      "date": "2026-12-21T23:38:14.489273Z",
+      "date": "2026-12-22T12:47:23.914493Z",
       "result": "Federal record matches reviewed baseline"
     },
     "83772-12": {
       "status": "matched",
-      "date": "2026-12-21T23:38:14.365890Z",
+      "date": "2026-12-22T12:47:23.805263Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84059-22": {
       "status": "matched",
-      "date": "2026-12-21T23:38:14.476780Z",
+      "date": "2026-12-22T12:47:23.838744Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84059-28": {
       "status": "matched",
-      "date": "2026-12-21T23:38:14.543433Z",
+      "date": "2026-12-22T12:47:24.128361Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84059-3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:14.776172Z",
+      "date": "2026-12-22T12:47:24.273566Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84059-34": {
       "status": "matched",
-      "date": "2026-12-21T23:38:15.142874Z",
+      "date": "2026-12-22T12:47:24.768205Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84059-6": {
       "status": "matched",
-      "date": "2026-12-21T23:38:14.857447Z",
+      "date": "2026-12-22T12:47:24.416836Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84229-3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:14.850319Z",
+      "date": "2026-12-22T12:47:24.510791Z",
       "result": "Federal record matches reviewed baseline"
     },
     "84229-47": {
       "status": "matched",
-      "date": "2026-12-21T23:38:15.327090Z",
+      "date": "2026-12-22T12:47:24.881524Z",
       "result": "Federal record matches reviewed baseline"
     },
     "85678-69": {
       "status": "matched",
-      "date": "2026-12-21T23:38:15.436031Z",
+      "date": "2026-12-22T12:47:24.940969Z",
       "result": "Federal record matches reviewed baseline"
     },
     "86431-37": {
       "status": "matched",
-      "date": "2026-12-21T23:38:15.204142Z",
+      "date": "2026-12-22T12:47:24.922658Z",
       "result": "Federal record matches reviewed baseline"
     },
     "87373-10": {
       "status": "matched",
-      "date": "2026-12-21T23:38:15.555820Z",
+      "date": "2026-12-22T12:47:25.172979Z",
       "result": "Federal record matches reviewed baseline"
     },
     "87373-6": {
       "status": "matched",
-      "date": "2026-12-21T23:38:15.571944Z",
+      "date": "2026-12-22T12:47:25.226948Z",
       "result": "Federal record matches reviewed baseline"
     },
     "87749-1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:15.738997Z",
+      "date": "2026-12-22T12:47:25.579697Z",
       "result": "Federal record matches reviewed baseline"
     },
     "88760-10": {
       "status": "matched",
-      "date": "2026-12-21T23:38:15.998125Z",
+      "date": "2026-12-22T12:47:25.455749Z",
       "result": "Federal record matches reviewed baseline"
     },
     "88760-11": {
       "status": "matched",
-      "date": "2026-12-21T23:38:15.992702Z",
+      "date": "2026-12-22T12:47:25.655298Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89083-1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:16.230329Z",
+      "date": "2026-12-22T12:47:25.781850Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89118-11": {
       "status": "matched",
-      "date": "2026-12-21T23:38:16.294508Z",
+      "date": "2026-12-22T12:47:25.853947Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89118-14": {
       "status": "matched",
-      "date": "2026-12-21T23:38:16.560974Z",
+      "date": "2026-12-22T12:47:26.065138Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89118-17": {
       "status": "matched",
-      "date": "2026-12-21T23:38:16.368719Z",
+      "date": "2026-12-22T12:47:26.039654Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89118-18": {
       "status": "matched",
-      "date": "2026-12-21T23:38:16.735707Z",
+      "date": "2026-12-22T12:47:26.211759Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89152-4": {
       "status": "matched",
-      "date": "2026-12-21T23:38:16.769737Z",
+      "date": "2026-12-22T12:47:26.350478Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89167-39": {
       "status": "matched",
-      "date": "2026-12-21T23:38:16.898246Z",
+      "date": "2026-12-22T12:47:26.509419Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89167-83": {
       "status": "changed",
-      "date": "2026-12-21T23:38:16.889227Z",
+      "date": "2026-12-22T12:47:26.433442Z",
       "result": "Latest EPA document changed"
     },
     "89168-114": {
       "status": "matched",
-      "date": "2026-12-21T23:38:17.124800Z",
+      "date": "2026-12-22T12:47:26.643587Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89168-41": {
       "status": "matched",
-      "date": "2026-12-21T23:38:17.217571Z",
+      "date": "2026-12-22T12:47:26.814159Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89615-2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:17.365287Z",
+      "date": "2026-12-22T12:47:26.853495Z",
       "result": "Federal record matches reviewed baseline"
     },
     "89615-3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:17.311522Z",
+      "date": "2026-12-22T12:47:26.923826Z",
       "result": "Federal record matches reviewed baseline"
     },
     "91234-158": {
       "status": "matched",
-      "date": "2026-12-21T23:38:17.522086Z",
+      "date": "2026-12-22T12:47:27.026811Z",
       "result": "Federal record matches reviewed baseline"
     },
     "91234-210": {
       "status": "matched",
-      "date": "2026-12-21T23:38:17.705224Z",
+      "date": "2026-12-22T12:47:27.118014Z",
       "result": "Federal record matches reviewed baseline"
     },
     "91234-248": {
       "status": "matched",
-      "date": "2026-12-21T23:38:17.858949Z",
+      "date": "2026-12-22T12:47:27.315865Z",
       "result": "Federal record matches reviewed baseline"
     },
     "91234-268": {
       "status": "matched",
-      "date": "2026-12-21T23:38:17.774567Z",
+      "date": "2026-12-22T12:47:27.269473Z",
       "result": "Federal record matches reviewed baseline"
     },
     "91234-345": {
       "status": "matched",
-      "date": "2026-12-21T23:38:18.048532Z",
+      "date": "2026-12-22T12:47:27.474504Z",
       "result": "Federal record matches reviewed baseline"
     },
     "91234-412": {
       "status": "matched",
-      "date": "2026-12-21T23:38:18.091508Z",
+      "date": "2026-12-22T12:47:27.502021Z",
       "result": "Federal record matches reviewed baseline"
     },
     "91234-74": {
       "status": "matched",
-      "date": "2026-12-21T23:38:18.380137Z",
+      "date": "2026-12-22T12:47:27.889991Z",
       "result": "Federal record matches reviewed baseline"
     },
     "91473-1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:18.410571Z",
+      "date": "2026-12-22T12:47:27.852594Z",
       "result": "Federal record matches reviewed baseline"
     },
     "91865-2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:18.489851Z",
+      "date": "2026-12-22T12:47:27.854728Z",
       "result": "Federal record matches reviewed baseline"
     },
     "92032-1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:18.667972Z",
+      "date": "2026-12-22T12:47:28.008997Z",
       "result": "Federal record matches reviewed baseline"
     },
     "92144-2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:18.931877Z",
+      "date": "2026-12-22T12:47:28.280513Z",
       "result": "Federal record matches reviewed baseline"
     },
     "92144-3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:18.981158Z",
+      "date": "2026-12-22T12:47:28.283057Z",
       "result": "Federal record matches reviewed baseline"
     },
     "92144-4": {
       "status": "matched",
-      "date": "2026-12-21T23:38:18.928242Z",
+      "date": "2026-12-22T12:47:28.332758Z",
       "result": "Federal record matches reviewed baseline"
     },
     "92647-2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:19.203483Z",
+      "date": "2026-12-22T12:47:28.515527Z",
       "result": "Federal record matches reviewed baseline"
     },
     "93051-4": {
       "status": "matched",
-      "date": "2026-12-21T23:38:19.451190Z",
+      "date": "2026-12-22T12:47:28.901189Z",
       "result": "Federal record matches reviewed baseline"
     },
     "93505-1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:19.373826Z",
+      "date": "2026-12-22T12:47:28.713712Z",
       "result": "Federal record matches reviewed baseline"
     },
     "93809-9": {
       "status": "matched",
-      "date": "2026-12-21T23:38:19.782936Z",
+      "date": "2026-12-22T12:47:28.827877Z",
       "result": "Federal record matches reviewed baseline"
     },
     "93930-4": {
       "status": "matched",
-      "date": "2026-12-21T23:38:19.659214Z",
+      "date": "2026-12-22T12:47:28.981190Z",
       "result": "Federal record matches reviewed baseline"
     },
     "93930-78": {
       "status": "matched",
-      "date": "2026-12-21T23:38:19.768056Z",
+      "date": "2026-12-22T12:47:29.091495Z",
       "result": "Federal record matches reviewed baseline"
     },
     "94614-9": {
       "status": "matched",
-      "date": "2026-12-21T23:38:19.798347Z",
+      "date": "2026-12-22T12:47:29.156475Z",
       "result": "Federal record matches reviewed baseline"
     },
     "94730-6": {
       "status": "matched",
-      "date": "2026-12-21T23:38:20.322757Z",
+      "date": "2026-12-22T12:47:29.453435Z",
       "result": "Federal record matches reviewed baseline"
     },
     "95653-1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:20.460422Z",
+      "date": "2026-12-22T12:47:29.722864Z",
       "result": "Federal record matches reviewed baseline"
     },
     "95783-2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:20.290392Z",
+      "date": "2026-12-22T12:47:29.632090Z",
       "result": "Federal record matches reviewed baseline"
     },
     "99270-1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:20.283272Z",
+      "date": "2026-12-22T12:47:29.826778Z",
       "result": "Federal record matches reviewed baseline"
     }
   },
   "checks": {
     "epa_86431_37": {
       "status": "matched",
-      "date": "2026-12-21T23:38:21.082178Z",
+      "date": "2026-12-22T12:47:30.339269Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7d9269c056f930757669675ff329b40bd1374c5d2ebbbedfd4d6d94ab8ea1c08"
     },
     "epa_83529_64": {
       "status": "matched",
-      "date": "2026-12-21T23:38:21.242440Z",
+      "date": "2026-12-22T12:47:30.435952Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "61b1a1b94b9797a4d1d5dfb594f34b6d18f55693acded2000deeb0894dac31cd"
     },
     "epa_100_1716": {
       "status": "matched",
-      "date": "2026-12-21T23:38:21.054052Z",
+      "date": "2026-12-22T12:47:30.401982Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d13e247415183dd51218322d66936bff033652690014970ef0e0a389f7a3522a"
     },
     "epa_91234_248": {
       "status": "matched",
-      "date": "2026-12-21T23:38:21.102337Z",
+      "date": "2026-12-22T12:47:30.456248Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3048c107ed018fce55b3a7c94d4c1398fb5ec50f98102cd57a7b811132f9edcd"
     },
     "affiance_gb3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:21.328657Z",
+      "date": "2026-12-22T12:47:30.698821Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eef66975b74695c95f166f4c0a636c730b7863837a6320da5f7747fdc1da2ef1"
     },
     "aframe_live": {
       "status": "matched",
-      "date": "2026-12-21T23:38:24.610014Z",
+      "date": "2026-12-22T12:47:34.390700Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "6493c5c0f6127843eb1bce496732ba9a1e61bb58f217c52106da7335927485e4"
+      "sha256": "1cf9bfd6914db396ca7db964ed8c7b0b4d00a73e21faa7187457d92a9b5c0bbd"
     },
     "epa_83070_14": {
       "status": "matched",
-      "date": "2026-12-21T23:38:21.977599Z",
+      "date": "2026-12-22T12:47:31.274828Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7ad8e55058f5bfaaca9fc0dee75e14873a14f61872630b193836722bc12b117e"
     },
     "andiamo": {
       "status": "matched",
-      "date": "2026-12-21T23:38:21.798277Z",
+      "date": "2026-12-22T12:47:30.665195Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1162b7c1b795341a87e183ff904c3b0db97fefa5a46c8cf3899dd8bed28851f4"
     },
     "aproach": {
       "status": "matched",
-      "date": "2026-12-21T23:38:21.684661Z",
+      "date": "2026-12-22T12:47:30.804779Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e86aee8819eba1f87218db456f752a38dddd34b0eace316634edef858f5ec2cb"
     },
     "epa_75747_3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:22.186830Z",
+      "date": "2026-12-22T12:47:31.126325Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1b3820d1c010029e57ef7c3c67ae1ef1d48d225499d0209310ce48b7ad59ad0f"
     },
     "epa_75747_5": {
       "status": "matched",
-      "date": "2026-12-21T23:38:28.772984Z",
+      "date": "2026-12-22T12:47:43.426702Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1c7a34d9bfaa70e998ceb95a9e89740b513c1e7fa6128e356fe9b079c0a101e4"
     },
     "epa_91234_74": {
       "status": "matched",
-      "date": "2026-12-21T23:38:22.662521Z",
+      "date": "2026-12-22T12:47:31.822153Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7f761ecb32eb97486b07db37ac9e27a84029d3ec8a92297e0e62f5b0de65b0e3"
     },
     "aurelia": {
       "status": "matched",
-      "date": "2026-12-21T23:38:22.939938Z",
+      "date": "2026-12-22T12:47:32.020211Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "853aa7ebcb7e3691ffe59cb692bdf457f43174756f5a5348b62f17ba2204dc7b"
     },
     "epa_93930_4": {
       "status": "matched",
-      "date": "2026-12-21T23:38:23.103573Z",
+      "date": "2026-12-22T12:47:33.102816Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "fbecdfeb8009ec692865482589c66573faa7492ebe7727440d4ceb4e011657c4"
     },
     "aviv": {
       "status": "changed",
-      "date": "2026-12-21T23:38:23.579726Z",
+      "date": "2026-12-22T12:47:32.699353Z",
       "result": "PDF changed; directions withheld pending review",
       "sha256": "41d99ad7547d487500208d4bddb1c095e7bc51ce8b05a41ae5bcbe555d9ec232"
     },
     "epa_89167_39": {
       "status": "matched",
-      "date": "2026-12-21T23:38:23.810016Z",
+      "date": "2026-12-22T12:47:34.790107Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1a55492f9886334ada0bbba92c9f345803f3e1d5caf4d16c3411ad835058006f"
     },
     "epa_93809_9": {
       "status": "matched",
-      "date": "2026-12-21T23:38:25.438419Z",
+      "date": "2026-12-22T12:47:34.632782Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a39eaa100ad8354d797133fee54e81014ad2cbdaf07a6404e1db2d4754e8b914"
     },
     "epa_2749_655": {
       "status": "matched",
-      "date": "2026-12-21T23:38:25.137440Z",
+      "date": "2026-12-22T12:47:35.878826Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ef1d070359588fde2cf990b997cc1639dae570c75820743723ecfbc892b6f1a9"
     },
     "azoxystar": {
       "status": "matched",
-      "date": "2026-12-21T23:38:24.786329Z",
+      "date": "2026-12-22T12:47:34.869437Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "99541bbef531eabb0345696eb3f015dee762aa69a8b02de4b0c3cc9b2de734e3"
     },
     "epa_71532_35": {
       "status": "matched",
-      "date": "2026-12-21T23:38:26.079180Z",
+      "date": "2026-12-22T12:47:36.511640Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "66e637cbc23252aba7db165d9186f3126e569f5b5b033b353d95849cf6ad3018"
     },
     "epa_103591_138": {
       "status": "matched",
-      "date": "2026-12-21T23:38:26.199221Z",
+      "date": "2026-12-22T12:47:36.405599Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "2a9f17753575aeaa49c988702b313ef434c9d229934b01bfbe8ce5578cd7b664"
     },
     "epa_85678_69": {
       "status": "matched",
-      "date": "2026-12-21T23:38:26.468930Z",
+      "date": "2026-12-22T12:47:37.417533Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0cf1503800332755790512baa715231a338edb701cdd7fd7e7cc1fff0d6b1416"
     },
     "azoxy_sc": {
       "status": "matched",
-      "date": "2026-12-21T23:38:27.454771Z",
+      "date": "2026-12-22T12:47:37.884964Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7d95d62ce2c82ea84f9f3b2d84368e2b117f0e8d1d5e881c6ff6c6c96021956f"
     },
     "azterknot_gb0": {
       "status": "matched",
-      "date": "2026-12-21T23:38:26.721149Z",
+      "date": "2026-12-22T12:47:36.897772Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "584b53b4c48612fa056c4d0f593769ec8fa874114c16051ff50186356116e97b"
     },
     "azteroid33": {
       "status": "matched",
-      "date": "2026-12-21T23:38:27.909723Z",
+      "date": "2026-12-22T12:47:38.260715Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1006f0bb41a3d5636a8e77dad3344036ad56bb70057694d832986a332e72b03b"
     },
     "epa_89118_18": {
       "status": "matched",
-      "date": "2026-12-21T23:38:29.177322Z",
+      "date": "2026-12-22T12:47:39.834132Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ec877e4a20ebc74ee8d66c449430733e7339d2160ec5f8fee92592081d57dab2"
     },
     "epa_228_720": {
       "status": "matched",
-      "date": "2026-12-21T23:38:32.502461Z",
+      "date": "2026-12-22T12:47:39.179649Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c693668d8f95c033941e488971f70e6ee880c567a0529b6240a379a8dde744a3"
     },
     "epa_93505_1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:31.522047Z",
+      "date": "2026-12-22T12:47:38.855438Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c7bff7b69da19ec18cc598906214f6c43fbe0961ee869b8b7f9d750c474c9fd4"
     },
     "ballad_plus": {
       "status": "matched",
-      "date": "2026-12-21T23:38:29.126690Z",
+      "date": "2026-12-22T12:47:39.177937Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "50fed582e40faf162d80e0bce82834b6c78309c536f3c81a9e97cb956779fa84"
     },
     "epa_60063_80": {
       "status": "matched",
-      "date": "2026-12-21T23:38:31.787133Z",
+      "date": "2026-12-22T12:47:40.056020Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "256d62ddbae32c877d7abae85015fb7e422c5fd0564f0ea8d08798168a5da6b8"
     },
     "bonafide": {
       "status": "matched",
-      "date": "2026-12-21T23:38:29.772484Z",
+      "date": "2026-12-22T12:47:39.781936Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0048579deb0255025deb9259bf492cec140da6f3916a2a5c299981e3a1429cf7"
     },
     "brixen": {
       "status": "matched",
-      "date": "2026-12-21T23:38:30.442800Z",
+      "date": "2026-12-22T12:47:40.154136Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c789becb3ff2b6b6926cef633be57be8324e72d7e78e87e3c0625d47e324c6d8"
     },
     "cortina_epa": {
       "status": "matched",
-      "date": "2026-12-21T23:38:32.009264Z",
+      "date": "2026-12-22T12:47:40.861827Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d89c769fb68627e989728a3598bc6b74e9ddb996a6999a333467dafbceae93ae"
     },
     "cover_live": {
       "status": "matched",
-      "date": "2026-12-21T23:38:31.582650Z",
+      "date": "2026-12-22T12:47:40.139220Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7e3dff3a4e3a07f99adbcba798e3c11cb187192bb76129cc340a699a4a31fece"
     },
     "epa_101458_5": {
       "status": "matched",
-      "date": "2026-12-21T23:38:33.925073Z",
+      "date": "2026-12-22T12:47:42.167278Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5ac34a6016692e53d3c5a323cb42a2373ecc73f134d459a2af9572d675444b86"
     },
     "epa_73049_558": {
       "status": "matched",
-      "date": "2026-12-21T23:38:32.902355Z",
+      "date": "2026-12-22T12:47:41.245946Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f8332013c930303517cfd275e25403857b9ff4fd9f42118952e5adbbdcc07280"
     },
     "epa_73049_559": {
       "status": "matched",
-      "date": "2026-12-21T23:38:32.977066Z",
+      "date": "2026-12-22T12:47:41.788069Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ee2422173460c8ad18125446af544d35409a53f19bb760f8e21df42327f4bb7a"
     },
     "epa_73049_557": {
       "status": "matched",
-      "date": "2026-12-21T23:38:32.971969Z",
+      "date": "2026-12-22T12:47:42.621817Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "6df079ca655a429552d9943e662b6a9191a39737e219aa0a637460b443a71975"
     },
     "epa_73049_560": {
       "status": "matched",
-      "date": "2026-12-21T23:38:33.803798Z",
+      "date": "2026-12-22T12:47:42.777520Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "90b08020f3ad762dd54ef8fc7edc4c8482f614806e05984673a075917ea6419f"
     },
     "epa_70506_351": {
       "status": "matched",
-      "date": "2026-12-21T23:38:34.549798Z",
+      "date": "2026-12-22T12:47:43.879138Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "21fcf8f139cf9ebef65a6134d1b1ef18926b4ec55a6117cdcca819ee5ccfdcf5"
     },
     "domark": {
       "status": "matched",
-      "date": "2026-12-21T23:38:33.240272Z",
+      "date": "2026-12-22T12:47:42.858532Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d45cd7f9a180e995503ee327dcd72b424d973249da3f24e23590445d92c004dc"
     },
     "endura": {
       "status": "matched",
-      "date": "2026-12-21T23:38:33.677645Z",
+      "date": "2026-12-22T12:47:43.348029Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e186240c9f74027939c1c5327679bca8e1c46f8afa14b92b4dd15dfb0a2155c8"
     },
     "endura_pro": {
       "status": "matched",
-      "date": "2026-12-21T23:38:33.978998Z",
+      "date": "2026-12-22T12:47:43.359730Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "8f3a0ace55a877e6e7ff74674ff26bb50abaabd1c7ca39840de4686e35fe81d5"
     },
     "entador": {
       "status": "matched",
-      "date": "2026-12-21T23:38:33.922412Z",
+      "date": "2026-12-22T12:47:43.495600Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eeaca6a227b6fcaf35b7a9578ff679b307b808882337894d481fc85b70af9ef0"
     },
     "epa_279_3592": {
       "status": "matched",
-      "date": "2026-12-21T23:38:34.827798Z",
+      "date": "2026-12-22T12:47:44.498753Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3722d1e280c7b31e5d767a2dbc821d2a30920e5c218dc4d3e6f9f1d82e837294"
     },
     "epa_91234_268": {
       "status": "matched",
-      "date": "2026-12-21T23:38:34.893406Z",
+      "date": "2026-12-22T12:47:44.357482Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3f7baeb26a55da816d58776256455233215e045de25ff3f3f43b27af85e2d220"
     },
     "everlon": {
       "status": "matched",
-      "date": "2026-12-21T23:38:34.533089Z",
+      "date": "2026-12-22T12:47:44.128078Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "fef4e2b6e8a844f395a264b92c832ed4dbc2448a8e444f3411500dc25f905778"
     },
     "fontelis_current": {
       "status": "matched",
-      "date": "2026-12-21T23:38:35.107600Z",
+      "date": "2026-12-22T12:47:44.036063Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "eb8be714e504a0754b486becbbf19c1cd11138026e574ce81f7b249c1dd6828c"
     },
     "epa_92144_2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:36.770923Z",
+      "date": "2026-12-22T12:47:45.289163Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9e66a6f7674728367dd2fa2f62555a22c4baa755aa071d8974cab6d3552f2a82"
     },
     "epa_92144_3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:35.833661Z",
+      "date": "2026-12-22T12:47:45.375783Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "741bd28eaf79de631222b9f83236bd170fa6a3800b8b727da82be05fcb7d16e2"
     },
     "epa_70506_442": {
       "status": "matched",
-      "date": "2026-12-21T23:38:36.000791Z",
+      "date": "2026-12-22T12:47:45.714879Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cff52be426bc2864782dfad97ff916d6e8cc9eb9d195c1055565b74bfcc9f5af"
     },
     "gcs_azoxy": {
       "status": "matched",
-      "date": "2026-12-21T23:38:35.565206Z",
+      "date": "2026-12-22T12:47:45.108742Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5dc08f75268c9558cdc72c8714a364ba1ceaf37e2584395458b27915f85e34f5"
     },
     "epa_62719_754": {
       "status": "matched",
-      "date": "2026-12-21T23:38:36.273765Z",
+      "date": "2026-12-22T12:47:46.066512Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "2ddbc57cd17cde935f552fb5b7ed3ed2f23fe37898e81ce7b5a1ad053e70757e"
     },
     "epa_2686_22": {
       "status": "matched",
-      "date": "2026-12-21T23:38:38.586506Z",
+      "date": "2026-12-22T12:47:47.968682Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5a6d3df3bb9509b6b875003cf4e420b24103722bf0603ad39496f0152a693709"
     },
     "epa_59639_198": {
       "status": "matched",
-      "date": "2026-12-21T23:38:37.080810Z",
+      "date": "2026-12-22T12:47:46.585054Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d6d7b7e2a6d698507f408558bb161fec787d4cde6b2cddb9d2b6cf240bba8848"
     },
     "kenja": {
       "status": "matched",
-      "date": "2026-12-21T23:38:36.631335Z",
+      "date": "2026-12-22T12:47:46.111839Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1c1c286c84480a6a2e1a5eec608ae229b4360631db8e3c917673e000bd8fe065"
     },
     "epa_99270_1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:37.050349Z",
+      "date": "2026-12-22T12:47:47.128010Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "928cb88abb88adda0879e2a3ee655bc271192b7d1e26ba8b62671050778ce9f8"
     },
     "epa_89168_41": {
       "status": "matched",
-      "date": "2026-12-21T23:38:39.676508Z",
+      "date": "2026-12-22T12:47:47.369767Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "83f07d5dae46e582c63ca6d6a036be6ae541a2783ecb621e492723407f2b8989"
     },
     "epa_34704_1163": {
       "status": "matched",
-      "date": "2026-12-21T23:38:38.536145Z",
+      "date": "2026-12-22T12:47:47.202034Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "41fd81dd317fce6ffe0c51718df505af5c8e4b4a25cd11f6e416b1e3b467004d"
     },
     "epa_264_1078": {
       "status": "matched",
-      "date": "2026-12-21T23:38:39.219497Z",
+      "date": "2026-12-22T12:47:49.772164Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "35d1f67aa2ff110b807279c7a50b3bad68079970a347de59ed044f99ba36cbfb"
     },
     "maxentis": {
       "status": "matched",
-      "date": "2026-12-21T23:38:39.126515Z",
+      "date": "2026-12-22T12:47:47.337801Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7823dfa2fd81b23d160097dd1b5597206a202ac56a91e48c1a9b05325a0672a4"
     },
     "epa_7969_310": {
       "status": "matched",
-      "date": "2026-12-21T23:38:40.380082Z",
+      "date": "2026-12-22T12:47:49.678875Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "4aefc94011709a82174af00a2265c35210ce2c46378254c605b097f56c087b7b"
     },
     "microp_supp3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:39.322551Z",
+      "date": "2026-12-22T12:47:47.590700Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "6a548ac8c48ed165daf35232045608f972d3720bb01a55ed8774d84ea9c961f7"
     },
     "epa_72662_10": {
       "status": "matched",
-      "date": "2026-12-21T23:38:40.435583Z",
+      "date": "2026-12-22T12:47:48.707556Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "70104af7c143031ebba08eac8a95a062af482c7dba70e02df295474d1047d3e4"
     },
     "epa_89615_2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:40.754105Z",
+      "date": "2026-12-22T12:47:49.232691Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "3d7256f754f45458dbe3f91da61d0bd5df2e2f1d0227ab5a74c480ff37b03702"
     },
     "epa_89615_3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:41.570313Z",
+      "date": "2026-12-22T12:47:50.877348Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "353d47db58a9c3e31f142629c8c38858759253b17984c34361afc605ac8c96aa"
     },
     "epa_60063_12": {
       "status": "matched",
-      "date": "2026-12-21T23:38:41.275360Z",
+      "date": "2026-12-22T12:47:51.426845Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5cdecb3e2ed5b4494b5e451ede6d788afa00c81671052f36ffcaea3e5eab6225"
     },
     "epa_100_1601": {
       "status": "matched",
-      "date": "2026-12-21T23:38:41.455062Z",
+      "date": "2026-12-22T12:47:51.387551Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "8e3912d7a677af7592e38d1bc19de53f55219ac35905d796c7de0ccbe33c6566"
     },
     "miravis_neo": {
       "status": "matched",
-      "date": "2026-12-21T23:38:44.973509Z",
+      "date": "2026-12-22T12:47:52.550828Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "961061217c81c24d760f53b2759463b16a661155303bc0cf638e0254274a4e84"
+      "sha256": "22b66dd908d133d4975081a2fa7f1eb4ebb7b0f34ebf3a789eb8f4991b4e2abf"
     },
     "epa_100_1602": {
       "status": "matched",
-      "date": "2026-12-21T23:38:42.235990Z",
+      "date": "2026-12-22T12:47:52.581609Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c4e5f17d12f615d061474eb5832f22024a6878332dceca7a244091ab5084f1ca"
     },
     "epa_228_721": {
       "status": "matched",
-      "date": "2026-12-21T23:38:43.062704Z",
+      "date": "2026-12-22T12:47:53.608020Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "95ea887ae444170b8ba1a73cdb619bbdcbc8683ed17faa84aa3e7fb3375a37d1"
     },
     "oxidate": {
       "status": "matched",
-      "date": "2026-12-21T23:38:41.818543Z",
+      "date": "2026-12-22T12:47:51.717802Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a64eee3c267682552a716e0fa61c4edcb29aa1247b2ed0dea87c0164d803f804"
     },
     "epa_73806_3": {
       "status": "matched",
-      "date": "2026-12-21T23:38:43.170458Z",
+      "date": "2026-12-22T12:47:53.766708Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9717c8b46e2b0dde37d0a04ed567ce384ffa639aff932daa76e1fd3c7b871b95"
     },
     "epa_73806_1": {
       "status": "matched",
-      "date": "2026-12-21T23:38:44.949413Z",
+      "date": "2026-12-22T12:47:55.124247Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0e236cef23cdf9f67ae32afe46e415d01b2ab473a4b20ddbaee5dc62605fc995"
     },
     "epa_73806_5": {
       "status": "matched",
-      "date": "2026-12-21T23:38:45.001664Z",
+      "date": "2026-12-22T12:47:54.480789Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d3e9006847509609d7f51d1946b7f051018aceecc264b1db6fdd05ef8d34b563"
     },
     "epa_71771_14": {
       "status": "matched",
-      "date": "2026-12-21T23:38:44.557674Z",
+      "date": "2026-12-22T12:47:54.971825Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b771a0f9a79c33b29ae71e96a8cc8a2762abc036386e8b99b33c24f54f1cd064"
     },
     "phobos": {
       "status": "matched",
-      "date": "2026-12-21T23:38:45.041995Z",
+      "date": "2026-12-22T12:47:54.417711Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "bba2560a91a27f36eed8a89d497099b4924015fcd0c3fe4afae0cf3a5f99236d"
     },
     "polyversum": {
       "status": "matched",
-      "date": "2026-12-21T23:38:46.855663Z",
+      "date": "2026-12-22T12:47:56.853059Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ccbe5a4bd56b009ba6f40f500f2695bd6399b27ffbd94015966731204831cb0f"
     },
     "prabha": {
       "status": "matched",
-      "date": "2026-12-21T23:38:45.353009Z",
+      "date": "2026-12-22T12:47:54.864173Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "697e32789790b51a3ad450957c7bf4c593e68c32e4ce51fdcb267fc432d0901a"
     },
     "epa_64137_13": {
       "status": "matched",
-      "date": "2026-12-21T23:38:46.319286Z",
+      "date": "2026-12-22T12:47:55.401679Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "310eaadb8fd26d91145f5fb5e33e24ac43c8ea83e7346f162abf4412f315ac82"
     },
     "priaxor": {
       "status": "matched",
-      "date": "2026-12-21T23:38:45.592953Z",
+      "date": "2026-12-22T12:47:55.334932Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d97571413b86fc0097327925e85d9bbdb71e6838cf0f5cf124cecdc2a55b51ce"
     },
     "proline": {
       "status": "matched",
-      "date": "2026-12-21T23:38:46.521000Z",
+      "date": "2026-12-22T12:47:56.190185Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "15ab1bfd06f03564c0b6b6035a657a44cfe1ab41eb15de9ee7a2c8f37a17d63a"
     },
     "propulse_epa": {
       "status": "matched",
-      "date": "2026-12-21T23:38:46.659978Z",
+      "date": "2026-12-22T12:47:56.402637Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "00d092195573a8baa8ebbd9064294f7ecb953a9f1c02ceefbb2fd8428a13a76f"
     },
     "epa_95783_2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:48.069142Z",
+      "date": "2026-12-22T12:47:57.227042Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b937cb339bdca07bff3d787a8a97f93409b95ad254304d930d5706797307fc37"
     },
     "epa_2749_652": {
       "status": "matched",
-      "date": "2026-12-21T23:38:48.472125Z",
+      "date": "2026-12-22T12:47:58.392536Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b59f2298e6c7f1e7df6ffac48503f57337a5ae22d91903e70aa4b82b28dff86e"
     },
     "epa_91234_345": {
       "status": "matched",
-      "date": "2026-12-21T23:38:48.405437Z",
+      "date": "2026-12-22T12:47:57.934712Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "93065f2bef8c000335d5e58399eb789b7b4dda539a141638d1e01def50964641"
     },
     "prozio_sc": {
       "status": "matched",
-      "date": "2026-12-21T23:38:47.231421Z",
+      "date": "2026-12-22T12:47:57.200848Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "bb4b67a1c97b28750988dde38a47ab6249ac1fa8b75cfc1420af84d9af0fa88c"
     },
     "quadris": {
       "status": "matched",
-      "date": "2026-12-21T23:38:50.910510Z",
+      "date": "2026-12-22T12:48:00.392641Z",
       "result": "Linked PDF matches reviewed fingerprint",
-      "sha256": "4bfd4276103f5953f07813deb885f411ec2caf4e34a13be9c04f1824d9b7764a"
+      "sha256": "14ddce898d038c097e92d8d843354e884ce30b3aaadc31a60da9de424aa25b5a"
     },
     "epa_59639_227": {
       "status": "matched",
-      "date": "2026-12-21T23:38:48.894063Z",
+      "date": "2026-12-22T12:47:58.255368Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a25c6c4c002550855602ba889e3aebcd6d2890bafe1489c5e12fd38536776247"
     },
     "quash": {
       "status": "matched",
-      "date": "2026-12-21T23:38:48.951589Z",
+      "date": "2026-12-22T12:47:58.487476Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "071adb2416de9ebcb0dce78e585802b79fbd464d3bd3e51b9e0f25e21420713f"
     },
     "epa_84059_22": {
       "status": "matched",
-      "date": "2026-12-21T23:39:01.427670Z",
+      "date": "2026-12-22T12:48:11.536258Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "c74dc72288cbb5e7bcde4c649d961d1a912cba9de28f91559bae66ec2bc9bf85"
     },
     "regalia": {
       "status": "matched",
-      "date": "2026-12-21T23:38:49.283807Z",
+      "date": "2026-12-22T12:47:58.512977Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cd1040c30213948f5a3d6b448294981ab3044bd1a9fd5fc76b8e8ef0977f9ea1"
     },
     "regalia_rx": {
       "status": "matched",
-      "date": "2026-12-21T23:38:49.236163Z",
+      "date": "2026-12-22T12:47:58.754709Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "983bea74c3ddd7d7db5b98f422f463f39d67452690517180efec1a2ac4d2e0f3"
     },
     "republic": {
       "status": "matched",
-      "date": "2026-12-21T23:38:49.479473Z",
+      "date": "2026-12-22T12:47:58.668377Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "cd59959fa9dd71b432e14e3b673760de9a8f4c8cace97166074f5f9b6e386da4"
     },
     "revytek_gb0": {
       "status": "matched",
-      "date": "2026-12-21T23:38:49.778115Z",
+      "date": "2026-12-22T12:47:59.334012Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9c09d57ee85884b46d1ab9d5b5be361b1d40f4c4cb4bb9e4e5301707033f1cbb"
     },
     "epa_93051_4": {
       "status": "matched",
-      "date": "2026-12-21T23:38:50.995051Z",
+      "date": "2026-12-22T12:48:00.492979Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "50f6582f67c9846cc789b968d5f56008fc5f1a0f9bc330d264b97879753dbca9"
     },
     "epa_103591_5": {
       "status": "matched",
-      "date": "2026-12-21T23:38:51.998127Z",
+      "date": "2026-12-22T12:48:01.301245Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0db3b895596846b56fa7bc19152d81fb42472e8c8714d3b7b9cfdc3d3899d9b1"
     },
     "satori": {
       "status": "matched",
-      "date": "2026-12-21T23:38:51.177166Z",
+      "date": "2026-12-22T12:48:00.723186Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "de65b169069da9025e7d5712a2347fd4dfe45b577df2566ee57c50fed9b2072e"
     },
     "epa_7969_309": {
       "status": "matched",
-      "date": "2026-12-21T23:38:51.451508Z",
+      "date": "2026-12-22T12:48:01.861361Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "75089d429a2e3bfd42e6d6b837a6bcf248f4846401adb7b892dd139ee467afa7"
     },
     "serenade_aso": {
       "status": "matched",
-      "date": "2026-12-21T23:38:52.497946Z",
+      "date": "2026-12-22T12:48:02.109562Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "37638ba15a3a2203c9ef75dbc48c94e2cad04b7a59e11250fb845f3c02578ddb"
     },
     "epa_264_1151": {
       "status": "matched",
-      "date": "2026-12-21T23:38:56.594079Z",
+      "date": "2026-12-22T12:48:06.177333Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f7c47e4627ffd70f8cf182988a0fd67fbd1551db292f2d51ae55fd17f6b00cc7"
     },
     "serenade_opti": {
       "status": "matched",
-      "date": "2026-12-21T23:38:52.319170Z",
+      "date": "2026-12-22T12:48:02.170621Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b501669187a24d3170fbc4c9652cdc90912f70a3d45bbe8e069f09c242013c1f"
     },
     "epa_71840_18": {
       "status": "matched",
-      "date": "2026-12-21T23:38:53.008411Z",
+      "date": "2026-12-22T12:48:03.706582Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "91cf4b149219309323676ef82104cd3e3eb9a3317986f01ecbedabcc2825c839"
     },
     "epa_72662_11": {
       "status": "matched",
-      "date": "2026-12-21T23:38:54.452162Z",
+      "date": "2026-12-22T12:48:04.680167Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e57cea1d94912ecdc5a57cd896d8cb596cc21f4c3b6f00aa8302bfb8945a5e46"
     },
     "sonata_current": {
       "status": "matched",
-      "date": "2026-12-21T23:38:53.260012Z",
+      "date": "2026-12-22T12:48:03.949242Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "a36486e19f016e3d349dea5e519fed05b9a9cbed86d8d3d98ccf562e09099a19"
     },
     "stargus": {
       "status": "matched",
-      "date": "2026-12-21T23:38:53.430461Z",
+      "date": "2026-12-22T12:48:04.114224Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "defd24cf998f86be9291cdfd76f9bf9717a6eaf2a478133382b923a0c4f5a23e"
     },
     "epa_100_1770": {
       "status": "matched",
-      "date": "2026-12-21T23:38:54.390434Z",
+      "date": "2026-12-22T12:48:05.250342Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "0d1dab2bb0512dd3addcb95b261697af81bd0c558ebbda5ce0410448d2d14694"
     },
     "epa_70506_440": {
       "status": "matched",
-      "date": "2026-12-21T23:38:55.715549Z",
+      "date": "2026-12-22T12:48:05.217940Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f682d9bc7025610ea4c8b3b77ea75c0474a6fd44dd0297618f089edcdf8e6365"
     },
     "epa_70506_508": {
       "status": "matched",
-      "date": "2026-12-21T23:38:55.529801Z",
+      "date": "2026-12-22T12:48:05.634543Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "f8ab959cdd656be50e238f0c4f00da6838517f16d29ede4ad824e4464d3e03d5"
     },
     "tetraban": {
       "status": "matched",
-      "date": "2026-12-21T23:38:55.882074Z",
+      "date": "2026-12-22T12:48:05.531877Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "5cf5205cf6f53ceabe9a355ec4625cb80416a2ceea8aa34fdf84f438d2b96c82"
     },
     "epa_33270_32": {
       "status": "matched",
-      "date": "2026-12-21T23:38:56.812426Z",
+      "date": "2026-12-22T12:48:06.872849Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "11186dc9225211a5e2a725367d4c13f4276c4660bfbc8a0fd57ad4e8f307189c"
     },
     "epa_84229_47": {
       "status": "matched",
-      "date": "2026-12-21T23:38:56.793795Z",
+      "date": "2026-12-22T12:48:06.928919Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "821c972bfb7f26e06344151e8ca957b8a68d81e4ed1cfb0c88337218e50540e5"
     },
     "epa_92647_2": {
       "status": "matched",
-      "date": "2026-12-21T23:38:59.109786Z",
+      "date": "2026-12-22T12:48:09.660135Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "b9c39c63036dc6143b5b32956aeeb2c6fcbcbc0196d1bd06b7bb5549fb67572f"
     },
     "epa_60063_86": {
       "status": "matched",
-      "date": "2026-12-21T23:38:57.742611Z",
+      "date": "2026-12-22T12:48:07.707693Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "1fd34feacaa9ea9a6e85dd4d4771eebde7dbed077ec6cc9dc98bee582748b980"
     },
     "vacciplant": {
       "status": "matched",
-      "date": "2026-12-21T23:38:59.019404Z",
+      "date": "2026-12-22T12:48:08.973788Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "9eff80253bc4b80fd8b214087ef9c654c0576ad64418e705ce005d3ce28e65d2"
     },
     "epa_62719_788": {
       "status": "matched",
-      "date": "2026-12-21T23:38:58.808839Z",
+      "date": "2026-12-22T12:48:08.719701Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "d8eb4688cbf0eb0fb97a5eae938be6abe12264752012f308fc2eef2a4880b89d"
     },
     "vertisan": {
       "status": "matched",
-      "date": "2026-12-21T23:39:07.832394Z",
+      "date": "2026-12-22T12:48:19.067767Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "067c548d29a2e01f5a26e26a55ee4105d35c84b2f37a15c48cc3be3e58788221"
     },
     "viatude": {
       "status": "matched",
-      "date": "2026-12-21T23:38:59.627984Z",
+      "date": "2026-12-22T12:48:09.658290Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "67ccf40ac5102cab98171532a00e202d6d3fcac2f5bef14bc6f925ebb70e6d25"
     },
     "epa_10163_405": {
       "status": "matched",
-      "date": "2026-12-21T23:38:59.817116Z",
+      "date": "2026-12-22T12:48:10.451922Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "db4f8e37bda74365a3006bdc77a3c6752b408782246db698b990ee408d5b109a"
     },
     "zolera_fx": {
       "status": "matched",
-      "date": "2026-12-21T23:39:00.595760Z",
+      "date": "2026-12-22T12:48:10.544485Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "e5605d2720c37bc9be93ddee9c47ffd1a8455c1b87b3971ad8147dafda4f50fc"
     },
     "epa_70506_443": {
       "status": "matched",
-      "date": "2026-12-21T23:39:01.084799Z",
+      "date": "2026-12-22T12:48:10.922419Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "7bfb7d43fefd6bf28aa061d6dfdba713524a21ddf9d157ac9dca8bc54efeae2c"
     },
     "zorina": {
       "status": "matched",
-      "date": "2026-12-21T23:39:01.154436Z",
+      "date": "2026-12-22T12:48:11.082187Z",
       "result": "Linked PDF matches reviewed fingerprint",
       "sha256": "ce8a647c3988510c62f50b0d5dcffee2789fb35667b25ce3d2b11f174675281d"
     }
@@ -1723,7 +1723,7 @@
   "feedChecks": {
     "uk": {
       "status": "matched",
-      "date": "2026-12-21T23:39:08.948972Z",
+      "date": "2026-12-22T12:48:20.310244Z",
       "url": "https://kentuckypestnews.wordpress.com/2026/03/24/consider-a-foliar-fungicide-application-on-canola-for-management-of-white-mold-2/",
       "modified": "2026-03-24T14:17:31-04:00",
       "title": "Consider a Foliar Fungicide Application on Canola for Management of White Mold",
@@ -1731,7 +1731,7 @@
     },
     "ut": {
       "status": "matched",
-      "date": "2026-12-21T23:39:09.382193Z",
+      "date": "2026-12-22T12:48:20.750317Z",
       "url": "https://news.utcrops.com/2026/02/white-mold-sclerotinia-stem-rot-in-tennessee-winter-canola/",
       "modified": "2026-06-22T09:33:06",
       "title": "White Mold (Sclerotinia Stem Rot) in Tennessee Winter Canola",
@@ -1851,7 +1851,7 @@
           "pdffile_accepted_date": "February 7, 1997"
         }
       ],
-      "checked": "2026-12-21T23:37:58.137384Z"
+      "checked": "2026-12-22T12:47:08.779363Z"
     },
     "100-1098": {
       "reg": "100-1098",
@@ -2086,7 +2086,7 @@
           "pdffile_accepted_date": "June 3, 1997"
         }
       ],
-      "checked": "2026-12-21T23:37:58.179139Z"
+      "checked": "2026-12-22T12:47:08.729303Z"
     },
     "100-1262": {
       "reg": "100-1262",
@@ -2184,7 +2184,7 @@
           "pdffile_accepted_date": "January 16, 2008"
         }
       ],
-      "checked": "2026-12-21T23:37:58.138488Z"
+      "checked": "2026-12-22T12:47:08.687848Z"
     },
     "100-1312": {
       "reg": "100-1312",
@@ -2253,7 +2253,7 @@
           "pdffile_accepted_date": "April 21, 2010"
         }
       ],
-      "checked": "2026-12-21T23:37:58.153454Z"
+      "checked": "2026-12-22T12:47:08.580089Z"
     },
     "100-1471": {
       "reg": "100-1471",
@@ -2329,7 +2329,7 @@
           "pdffile_accepted_date": "August 28, 2015"
         }
       ],
-      "checked": "2026-12-21T23:37:58.579349Z"
+      "checked": "2026-12-22T12:47:09.096690Z"
     },
     "100-1475": {
       "reg": "100-1475",
@@ -2385,7 +2385,7 @@
           "pdffile_accepted_date": "August 28, 2015"
         }
       ],
-      "checked": "2026-12-21T23:37:58.527018Z"
+      "checked": "2026-12-22T12:47:09.087999Z"
     },
     "100-1476": {
       "reg": "100-1476",
@@ -2469,7 +2469,7 @@
           "pdffile_accepted_date": "August 28, 2015"
         }
       ],
-      "checked": "2026-12-21T23:37:58.580476Z"
+      "checked": "2026-12-22T12:47:09.461491Z"
     },
     "100-1480": {
       "reg": "100-1480",
@@ -2538,7 +2538,7 @@
           "pdffile_accepted_date": "August 28, 2015"
         }
       ],
-      "checked": "2026-12-21T23:37:58.666548Z"
+      "checked": "2026-12-22T12:47:09.178730Z"
     },
     "100-1601": {
       "reg": "100-1601",
@@ -2609,7 +2609,7 @@
           "pdffile_accepted_date": "May 23, 2018"
         }
       ],
-      "checked": "2026-12-21T23:37:59.030000Z"
+      "checked": "2026-12-22T12:47:09.578620Z"
     },
     "100-1602": {
       "reg": "100-1602",
@@ -2661,7 +2661,7 @@
           "pdffile_accepted_date": "May 23, 2018"
         }
       ],
-      "checked": "2026-12-21T23:37:59.059493Z"
+      "checked": "2026-12-22T12:47:09.537158Z"
     },
     "100-1605": {
       "reg": "100-1605",
@@ -2733,7 +2733,7 @@
           "pdffile_accepted_date": "May 23, 2018"
         }
       ],
-      "checked": "2026-12-21T23:37:58.951434Z"
+      "checked": "2026-12-22T12:47:09.538290Z"
     },
     "100-1613": {
       "reg": "100-1613",
@@ -2810,7 +2810,7 @@
           "pdffile_accepted_date": "February 16, 2017"
         }
       ],
-      "checked": "2026-12-21T23:37:59.005588Z"
+      "checked": "2026-12-22T12:47:09.804048Z"
     },
     "100-1716": {
       "reg": "100-1716",
@@ -2852,7 +2852,7 @@
           "pdffile_accepted_date": "February 16, 2023"
         }
       ],
-      "checked": "2026-12-21T23:37:59.282816Z"
+      "checked": "2026-12-22T12:47:09.880754Z"
     },
     "100-1770": {
       "reg": "100-1770",
@@ -2885,7 +2885,7 @@
           "pdffile_accepted_date": "August 22, 2025"
         }
       ],
-      "checked": "2026-12-21T23:37:59.510915Z"
+      "checked": "2026-12-22T12:47:10.057971Z"
     },
     "100-617": {
       "reg": "100-617",
@@ -3125,7 +3125,7 @@
           "pdffile_accepted_date": "July 13, 1987"
         }
       ],
-      "checked": "2026-12-21T23:37:59.417897Z"
+      "checked": "2026-12-22T12:47:10.005328Z"
     },
     "101458-5": {
       "reg": "101458-5",
@@ -3158,7 +3158,7 @@
           "pdffile_accepted_date": "June 15, 2023"
         }
       ],
-      "checked": "2026-12-21T23:37:59.762498Z"
+      "checked": "2026-12-22T12:47:10.429623Z"
     },
     "10163-324": {
       "reg": "10163-324",
@@ -3305,7 +3305,7 @@
           "pdffile_accepted_date": "May 9, 1991"
         }
       ],
-      "checked": "2026-12-21T23:37:59.643717Z"
+      "checked": "2026-12-22T12:47:10.235114Z"
     },
     "10163-332": {
       "reg": "10163-332",
@@ -3380,7 +3380,7 @@
           "pdffile_accepted_date": "March 12, 2014"
         }
       ],
-      "checked": "2026-12-21T23:37:59.744231Z"
+      "checked": "2026-12-22T12:47:10.379070Z"
     },
     "10163-397": {
       "reg": "10163-397",
@@ -3464,7 +3464,7 @@
           "pdffile_accepted_date": "April 4, 2007"
         }
       ],
-      "checked": "2026-12-21T23:37:59.897869Z"
+      "checked": "2026-12-22T12:47:10.406851Z"
     },
     "10163-405": {
       "reg": "10163-405",
@@ -3510,7 +3510,7 @@
           "pdffile_accepted_date": "January 28, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:00.013557Z"
+      "checked": "2026-12-22T12:47:10.602958Z"
     },
     "101986-4": {
       "reg": "101986-4",
@@ -3544,7 +3544,7 @@
           "pdffile_accepted_date": "December 29, 2022"
         }
       ],
-      "checked": "2026-12-21T23:38:00.179763Z"
+      "checked": "2026-12-22T12:47:10.701948Z"
     },
     "103591-138": {
       "reg": "103591-138",
@@ -3578,7 +3578,7 @@
           "pdffile_accepted_date": "August 18, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:00.380191Z"
+      "checked": "2026-12-22T12:47:10.866640Z"
     },
     "103591-5": {
       "reg": "103591-5",
@@ -3614,7 +3614,7 @@
           "pdffile_accepted_date": "August 20, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:00.543698Z"
+      "checked": "2026-12-22T12:47:10.973162Z"
     },
     "104810-3": {
       "reg": "104810-3",
@@ -3648,7 +3648,7 @@
           "pdffile_accepted_date": "August 23, 2024"
         }
       ],
-      "checked": "2026-12-21T23:38:00.497271Z"
+      "checked": "2026-12-22T12:47:10.973727Z"
     },
     "105211-92": {
       "reg": "105211-92",
@@ -3816,7 +3816,7 @@
           "pdffile_accepted_date": "May 7, 2002"
         }
       ],
-      "checked": "2026-12-21T23:38:00.643083Z"
+      "checked": "2026-12-22T12:47:11.123299Z"
     },
     "1381-244": {
       "reg": "1381-244",
@@ -3859,7 +3859,7 @@
           "pdffile_accepted_date": "September 23, 2010"
         }
       ],
-      "checked": "2026-12-21T23:38:00.765608Z"
+      "checked": "2026-12-22T12:47:11.273227Z"
     },
     "1381-267": {
       "reg": "1381-267",
@@ -3902,7 +3902,7 @@
           "pdffile_accepted_date": "December 7, 2018"
         }
       ],
-      "checked": "2026-12-21T23:38:01.045192Z"
+      "checked": "2026-12-22T12:47:11.413629Z"
     },
     "19713-715": {
       "reg": "19713-715",
@@ -3935,7 +3935,7 @@
           "pdffile_accepted_date": "September 2, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:01.305457Z"
+      "checked": "2026-12-22T12:47:11.561806Z"
     },
     "228-720": {
       "reg": "228-720",
@@ -3980,7 +3980,7 @@
           "pdffile_accepted_date": "September 20, 2013"
         }
       ],
-      "checked": "2026-12-21T23:38:01.059317Z"
+      "checked": "2026-12-22T12:47:11.528953Z"
     },
     "228-721": {
       "reg": "228-721",
@@ -4013,7 +4013,7 @@
           "pdffile_accepted_date": "November 5, 2013"
         }
       ],
-      "checked": "2026-12-21T23:38:01.464636Z"
+      "checked": "2026-12-22T12:47:11.827888Z"
     },
     "264-1078": {
       "reg": "264-1078",
@@ -4122,7 +4122,7 @@
           "pdffile_accepted_date": "February 2, 2012"
         }
       ],
-      "checked": "2026-12-21T23:38:01.512184Z"
+      "checked": "2026-12-22T12:47:11.932705Z"
     },
     "264-1084": {
       "reg": "264-1084",
@@ -4208,7 +4208,7 @@
           "pdffile_accepted_date": "February 2, 2012"
         }
       ],
-      "checked": "2026-12-21T13:09:26.800259Z"
+      "checked": "2026-12-22T12:47:11.889760Z"
     },
     "264-1151": {
       "reg": "264-1151",
@@ -4281,7 +4281,7 @@
           "pdffile_accepted_date": "September 9, 2004"
         }
       ],
-      "checked": "2026-12-21T23:38:01.723251Z"
+      "checked": "2026-12-22T12:47:11.996945Z"
     },
     "264-1152": {
       "reg": "264-1152",
@@ -4416,7 +4416,7 @@
           "pdffile_accepted_date": "March 18, 2004"
         }
       ],
-      "checked": "2026-12-21T23:38:01.931977Z"
+      "checked": "2026-12-22T12:47:12.284987Z"
     },
     "264-1153": {
       "reg": "264-1153",
@@ -4509,7 +4509,7 @@
           "pdffile_accepted_date": "October 14, 2004"
         }
       ],
-      "checked": "2026-12-21T23:38:01.891016Z"
+      "checked": "2026-12-22T12:47:12.296979Z"
     },
     "264-1160": {
       "reg": "264-1160",
@@ -4568,7 +4568,7 @@
           "pdffile_accepted_date": "October 15, 2009"
         }
       ],
-      "checked": "2026-12-21T23:38:01.920726Z"
+      "checked": "2026-12-22T12:47:12.373064Z"
     },
     "264-825": {
       "reg": "264-825",
@@ -4695,7 +4695,7 @@
           "pdffile_accepted_date": "March 27, 2007"
         }
       ],
-      "checked": "2026-12-21T23:38:02.059983Z"
+      "checked": "2026-12-22T12:47:12.366101Z"
     },
     "2686-22": {
       "reg": "2686-22",
@@ -4732,7 +4732,7 @@
           "pdffile_accepted_date": "March 9, 2023"
         }
       ],
-      "checked": "2026-12-21T23:38:02.291874Z"
+      "checked": "2026-12-22T12:47:12.683990Z"
     },
     "2749-649": {
       "reg": "2749-649",
@@ -4763,7 +4763,7 @@
           "pdffile_accepted_date": "August 25, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:02.325404Z"
+      "checked": "2026-12-22T12:47:12.786542Z"
     },
     "2749-652": {
       "reg": "2749-652",
@@ -4798,7 +4798,7 @@
           "pdffile_accepted_date": "September 19, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:02.293761Z"
+      "checked": "2026-12-22T12:47:12.772579Z"
     },
     "2749-655": {
       "reg": "2749-655",
@@ -4829,7 +4829,7 @@
           "pdffile_accepted_date": "March 31, 2026"
         }
       ],
-      "checked": "2026-12-21T23:38:02.586809Z"
+      "checked": "2026-12-22T12:47:12.841859Z"
     },
     "279-3592": {
       "reg": "279-3592",
@@ -4872,7 +4872,7 @@
           "pdffile_accepted_date": "April 23, 2014"
         }
       ],
-      "checked": "2026-12-21T23:38:02.787407Z"
+      "checked": "2026-12-22T12:47:13.200258Z"
     },
     "2935-560": {
       "reg": "2935-560",
@@ -4902,7 +4902,7 @@
           "pdffile_accepted_date": "November 8, 2022"
         }
       ],
-      "checked": "2026-12-21T23:38:02.817968Z"
+      "checked": "2026-12-22T12:47:13.372502Z"
     },
     "33270-32": {
       "reg": "33270-32",
@@ -4947,7 +4947,7 @@
           "pdffile_accepted_date": "January 22, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:02.735491Z"
+      "checked": "2026-12-22T12:47:13.219783Z"
     },
     "34704-1068": {
       "reg": "34704-1068",
@@ -5015,7 +5015,7 @@
           "pdffile_accepted_date": "December 6, 2012"
         }
       ],
-      "checked": "2026-12-21T23:38:03.060987Z"
+      "checked": "2026-12-22T12:47:13.355540Z"
     },
     "34704-1141": {
       "reg": "34704-1141",
@@ -5056,7 +5056,7 @@
           "pdffile_accepted_date": "May 8, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:03.076184Z"
+      "checked": "2026-12-22T12:47:13.542392Z"
     },
     "34704-1163": {
       "reg": "34704-1163",
@@ -5087,7 +5087,7 @@
           "pdffile_accepted_date": "July 21, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:03.287308Z"
+      "checked": "2026-12-22T12:47:13.774069Z"
     },
     "34704-924": {
       "reg": "34704-924",
@@ -5152,7 +5152,7 @@
           "pdffile_accepted_date": "April 25, 2006"
         }
       ],
-      "checked": "2026-12-21T23:38:03.243907Z"
+      "checked": "2026-12-22T12:47:13.740177Z"
     },
     "352-834": {
       "reg": "352-834",
@@ -5228,7 +5228,7 @@
           "pdffile_accepted_date": "February 29, 2012"
         }
       ],
-      "checked": "2026-12-21T23:38:03.543274Z"
+      "checked": "2026-12-22T12:47:13.765062Z"
     },
     "352-836": {
       "reg": "352-836",
@@ -5284,7 +5284,7 @@
           "pdffile_accepted_date": "February 29, 2012"
         }
       ],
-      "checked": "2026-12-21T23:38:03.454047Z"
+      "checked": "2026-12-22T12:47:13.946961Z"
     },
     "352-840": {
       "reg": "352-840",
@@ -5339,7 +5339,7 @@
           "pdffile_accepted_date": "November 30, 2012"
         }
       ],
-      "checked": "2026-12-21T23:38:03.697146Z"
+      "checked": "2026-12-22T12:47:14.108400Z"
     },
     "352-942": {
       "reg": "352-942",
@@ -5375,7 +5375,7 @@
           "pdffile_accepted_date": "December 22, 2022"
         }
       ],
-      "checked": "2026-12-21T23:38:03.670684Z"
+      "checked": "2026-12-22T12:47:14.096510Z"
     },
     "42750-261": {
       "reg": "42750-261",
@@ -5442,7 +5442,7 @@
           "pdffile_accepted_date": "July 2, 2014"
         }
       ],
-      "checked": "2026-12-21T23:38:03.919649Z"
+      "checked": "2026-12-22T12:47:14.337953Z"
     },
     "42750-289": {
       "reg": "42750-289",
@@ -5489,7 +5489,7 @@
           "pdffile_accepted_date": "June 12, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:03.962628Z"
+      "checked": "2026-12-22T12:47:14.279745Z"
     },
     "44956-6": {
       "reg": "44956-6",
@@ -5529,7 +5529,7 @@
           "pdffile_accepted_date": "March 26, 2021"
         }
       ],
-      "checked": "2026-12-21T23:38:04.140317Z"
+      "checked": "2026-12-22T12:47:14.535619Z"
     },
     "45002-24": {
       "reg": "45002-24",
@@ -5578,7 +5578,7 @@
           "pdffile_accepted_date": "August 3, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:04.032493Z"
+      "checked": "2026-12-22T12:47:14.495200Z"
     },
     "45002-56": {
       "reg": "45002-56",
@@ -5609,7 +5609,7 @@
           "pdffile_accepted_date": "December 21, 2022"
         }
       ],
-      "checked": "2026-12-21T23:38:04.262487Z"
+      "checked": "2026-12-22T12:47:14.676357Z"
     },
     "51517-11": {
       "reg": "51517-11",
@@ -5666,7 +5666,7 @@
           "pdffile_accepted_date": "February 25, 2019"
         }
       ],
-      "checked": "2026-12-21T23:38:04.255888Z"
+      "checked": "2026-12-22T12:47:14.652093Z"
     },
     "52287-25": {
       "reg": "52287-25",
@@ -5710,7 +5710,7 @@
           "pdffile_accepted_date": "December 18, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:04.455556Z"
+      "checked": "2026-12-22T12:47:14.953609Z"
     },
     "58866-12": {
       "reg": "58866-12",
@@ -5753,7 +5753,7 @@
           "pdffile_accepted_date": "January 21, 1999"
         }
       ],
-      "checked": "2026-12-21T23:38:04.487470Z"
+      "checked": "2026-12-22T12:47:14.878881Z"
     },
     "59639-147": {
       "reg": "59639-147",
@@ -5853,7 +5853,7 @@
           "pdffile_accepted_date": "May 6, 2008"
         }
       ],
-      "checked": "2026-12-21T23:38:04.626416Z"
+      "checked": "2026-12-22T12:47:15.023650Z"
     },
     "59639-198": {
       "reg": "59639-198",
@@ -5908,7 +5908,7 @@
           "pdffile_accepted_date": "September 30, 2016"
         }
       ],
-      "checked": "2026-12-21T23:38:04.600448Z"
+      "checked": "2026-12-22T12:47:14.996058Z"
     },
     "59639-227": {
       "reg": "59639-227",
@@ -5946,7 +5946,7 @@
           "pdffile_accepted_date": "March 7, 2018"
         }
       ],
-      "checked": "2026-12-21T23:38:04.786428Z"
+      "checked": "2026-12-22T12:47:15.301304Z"
     },
     "60063-12": {
       "reg": "60063-12",
@@ -6039,7 +6039,7 @@
           "pdffile_accepted_date": "April 14, 2005"
         }
       ],
-      "checked": "2026-12-21T23:38:05.056161Z"
+      "checked": "2026-12-22T12:47:15.295634Z"
     },
     "60063-59": {
       "reg": "60063-59",
@@ -6105,7 +6105,7 @@
           "pdffile_accepted_date": "November 4, 2016"
         }
       ],
-      "checked": "2026-12-21T23:38:05.167467Z"
+      "checked": "2026-12-22T12:47:15.560299Z"
     },
     "60063-80": {
       "reg": "60063-80",
@@ -6152,7 +6152,7 @@
           "pdffile_accepted_date": "August 23, 2016"
         }
       ],
-      "checked": "2026-12-21T23:38:05.009625Z"
+      "checked": "2026-12-22T12:47:15.450541Z"
     },
     "60063-81": {
       "reg": "60063-81",
@@ -6203,7 +6203,7 @@
           "pdffile_accepted_date": "September 27, 2016"
         }
       ],
-      "checked": "2026-12-21T23:38:05.130686Z"
+      "checked": "2026-12-22T12:47:15.640374Z"
     },
     "60063-83": {
       "reg": "60063-83",
@@ -6271,7 +6271,7 @@
           "pdffile_accepted_date": "December 22, 2016"
         }
       ],
-      "checked": "2026-12-21T23:38:05.304058Z"
+      "checked": "2026-12-22T12:47:15.658006Z"
     },
     "60063-86": {
       "reg": "60063-86",
@@ -6307,7 +6307,7 @@
           "pdffile_accepted_date": "April 30, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:05.389872Z"
+      "checked": "2026-12-22T12:47:15.845237Z"
     },
     "60063-93": {
       "reg": "60063-93",
@@ -6350,7 +6350,7 @@
           "pdffile_accepted_date": "August 27, 2024"
         }
       ],
-      "checked": "2026-12-21T23:38:05.601745Z"
+      "checked": "2026-12-22T12:47:15.940605Z"
     },
     "61842-16": {
       "reg": "61842-16",
@@ -6414,7 +6414,7 @@
           "pdffile_accepted_date": "May 13, 1999"
         }
       ],
-      "checked": "2026-12-21T23:38:05.599896Z"
+      "checked": "2026-12-22T12:47:16.119115Z"
     },
     "61842-18": {
       "reg": "61842-18",
@@ -6493,7 +6493,7 @@
           "pdffile_accepted_date": "October 7, 1999"
         }
       ],
-      "checked": "2026-12-21T23:38:05.803809Z"
+      "checked": "2026-12-22T12:47:16.044406Z"
     },
     "62719-754": {
       "reg": "62719-754",
@@ -6526,7 +6526,7 @@
           "pdffile_accepted_date": "May 29, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:05.896292Z"
+      "checked": "2026-12-22T12:47:16.218864Z"
     },
     "62719-788": {
       "reg": "62719-788",
@@ -6559,7 +6559,7 @@
           "pdffile_accepted_date": "April 24, 2026"
         }
       ],
-      "checked": "2026-12-21T23:38:06.079630Z"
+      "checked": "2026-12-22T12:47:16.255160Z"
     },
     "64137-13": {
       "reg": "64137-13",
@@ -6609,7 +6609,7 @@
           "pdffile_accepted_date": "September 8, 2016"
         }
       ],
-      "checked": "2026-12-21T23:38:06.385874Z"
+      "checked": "2026-12-22T12:47:16.459549Z"
     },
     "66222-145": {
       "reg": "66222-145",
@@ -6702,7 +6702,7 @@
           "pdffile_accepted_date": "November 14, 2001"
         }
       ],
-      "checked": "2026-12-21T23:38:06.334048Z"
+      "checked": "2026-12-22T12:47:16.504615Z"
     },
     "66222-307": {
       "reg": "66222-307",
@@ -6738,7 +6738,7 @@
           "pdffile_accepted_date": "August 7, 2024"
         }
       ],
-      "checked": "2026-12-21T23:38:06.337558Z"
+      "checked": "2026-12-22T12:47:16.570372Z"
     },
     "67690-109": {
       "reg": "67690-109",
@@ -6766,7 +6766,7 @@
           "pdffile_accepted_date": "March 27, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:06.513351Z"
+      "checked": "2026-12-22T12:47:16.719289Z"
     },
     "67702-2": {
       "reg": "67702-2",
@@ -6883,7 +6883,7 @@
           "pdffile_accepted_date": "June 29, 1997"
         }
       ],
-      "checked": "2026-12-21T23:38:06.780670Z"
+      "checked": "2026-12-22T12:47:16.826485Z"
     },
     "67702-22": {
       "reg": "67702-22",
@@ -6961,7 +6961,7 @@
           "pdffile_accepted_date": "May 6, 2005"
         }
       ],
-      "checked": "2026-12-21T23:38:06.732671Z"
+      "checked": "2026-12-22T12:47:16.876832Z"
     },
     "68573-2": {
       "reg": "68573-2",
@@ -7084,7 +7084,7 @@
           "pdffile_accepted_date": "October 27, 2000"
         }
       ],
-      "checked": "2026-12-21T23:38:07.097157Z"
+      "checked": "2026-12-22T12:47:17.101601Z"
     },
     "70051-107": {
       "reg": "70051-107",
@@ -7207,7 +7207,7 @@
           "pdffile_accepted_date": "December 16, 2011"
         }
       ],
-      "checked": "2026-12-21T23:38:07.008496Z"
+      "checked": "2026-12-22T12:47:17.212011Z"
     },
     "70051-2": {
       "reg": "70051-2",
@@ -7404,7 +7404,7 @@
           "pdffile_accepted_date": "June 2, 1997"
         }
       ],
-      "checked": "2026-12-21T23:38:07.176632Z"
+      "checked": "2026-12-22T12:47:17.205970Z"
     },
     "70299-28": {
       "reg": "70299-28",
@@ -7466,7 +7466,7 @@
           "pdffile_accepted_date": "December 28, 2018"
         }
       ],
-      "checked": "2026-12-21T23:38:07.177146Z"
+      "checked": "2026-12-22T12:47:17.235893Z"
     },
     "70506-243": {
       "reg": "70506-243",
@@ -7516,7 +7516,7 @@
           "pdffile_accepted_date": "November 4, 2011"
         }
       ],
-      "checked": "2026-12-21T23:38:07.357270Z"
+      "checked": "2026-12-22T12:47:17.438413Z"
     },
     "70506-351": {
       "reg": "70506-351",
@@ -7554,7 +7554,7 @@
           "pdffile_accepted_date": "October 1, 2019"
         }
       ],
-      "checked": "2026-12-21T23:38:07.694636Z"
+      "checked": "2026-12-22T12:47:17.941163Z"
     },
     "70506-438": {
       "reg": "70506-438",
@@ -7609,7 +7609,7 @@
           "pdffile_accepted_date": "May 5, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:07.479825Z"
+      "checked": "2026-12-22T12:47:17.491912Z"
     },
     "70506-440": {
       "reg": "70506-440",
@@ -7653,7 +7653,7 @@
           "pdffile_accepted_date": "January 31, 2017"
         }
       ],
-      "checked": "2026-12-21T23:38:07.564950Z"
+      "checked": "2026-12-22T12:47:17.587951Z"
     },
     "70506-442": {
       "reg": "70506-442",
@@ -7700,7 +7700,7 @@
           "pdffile_accepted_date": "January 16, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:07.673733Z"
+      "checked": "2026-12-22T12:47:17.812137Z"
     },
     "70506-443": {
       "reg": "70506-443",
@@ -7745,7 +7745,7 @@
           "pdffile_accepted_date": "January 21, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:07.850855Z"
+      "checked": "2026-12-22T12:47:17.822926Z"
     },
     "70506-444": {
       "reg": "70506-444",
@@ -7795,7 +7795,7 @@
           "pdffile_accepted_date": "November 13, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:07.948428Z"
+      "checked": "2026-12-22T12:47:17.935672Z"
     },
     "70506-508": {
       "reg": "70506-508",
@@ -7847,7 +7847,7 @@
           "pdffile_accepted_date": "January 31, 2017"
         }
       ],
-      "checked": "2026-12-21T23:38:08.076639Z"
+      "checked": "2026-12-22T12:47:18.249691Z"
     },
     "70506-608": {
       "reg": "70506-608",
@@ -7906,7 +7906,7 @@
           "pdffile_accepted_date": "February 15, 2010"
         }
       ],
-      "checked": "2026-12-21T23:38:08.142659Z"
+      "checked": "2026-12-22T12:47:18.235120Z"
     },
     "71512-22": {
       "reg": "71512-22",
@@ -7962,7 +7962,7 @@
           "pdffile_accepted_date": "July 21, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:08.194529Z"
+      "checked": "2026-12-22T12:47:18.317208Z"
     },
     "71532-35": {
       "reg": "71532-35",
@@ -8005,7 +8005,7 @@
           "pdffile_accepted_date": "October 1, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:08.493769Z"
+      "checked": "2026-12-22T12:47:18.418688Z"
     },
     "71771-14": {
       "reg": "71771-14",
@@ -8060,7 +8060,7 @@
           "pdffile_accepted_date": "February 24, 2023"
         }
       ],
-      "checked": "2026-12-21T23:38:08.388457Z"
+      "checked": "2026-12-22T12:47:18.555985Z"
     },
     "71840-18": {
       "reg": "71840-18",
@@ -8125,7 +8125,7 @@
           "pdffile_accepted_date": "December 19, 2014"
         }
       ],
-      "checked": "2026-12-21T23:38:08.566470Z"
+      "checked": "2026-12-22T12:47:18.684872Z"
     },
     "71962-1": {
       "reg": "71962-1",
@@ -8220,7 +8220,7 @@
           "pdffile_accepted_date": "February 5, 2002"
         }
       ],
-      "checked": "2026-12-21T23:38:08.710660Z"
+      "checked": "2026-12-22T12:47:18.815762Z"
     },
     "71962-2": {
       "reg": "71962-2",
@@ -8263,7 +8263,7 @@
           "pdffile_accepted_date": "February 10, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:08.765941Z"
+      "checked": "2026-12-22T12:47:18.831147Z"
     },
     "72431-1": {
       "reg": "72431-1",
@@ -8333,7 +8333,7 @@
           "pdffile_accepted_date": "March 23, 2004"
         }
       ],
-      "checked": "2026-12-21T23:38:08.892050Z"
+      "checked": "2026-12-22T12:47:18.975837Z"
     },
     "72662-10": {
       "reg": "72662-10",
@@ -8382,7 +8382,7 @@
           "pdffile_accepted_date": "February 5, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:09.001776Z"
+      "checked": "2026-12-22T12:47:19.054524Z"
     },
     "72662-11": {
       "reg": "72662-11",
@@ -8432,7 +8432,7 @@
           "pdffile_accepted_date": "July 30, 2021"
         }
       ],
-      "checked": "2026-12-21T23:38:09.323590Z"
+      "checked": "2026-12-22T12:47:19.255789Z"
     },
     "72662-12": {
       "reg": "72662-12",
@@ -8471,7 +8471,7 @@
           "pdffile_accepted_date": "September 29, 1995"
         }
       ],
-      "checked": "2026-12-21T23:38:09.230969Z"
+      "checked": "2026-12-22T12:47:19.217028Z"
     },
     "72662-15": {
       "reg": "72662-15",
@@ -8522,7 +8522,7 @@
           "pdffile_accepted_date": "March 21, 2014"
         }
       ],
-      "checked": "2026-12-21T23:38:09.444488Z"
+      "checked": "2026-12-22T12:47:19.399897Z"
     },
     "72662-17": {
       "reg": "72662-17",
@@ -8568,7 +8568,7 @@
           "pdffile_accepted_date": "February 27, 2019"
         }
       ],
-      "checked": "2026-12-21T23:38:09.515968Z"
+      "checked": "2026-12-22T12:47:19.550223Z"
     },
     "72662-19": {
       "reg": "72662-19",
@@ -8610,7 +8610,7 @@
           "pdffile_accepted_date": "February 16, 2021"
         }
       ],
-      "checked": "2026-12-21T23:38:09.930798Z"
+      "checked": "2026-12-22T12:47:19.887602Z"
     },
     "73049-522": {
       "reg": "73049-522",
@@ -8666,7 +8666,7 @@
           "pdffile_accepted_date": "December 17, 2021"
         }
       ],
-      "checked": "2026-12-21T23:38:09.866615Z"
+      "checked": "2026-12-22T12:47:19.691492Z"
     },
     "73049-557": {
       "reg": "73049-557",
@@ -8776,7 +8776,7 @@
           "pdffile_accepted_date": "January 14, 2011"
         }
       ],
-      "checked": "2026-12-21T23:38:09.808090Z"
+      "checked": "2026-12-22T12:47:19.797583Z"
     },
     "73049-558": {
       "reg": "73049-558",
@@ -8841,7 +8841,7 @@
           "pdffile_accepted_date": "March 3, 2016"
         }
       ],
-      "checked": "2026-12-21T23:38:09.914881Z"
+      "checked": "2026-12-22T12:47:19.889218Z"
     },
     "73049-559": {
       "reg": "73049-559",
@@ -8931,7 +8931,7 @@
           "pdffile_accepted_date": "January 21, 2016"
         }
       ],
-      "checked": "2026-12-21T23:38:10.429226Z"
+      "checked": "2026-12-22T12:47:20.191923Z"
     },
     "73049-560": {
       "reg": "73049-560",
@@ -9005,7 +9005,7 @@
           "pdffile_accepted_date": "October 19, 2017"
         }
       ],
-      "checked": "2026-12-21T23:38:10.378048Z"
+      "checked": "2026-12-22T12:47:20.184121Z"
     },
     "73314-20": {
       "reg": "73314-20",
@@ -9148,7 +9148,7 @@
           "pdffile_accepted_date": "May 24, 2004"
         }
       ],
-      "checked": "2026-12-21T23:38:10.387340Z"
+      "checked": "2026-12-22T12:47:20.273149Z"
     },
     "73771-11": {
       "reg": "73771-11",
@@ -9192,7 +9192,7 @@
           "pdffile_accepted_date": "January 26, 2018"
         }
       ],
-      "checked": "2026-12-21T23:38:10.790156Z"
+      "checked": "2026-12-22T12:47:20.565085Z"
     },
     "73771-5": {
       "reg": "73771-5",
@@ -9331,7 +9331,7 @@
           "pdffile_accepted_date": "October 21, 2005"
         }
       ],
-      "checked": "2026-12-21T23:38:11.305413Z"
+      "checked": "2026-12-22T12:47:20.980050Z"
     },
     "73806-1": {
       "reg": "73806-1",
@@ -9428,7 +9428,7 @@
           "pdffile_accepted_date": "July 26, 2007"
         }
       ],
-      "checked": "2026-12-21T23:38:10.918553Z"
+      "checked": "2026-12-22T12:47:20.604102Z"
     },
     "73806-2": {
       "reg": "73806-2",
@@ -9506,7 +9506,7 @@
           "pdffile_accepted_date": "September 16, 2002"
         }
       ],
-      "checked": "2026-12-21T23:38:10.817833Z"
+      "checked": "2026-12-22T12:47:20.638132Z"
     },
     "73806-3": {
       "reg": "73806-3",
@@ -9565,7 +9565,7 @@
           "pdffile_accepted_date": "March 2, 2018"
         }
       ],
-      "checked": "2026-12-21T23:38:11.358612Z"
+      "checked": "2026-12-22T12:47:21.129426Z"
     },
     "73806-5": {
       "reg": "73806-5",
@@ -9595,7 +9595,7 @@
           "pdffile_accepted_date": "February 27, 2023"
         }
       ],
-      "checked": "2026-12-21T23:38:11.374339Z"
+      "checked": "2026-12-22T12:47:21.251173Z"
     },
     "75747-3": {
       "reg": "75747-3",
@@ -9628,7 +9628,7 @@
           "pdffile_accepted_date": "January 12, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:11.427343Z"
+      "checked": "2026-12-22T12:47:21.035690Z"
     },
     "75747-5": {
       "reg": "75747-5",
@@ -9658,7 +9658,7 @@
           "pdffile_accepted_date": "January 16, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:11.752634Z"
+      "checked": "2026-12-22T12:47:21.477127Z"
     },
     "7969-186": {
       "reg": "7969-186",
@@ -9841,7 +9841,7 @@
           "pdffile_accepted_date": "September 30, 2002"
         }
       ],
-      "checked": "2026-12-21T23:38:11.733717Z"
+      "checked": "2026-12-22T12:47:21.449771Z"
     },
     "7969-197": {
       "reg": "7969-197",
@@ -9959,7 +9959,7 @@
           "pdffile_accepted_date": "July 23, 2003"
         }
       ],
-      "checked": "2026-12-21T23:38:11.775353Z"
+      "checked": "2026-12-22T12:47:21.481593Z"
     },
     "7969-289": {
       "reg": "7969-289",
@@ -10037,7 +10037,7 @@
           "pdffile_accepted_date": "May 8, 2009"
         }
       ],
-      "checked": "2026-12-21T23:38:11.785038Z"
+      "checked": "2026-12-22T12:47:21.668188Z"
     },
     "7969-309": {
       "reg": "7969-309",
@@ -10127,7 +10127,7 @@
           "pdffile_accepted_date": "May 2, 2012"
         }
       ],
-      "checked": "2026-12-21T23:38:12.046714Z"
+      "checked": "2026-12-22T12:47:21.843787Z"
     },
     "7969-310": {
       "reg": "7969-310",
@@ -10221,7 +10221,7 @@
           "pdffile_accepted_date": "May 2, 2012"
         }
       ],
-      "checked": "2026-12-21T23:38:12.122677Z"
+      "checked": "2026-12-22T12:47:21.843419Z"
     },
     "7969-311": {
       "reg": "7969-311",
@@ -10320,7 +10320,7 @@
           "pdffile_accepted_date": "May 2, 2012"
         }
       ],
-      "checked": "2026-12-21T23:38:12.185487Z"
+      "checked": "2026-12-22T12:47:21.830534Z"
     },
     "7969-406": {
       "reg": "7969-406",
@@ -10375,7 +10375,7 @@
           "pdffile_accepted_date": "June 26, 2019"
         }
       ],
-      "checked": "2026-12-21T23:38:12.197968Z"
+      "checked": "2026-12-22T12:47:22.035254Z"
     },
     "7969-408": {
       "reg": "7969-408",
@@ -10413,7 +10413,7 @@
           "pdffile_accepted_date": "June 26, 2019"
         }
       ],
-      "checked": "2026-12-21T23:38:12.412166Z"
+      "checked": "2026-12-22T12:47:22.186810Z"
     },
     "7969-409": {
       "reg": "7969-409",
@@ -10462,7 +10462,7 @@
           "pdffile_accepted_date": "June 26, 2019"
         }
       ],
-      "checked": "2026-12-21T23:38:12.497156Z"
+      "checked": "2026-12-22T12:47:22.188603Z"
     },
     "7969-411": {
       "reg": "7969-411",
@@ -10505,7 +10505,7 @@
           "pdffile_accepted_date": "June 26, 2019"
         }
       ],
-      "checked": "2026-12-21T23:38:12.639021Z"
+      "checked": "2026-12-22T12:47:22.237599Z"
     },
     "7969-486": {
       "reg": "7969-486",
@@ -10541,7 +10541,7 @@
           "pdffile_accepted_date": "October 3, 2023"
         }
       ],
-      "checked": "2026-12-21T23:38:12.587625Z"
+      "checked": "2026-12-22T12:47:22.356072Z"
     },
     "7969-508": {
       "reg": "7969-508",
@@ -10578,7 +10578,7 @@
           "pdffile_accepted_date": "March 31, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:12.777111Z"
+      "checked": "2026-12-22T12:47:22.525123Z"
     },
     "8033-122": {
       "reg": "8033-122",
@@ -10765,7 +10765,7 @@
           "pdffile_accepted_date": "November 3, 1983"
         }
       ],
-      "checked": "2026-12-21T23:38:12.978901Z"
+      "checked": "2026-12-22T12:47:22.534926Z"
     },
     "8033-124": {
       "reg": "8033-124",
@@ -10859,7 +10859,7 @@
           "pdffile_accepted_date": "March 22, 1990"
         }
       ],
-      "checked": "2026-12-21T23:38:12.944057Z"
+      "checked": "2026-12-22T12:47:22.581168Z"
     },
     "8033-125": {
       "reg": "8033-125",
@@ -11048,7 +11048,7 @@
           "pdffile_accepted_date": "December 22, 1993"
         }
       ],
-      "checked": "2026-12-21T23:38:13.017417Z"
+      "checked": "2026-12-22T12:47:22.675359Z"
     },
     "8033-126": {
       "reg": "8033-126",
@@ -11102,7 +11102,7 @@
           "pdffile_accepted_date": "June 7, 2005"
         }
       ],
-      "checked": "2026-12-21T23:38:13.244132Z"
+      "checked": "2026-12-22T12:47:22.922076Z"
     },
     "81606-1": {
       "reg": "81606-1",
@@ -11150,7 +11150,7 @@
           "pdffile_accepted_date": "May 8, 2007"
         }
       ],
-      "checked": "2026-12-21T23:38:13.373592Z"
+      "checked": "2026-12-22T12:47:22.935488Z"
     },
     "82940-1": {
       "reg": "82940-1",
@@ -11226,7 +11226,7 @@
           "pdffile_accepted_date": "June 13, 2006"
         }
       ],
-      "checked": "2026-12-21T23:38:13.472514Z"
+      "checked": "2026-12-22T12:47:23.026218Z"
     },
     "83070-14": {
       "reg": "83070-14",
@@ -11272,7 +11272,7 @@
           "pdffile_accepted_date": "February 29, 2016"
         }
       ],
-      "checked": "2026-12-21T23:38:13.514919Z"
+      "checked": "2026-12-22T12:47:23.067122Z"
     },
     "83100-82": {
       "reg": "83100-82",
@@ -11302,7 +11302,7 @@
           "pdffile_accepted_date": "November 19, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:13.647308Z"
+      "checked": "2026-12-22T12:47:23.335286Z"
     },
     "83529-124": {
       "reg": "83529-124",
@@ -11337,7 +11337,7 @@
           "pdffile_accepted_date": "March 17, 2022"
         }
       ],
-      "checked": "2026-12-21T23:38:13.699994Z"
+      "checked": "2026-12-22T12:47:23.342735Z"
     },
     "83529-161": {
       "reg": "83529-161",
@@ -11373,7 +11373,7 @@
           "pdffile_accepted_date": "January 20, 2022"
         }
       ],
-      "checked": "2026-12-21T23:38:13.937925Z"
+      "checked": "2026-12-22T12:47:23.341539Z"
     },
     "83529-284": {
       "reg": "83529-284",
@@ -11418,7 +11418,7 @@
           "pdffile_accepted_date": "August 30, 2023"
         }
       ],
-      "checked": "2026-12-21T23:38:13.835538Z"
+      "checked": "2026-12-22T12:47:23.405226Z"
     },
     "83529-368": {
       "reg": "83529-368",
@@ -11448,7 +11448,7 @@
           "pdffile_accepted_date": "February 28, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:13.999140Z"
+      "checked": "2026-12-22T12:47:23.668038Z"
     },
     "83529-64": {
       "reg": "83529-64",
@@ -11495,7 +11495,7 @@
           "pdffile_accepted_date": "February 17, 2017"
         }
       ],
-      "checked": "2026-12-21T23:38:14.489221Z"
+      "checked": "2026-12-22T12:47:23.914406Z"
     },
     "83772-12": {
       "reg": "83772-12",
@@ -11530,7 +11530,7 @@
           "pdffile_accepted_date": "April 11, 2017"
         }
       ],
-      "checked": "2026-12-21T23:38:14.365841Z"
+      "checked": "2026-12-22T12:47:23.805221Z"
     },
     "84059-22": {
       "reg": "84059-22",
@@ -11564,7 +11564,7 @@
           "pdffile_accepted_date": "December 20, 2013"
         }
       ],
-      "checked": "2026-12-21T23:38:14.476737Z"
+      "checked": "2026-12-22T12:47:23.838713Z"
     },
     "84059-28": {
       "reg": "84059-28",
@@ -11628,7 +11628,7 @@
           "pdffile_accepted_date": "October 27, 2017"
         }
       ],
-      "checked": "2026-12-21T23:38:14.543385Z"
+      "checked": "2026-12-22T12:47:24.128320Z"
     },
     "84059-3": {
       "reg": "84059-3",
@@ -11771,7 +11771,7 @@
           "pdffile_accepted_date": "May 22, 2009"
         }
       ],
-      "checked": "2026-12-21T23:38:14.776125Z"
+      "checked": "2026-12-22T12:47:24.273519Z"
     },
     "84059-34": {
       "reg": "84059-34",
@@ -11836,7 +11836,7 @@
           "pdffile_accepted_date": "March 7, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:15.142775Z"
+      "checked": "2026-12-22T12:47:24.768104Z"
     },
     "84059-6": {
       "reg": "84059-6",
@@ -11892,7 +11892,7 @@
           "pdffile_accepted_date": "January 25, 2010"
         }
       ],
-      "checked": "2026-12-21T23:38:14.857407Z"
+      "checked": "2026-12-22T12:47:24.416792Z"
     },
     "84229-3": {
       "reg": "84229-3",
@@ -11930,7 +11930,7 @@
           "pdffile_accepted_date": "August 6, 2008"
         }
       ],
-      "checked": "2026-12-21T23:38:14.850291Z"
+      "checked": "2026-12-22T12:47:24.510762Z"
     },
     "84229-47": {
       "reg": "84229-47",
@@ -11973,7 +11973,7 @@
           "pdffile_accepted_date": "April 26, 2017"
         }
       ],
-      "checked": "2026-12-21T23:38:15.327033Z"
+      "checked": "2026-12-22T12:47:24.881440Z"
     },
     "85678-69": {
       "reg": "85678-69",
@@ -12006,7 +12006,7 @@
           "pdffile_accepted_date": "November 18, 2019"
         }
       ],
-      "checked": "2026-12-21T23:38:15.435974Z"
+      "checked": "2026-12-22T12:47:24.940917Z"
     },
     "86431-37": {
       "reg": "86431-37",
@@ -12040,7 +12040,7 @@
           "pdffile_accepted_date": "December 13, 2021"
         }
       ],
-      "checked": "2026-12-21T23:38:15.204116Z"
+      "checked": "2026-12-22T12:47:24.922632Z"
     },
     "87373-10": {
       "reg": "87373-10",
@@ -12136,7 +12136,7 @@
           "pdffile_accepted_date": "August 5, 2004"
         }
       ],
-      "checked": "2026-12-21T23:38:15.555780Z"
+      "checked": "2026-12-22T12:47:25.172939Z"
     },
     "87373-6": {
       "reg": "87373-6",
@@ -12229,7 +12229,7 @@
           "pdffile_accepted_date": "September 6, 2001"
         }
       ],
-      "checked": "2026-12-21T23:38:15.571916Z"
+      "checked": "2026-12-22T12:47:25.226921Z"
     },
     "87749-1": {
       "reg": "87749-1",
@@ -12273,7 +12273,7 @@
           "pdffile_accepted_date": "September 18, 2012"
         }
       ],
-      "checked": "2026-12-21T23:38:15.738963Z"
+      "checked": "2026-12-22T12:47:25.579665Z"
     },
     "88760-10": {
       "reg": "88760-10",
@@ -12336,7 +12336,7 @@
           "pdffile_accepted_date": "October 16, 2018"
         }
       ],
-      "checked": "2026-12-21T23:38:15.998081Z"
+      "checked": "2026-12-22T12:47:25.455695Z"
     },
     "88760-11": {
       "reg": "88760-11",
@@ -12377,7 +12377,7 @@
           "pdffile_accepted_date": "October 10, 2019"
         }
       ],
-      "checked": "2026-12-21T23:38:15.992662Z"
+      "checked": "2026-12-22T12:47:25.655258Z"
     },
     "89083-1": {
       "reg": "89083-1",
@@ -12405,7 +12405,7 @@
           "pdffile_accepted_date": "April 22, 2026"
         }
       ],
-      "checked": "2026-12-21T23:38:16.230260Z"
+      "checked": "2026-12-22T12:47:25.781783Z"
     },
     "89118-11": {
       "reg": "89118-11",
@@ -12438,7 +12438,7 @@
           "pdffile_accepted_date": "January 29, 2019"
         }
       ],
-      "checked": "2026-12-21T23:38:16.294458Z"
+      "checked": "2026-12-22T12:47:25.853899Z"
     },
     "89118-14": {
       "reg": "89118-14",
@@ -12482,7 +12482,7 @@
           "pdffile_accepted_date": "April 21, 2021"
         }
       ],
-      "checked": "2026-12-21T23:38:16.560917Z"
+      "checked": "2026-12-22T12:47:26.065084Z"
     },
     "89118-17": {
       "reg": "89118-17",
@@ -12523,7 +12523,7 @@
           "pdffile_accepted_date": "December 21, 2023"
         }
       ],
-      "checked": "2026-12-21T23:38:16.368689Z"
+      "checked": "2026-12-22T12:47:26.039623Z"
     },
     "89118-18": {
       "reg": "89118-18",
@@ -12554,7 +12554,7 @@
           "pdffile_accepted_date": "September 23, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:16.735650Z"
+      "checked": "2026-12-22T12:47:26.211712Z"
     },
     "89152-4": {
       "reg": "89152-4",
@@ -12632,7 +12632,7 @@
           "pdffile_accepted_date": "July 14, 2017"
         }
       ],
-      "checked": "2026-12-21T23:38:16.769684Z"
+      "checked": "2026-12-22T12:47:26.350396Z"
     },
     "89167-39": {
       "reg": "89167-39",
@@ -12670,7 +12670,7 @@
           "pdffile_accepted_date": "April 2, 2014"
         }
       ],
-      "checked": "2026-12-21T23:38:16.898202Z"
+      "checked": "2026-12-22T12:47:26.509355Z"
     },
     "89167-83": {
       "reg": "89167-83",
@@ -12718,7 +12718,7 @@
           "pdffile_accepted_date": "August 24, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:16.889195Z"
+      "checked": "2026-12-22T12:47:26.433413Z"
     },
     "89168-114": {
       "reg": "89168-114",
@@ -12751,7 +12751,7 @@
           "pdffile_accepted_date": "September 24, 2021"
         }
       ],
-      "checked": "2026-12-21T23:38:17.124771Z"
+      "checked": "2026-12-22T12:47:26.643558Z"
     },
     "89168-41": {
       "reg": "89168-41",
@@ -12784,7 +12784,7 @@
           "pdffile_accepted_date": "December 17, 2014"
         }
       ],
-      "checked": "2026-12-21T23:38:17.217526Z"
+      "checked": "2026-12-22T12:47:26.814116Z"
     },
     "89615-2": {
       "reg": "89615-2",
@@ -12817,7 +12817,7 @@
           "pdffile_accepted_date": "February 5, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:17.365241Z"
+      "checked": "2026-12-22T12:47:26.853434Z"
     },
     "89615-3": {
       "reg": "89615-3",
@@ -12845,7 +12845,7 @@
           "pdffile_accepted_date": "February 5, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:17.311480Z"
+      "checked": "2026-12-22T12:47:26.923784Z"
     },
     "91234-158": {
       "reg": "91234-158",
@@ -12894,7 +12894,7 @@
           "pdffile_accepted_date": "January 30, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:17.522057Z"
+      "checked": "2026-12-22T12:47:27.026765Z"
     },
     "91234-210": {
       "reg": "91234-210",
@@ -12930,7 +12930,7 @@
           "pdffile_accepted_date": "December 15, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:17.705197Z"
+      "checked": "2026-12-22T12:47:27.117986Z"
     },
     "91234-248": {
       "reg": "91234-248",
@@ -12960,7 +12960,7 @@
           "pdffile_accepted_date": "February 4, 2022"
         }
       ],
-      "checked": "2026-12-21T23:38:17.858901Z"
+      "checked": "2026-12-22T12:47:27.315813Z"
     },
     "91234-268": {
       "reg": "91234-268",
@@ -12990,7 +12990,7 @@
           "pdffile_accepted_date": "August 11, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:17.774536Z"
+      "checked": "2026-12-22T12:47:27.269417Z"
     },
     "91234-345": {
       "reg": "91234-345",
@@ -13026,7 +13026,7 @@
           "pdffile_accepted_date": "June 16, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:18.048493Z"
+      "checked": "2026-12-22T12:47:27.474444Z"
     },
     "91234-412": {
       "reg": "91234-412",
@@ -13049,7 +13049,7 @@
           "pdffile_accepted_date": "November 13, 2025"
         }
       ],
-      "checked": "2026-12-21T23:38:18.091476Z"
+      "checked": "2026-12-22T12:47:27.501991Z"
     },
     "91234-74": {
       "reg": "91234-74",
@@ -13094,7 +13094,7 @@
           "pdffile_accepted_date": "June 9, 2018"
         }
       ],
-      "checked": "2026-12-21T23:38:18.380082Z"
+      "checked": "2026-12-22T12:47:27.889905Z"
     },
     "91473-1": {
       "reg": "91473-1",
@@ -13180,7 +13180,7 @@
           "pdffile_accepted_date": "February 5, 2015"
         }
       ],
-      "checked": "2026-12-21T23:38:18.410514Z"
+      "checked": "2026-12-22T12:47:27.852534Z"
     },
     "91865-2": {
       "reg": "91865-2",
@@ -13226,7 +13226,7 @@
           "pdffile_accepted_date": "April 8, 2016"
         }
       ],
-      "checked": "2026-12-21T23:38:18.489818Z"
+      "checked": "2026-12-22T12:47:27.854710Z"
     },
     "92032-1": {
       "reg": "92032-1",
@@ -13310,7 +13310,7 @@
           "pdffile_accepted_date": "December 2, 2016"
         }
       ],
-      "checked": "2026-12-21T23:38:18.667921Z"
+      "checked": "2026-12-22T12:47:28.008949Z"
     },
     "92144-2": {
       "reg": "92144-2",
@@ -13356,7 +13356,7 @@
           "pdffile_accepted_date": "June 18, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:18.931846Z"
+      "checked": "2026-12-22T12:47:28.280440Z"
     },
     "92144-3": {
       "reg": "92144-3",
@@ -13392,7 +13392,7 @@
           "pdffile_accepted_date": "June 18, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:18.981116Z"
+      "checked": "2026-12-22T12:47:28.283031Z"
     },
     "92144-4": {
       "reg": "92144-4",
@@ -13425,7 +13425,7 @@
           "pdffile_accepted_date": "June 18, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:18.928196Z"
+      "checked": "2026-12-22T12:47:28.332718Z"
     },
     "92647-2": {
       "reg": "92647-2",
@@ -13468,7 +13468,7 @@
           "pdffile_accepted_date": "March 17, 2017"
         }
       ],
-      "checked": "2026-12-21T23:38:19.203427Z"
+      "checked": "2026-12-22T12:47:28.515424Z"
     },
     "93051-4": {
       "reg": "93051-4",
@@ -13496,7 +13496,7 @@
           "pdffile_accepted_date": "July 30, 2021"
         }
       ],
-      "checked": "2026-12-21T23:38:19.451124Z"
+      "checked": "2026-12-22T12:47:28.901124Z"
     },
     "93505-1": {
       "reg": "93505-1",
@@ -13559,7 +13559,7 @@
           "pdffile_accepted_date": "October 18, 2018"
         }
       ],
-      "checked": "2026-12-21T23:38:19.373782Z"
+      "checked": "2026-12-22T12:47:28.713667Z"
     },
     "93809-9": {
       "reg": "93809-9",
@@ -13594,7 +13594,7 @@
           "pdffile_accepted_date": "June 8, 2022"
         }
       ],
-      "checked": "2026-12-21T23:38:19.782873Z"
+      "checked": "2026-12-22T12:47:28.827809Z"
     },
     "93930-4": {
       "reg": "93930-4",
@@ -13624,7 +13624,7 @@
           "pdffile_accepted_date": "March 5, 2019"
         }
       ],
-      "checked": "2026-12-21T23:38:19.659163Z"
+      "checked": "2026-12-22T12:47:28.981141Z"
     },
     "93930-78": {
       "reg": "93930-78",
@@ -13654,7 +13654,7 @@
           "pdffile_accepted_date": "October 26, 2021"
         }
       ],
-      "checked": "2026-12-21T23:38:19.768024Z"
+      "checked": "2026-12-22T12:47:29.091432Z"
     },
     "94614-9": {
       "reg": "94614-9",
@@ -13693,7 +13693,7 @@
           "pdffile_accepted_date": "August 27, 2019"
         }
       ],
-      "checked": "2026-12-21T23:38:19.798319Z"
+      "checked": "2026-12-22T12:47:29.156422Z"
     },
     "94730-6": {
       "reg": "94730-6",
@@ -13730,7 +13730,7 @@
           "pdffile_accepted_date": "August 6, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:20.322702Z"
+      "checked": "2026-12-22T12:47:29.453370Z"
     },
     "95653-1": {
       "reg": "95653-1",
@@ -13758,7 +13758,7 @@
           "pdffile_accepted_date": "June 10, 2020"
         }
       ],
-      "checked": "2026-12-21T23:38:20.460322Z"
+      "checked": "2026-12-22T12:47:29.722780Z"
     },
     "95783-2": {
       "reg": "95783-2",
@@ -13794,7 +13794,7 @@
           "pdffile_accepted_date": "August 1, 2024"
         }
       ],
-      "checked": "2026-12-21T23:38:20.290344Z"
+      "checked": "2026-12-22T12:47:29.632039Z"
     },
     "99270-1": {
       "reg": "99270-1",
@@ -13822,7 +13822,7 @@
           "pdffile_accepted_date": "March 7, 2022"
         }
       ],
-      "checked": "2026-12-21T23:38:20.283212Z"
+      "checked": "2026-12-22T12:47:29.826716Z"
     }
   },
   "criticalChanges": {
@@ -13872,8 +13872,7 @@
   "scope": "Tracked EPA records, reviewed primary PDFs and two Extension feeds. No automatic approval of changed use directions.",
   "summary": {
     "epaChecks": {
-      "matched": 191,
-      "unavailable": 1,
+      "matched": 192,
       "changed": 4
     },
     "checks": {
